@@ -1,0 +1,14 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 39,
+ "corrigir": [
+  {
+   "id": "ped-418",
+   "motivo": "Comentário desatualizado: após a Lei 14.644/2023, o art. 14 da LDB passou a dizer que lei dos estados, dos municípios e do Distrito Federal define as normas da gestão democrática (não mais 'os sistemas de ensino').",
+   "campos": {
+    "comentario": "O art. 13, I, da LDB atribui aos docentes participar da elaboração da proposta pedagógica da escola. Elaborar e executar a proposta e administrar os recursos são incumbências do estabelecimento de ensino (art. 12), e as normas de gestão democrática do ensino público são definidas por lei dos estados, dos municípios e do Distrito Federal (art. 14, com redação da Lei 14.644/2023)."
+   }
+  }
+ ],
+ "remover": []
+}

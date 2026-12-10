@@ -1,0 +1,14 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 39,
+ "corrigir": [
+  {
+   "id": "pen-416",
+   "motivo": "Incoerência no enunciado: o agressor atacava a socos, mas o texto dizia que o vigilante conseguiu 'desarmá-lo'. Removido o 'desarmar'; gabarito e comentário mantidos (art. 23, parágrafo único, do CP conferido no planalto).",
+   "campos": {
+    "enunciado": "Um vigilante, agredido a socos, reagiu e conseguiu derrubar o agressor, que ficou desacordado. Mesmo assim, continuou a golpeá-lo, causando-lhe lesões graves. Considerando o art. 23 do Código Penal, está correto afirmar que o vigilante:"
+   }
+  }
+ ],
+ "remover": []
+}

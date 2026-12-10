@@ -1,0 +1,29 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 39,
+ "corrigir": [],
+ "remover": [
+  {
+   "id": "dc-412",
+   "motivo": "EC 141/2026 em transição (44h→42h→40h): resposta depende da data; regra nada que muda com o tempo"
+  }
+ ],
+ "existentes_afetadas": [
+  {
+   "id": "adm-105",
+   "motivo": "EC 138/2025 alterou o art. 37, XVI, b, da CF: agora é 'a de um cargo de professor com outro de qualquer natureza' (antes: 'com outro técnico ou científico'). O gabarito (dois cargos privativos de profissionais de saúde) continua certo e os distratores continuam errados, mas o comentário cita a redação antiga.",
+   "acao": "corrigir",
+   "campos": {
+    "comentario": "Com a Emenda Constitucional nº 138/2025, o art. 37, XVI, da CF admite, havendo compatibilidade de horários, a acumulação de dois cargos de professor, de um cargo de professor com outro de qualquer natureza e de dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas. Dois cargos técnicos ou administrativos não podem ser acumulados, e o professor pode acumular apenas um outro cargo, nunca dois. Dica: as exceções giram em torno de professor e saúde."
+   }
+  },
+  {
+   "id": "acs-211",
+   "motivo": "A questão cobra o art. 16 da Lei 11.350/2006, que segue com a redação da Lei 12.994/2014 ('salvo na hipótese de combate a surtos epidêmicos'), então o gabarito continua certo. Mas a EC 140/2026 incluiu o art. 198, § 4º-A, na CF, com outra ressalva ('emergência em saúde pública, na forma da lei'). O comentário deve mencionar isso para não induzir o aluno a erro em questões sobre a CF.",
+   "acao": "corrigir",
+   "campos": {
+    "comentario": "O art. 16 da Lei nº 11.350/2006 proíbe a contratação temporária ou terceirizada desses agentes, admitindo-a apenas para combater surtos epidêmicos; a regra é o vínculo direto com o ente público, precedido de processo seletivo público. A Emenda Constitucional nº 140/2026 levou essa vedação ao art. 198, § 4º-A, da CF, com a ressalva da emergência em saúde pública, na forma da lei."
+   }
+  }
+ ]
+}

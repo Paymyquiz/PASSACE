@@ -1,0 +1,14 @@
+{
+ "revisadas": 44,
+ "aprovadas_sem_mudanca": 43,
+ "corrigir": [
+  {
+   "id": "mt-405",
+   "motivo": "Concordância no comentário: \"como se fosse juros simples\" (juros é plural); reescrito para \"como no regime de juros simples\". Cálculo conferido: (1+i)^2 = 1,44, i = 20%.",
+   "campos": {
+    "comentario": "Nos juros compostos, (1 + i)² = 7.200 ÷ 5.000 = 1,44, então 1 + i = 1,2 e i = 20% ao ano. A taxa de 22% vem do erro de dividir os 44% de ganho total por 2, como no regime de juros simples."
+   }
+  }
+ ],
+ "remover": []
+}

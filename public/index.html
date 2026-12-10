@@ -404,7 +404,7 @@ function renderConta(mode='entrar'){
 }
 
 let QUESTIONS = [];
-const MATERIAS_ORDEM = ['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Conhecimentos do Ceará','Legislação do Ceará','Legislação de Fortaleza','Administração Pública','Noções de Arquivologia','Direito Constitucional','Direito Administrativo','Ética no Serviço Público','SUS','Saúde: ACS e ACE','Conhecimentos Pedagógicos'];
+const MATERIAS_ORDEM = ['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Conhecimentos do Ceará','Legislação do Ceará','Legislação de Fortaleza','Administração Pública','Noções de Arquivologia','Direito Constitucional','Direito Administrativo','Ética no Serviço Público','Direito Penal','Direito Processual Penal','Direitos Humanos','SUS','Saúde: ACS e ACE','Conhecimentos Pedagógicos'];
 let MATERIAS = [...MATERIAS_ORDEM];
 function setMaterias(){
   const found = [...new Set(QUESTIONS.map(q=>q.materia))];

@@ -1,0 +1,14 @@
+{
+ "revisadas": 42,
+ "aprovadas_sem_mudanca": 41,
+ "corrigir": [
+  {
+   "id": "et-414",
+   "motivo": "Comentário impreciso sobre o art. 12 da Lei 12.527/2011 (redação da Lei 14.129/2021): o § 1º permite cobrar só o ressarcimento dos custos dos serviços e materiais quando houver reprodução de documentos, e não 'apenas o custo de reprodução' no caput.",
+   "campos": {
+    "comentario": "O art. 10, § 3º, da Lei 12.527/2011 veda quaisquer exigências relativas aos motivos da solicitação de informações de interesse público. Além disso, o serviço de busca e de fornecimento da informação é gratuito; só se pode cobrar o ressarcimento dos custos dos serviços e materiais quando houver reprodução de documentos (art. 12, caput e § 1º)."
+   }
+  }
+ ],
+ "remover": []
+}
