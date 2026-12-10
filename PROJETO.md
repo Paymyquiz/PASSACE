@@ -31,21 +31,20 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 5. Estudo solo **sem cronômetro por questão**. Simulado com tempo total (3 min/questão).
 6. Explicar tudo ao dono em português simples.
 
-## Estado atual – v0.2 (10/12/2026)
-- 175 questões: Português 40, Ceará/Fortaleza 40, Matemática/RLM 33, Informática 28, SUS 18, Administração Pública 16
-- Bancas (estilo): Consulpam, IMPARH, UECE-CEV, IDECAN, IDIB, Instituto Objetiva, FCC, CCV-UFC
+## Estado atual – v0.3 (10/12/2026)
+- 375 questões: Português 60, Ceará 58, Matemática/RLM 53, Informática 42, ACS/ACE 40, Conhecimentos Pedagógicos 40, Direito Constitucional 22, SUS 18, Direito Administrativo 18, Administração Pública 16, Ética 8
+- 12 bancas (estilo): Consulpam, IMPARH, UECE-CEV, IDECAN, IDIB, FGV, FCC, Instituto AOCP, Instituto Objetiva, Cebraspe, CCV-UFC, IBFC
 - Treino com comentário, simulado com nota por matéria, caderno de erros (sai após 2 acertos seguidos), contagem regressiva, desempenho por matéria/assunto, reportar erro, alternativas embaralhadas, PWA
 - Progresso do aluno salvo só no aparelho (localStorage)
 - Reportes de erro vão só para o log do servidor (Supabase ainda não ligado)
 - Todas as questões com `status: revisao_pendente` (revisadas por IA, falta revisão humana)
 
 ## Próximas tarefas (em ordem)
-- [ ] **Revisão humana**: um professor confere as 175 questões antes de cobrar
+- [ ] **Revisão humana**: um professor confere as 375 questões antes de cobrar
 - [ ] **Ligar o Supabase**: rodar `supabase/schema.sql`, configurar `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY` no Render, mover as questões para a tabela `passace_questions`
 - [ ] **Login** (e-mail + senha) para o progresso não se perder ao trocar de aparelho
 - [ ] **Tela de admin** (senha em variável de ambiente): ver reportes, corrigir/aprovar/apagar questões; questão com 3+ reportes sai do sorteio
-- [ ] **Cargo Agente Comunitário de Saúde**: +100 questões (SUS, Atenção Básica, ACS)
-- [ ] **Chegar a 300+ questões** priorizando Consulpam e IMPARH
+- [ ] **Chegar a 600+ questões**: mais Ética, Adm. Pública, SUS, Direito; Raciocínio Lógico separado; Legislação de Fortaleza/Ceará (com fonte oficial)
 - [ ] **Filtro por cargo/nível** (fundamental, médio, superior)
 - [ ] **Salas de estudo por cidade** com ranking (diferencial para viralizar no WhatsApp)
 - [ ] **Pagamento**: Pacote do Concurso (R$ 19,90–29,90) via Pix; depois plano para cursinhos (R$ 150–300/mês)
@@ -55,5 +54,6 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 - A atualização automática do Render não dispara com push no GitHub. Até o dono reconectar o repositório no Render (Settings → Repository, via conta do GitHub), o deploy é disparado manualmente.
 
 ## Histórico
+- **v0.3** – +200 questões revisadas (8 correções, 0 removidas): ACS/ACE, Pedagogia, Direito Const./Adm., Ética; bancas FGV, Cebraspe, Instituto AOCP, IBFC
 - **v0.2** – 132 questões novas revisadas, 4 bancas novas, Administração Pública, alternativas embaralhadas, treino por banca
 - **v0.1** – primeira versão: 43 questões, treino, simulado, caderno de erros, contagem regressiva

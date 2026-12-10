@@ -1,0 +1,14 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 39,
+ "corrigir": [
+  {
+   "id": "et-206",
+   "motivo": "Comentário cita a posição das alternativas ('a segunda opção', 'a quarta'), o que quebra com o embaralhamento; reescrito referindo-se ao conteúdo.",
+   "campos": {
+    "comentario": "Em geral, a moral é o conjunto de costumes e normas vividos por uma sociedade, enquanto a ética reflete criticamente sobre eles e busca fundamentá-los. Dizer que a ética é o conjunto de regras práticas e a moral a ciência teórica inverte os conceitos, e afirmar que a moral é imposta pelo Estado por meio de leis confunde moral com direito."
+   }
+  }
+ ],
+ "remover": []
+}

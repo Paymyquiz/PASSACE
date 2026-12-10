@@ -1,0 +1,14 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 39,
+ "corrigir": [
+  {
+   "id": "acs-222",
+   "motivo": "Comentário generaliza \"sangramentos\" como sinal de alarme; pelo MS o sinal de alarme é o sangramento de mucosa (petéquias/sangramento de pele espontâneo e prova do laço positiva são do grupo B, não sinais de alarme). Ajustado para a terminologia do MS.",
+   "campos": {
+    "comentario": "Segundo o Ministério da Saúde, dor abdominal intensa e contínua, vômitos persistentes e sangramento de mucosas são sinais de alarme, que indicam risco de agravamento. As outras opções trazem sintomas comuns da fase febril da dengue."
+   }
+  }
+ ],
+ "remover": []
+}

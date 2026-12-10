@@ -1,0 +1,19 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 39,
+ "corrigir": [
+  {
+   "id": "da-202",
+   "motivo": "Na alternativa correta, o pronome em 'anular seus próprios atos ilegais e revogá-los' remete gramaticalmente a 'atos ilegais', dando a entender que a Administração revoga atos ilegais, o que contraria a própria Súmula 473 (revogação recai sobre atos válidos, por mérito). A redação foi ajustada para seguir o texto da súmula.",
+   "campos": {
+    "alternativas": [
+     "Só pode anular seus próprios atos ilegais mediante prévia autorização do Poder Judiciário.",
+     "Pode revogar seus atos ilegais, mas a anulação de atos inconvenientes cabe somente ao Poder Judiciário.",
+     "Pode anular seus próprios atos, quando ilegais, ou revogá-los por conveniência ou oportunidade, respeitados os direitos adquiridos e ressalvada a apreciação judicial.",
+     "Não pode rever seus próprios atos depois de publicados, em respeito à segurança jurídica."
+    ]
+   }
+  }
+ ],
+ "remover": []
+}

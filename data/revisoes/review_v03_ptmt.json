@@ -1,0 +1,34 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 37,
+ "corrigir": [
+  {
+   "id": "pt-207",
+   "motivo": "Distrator 'de quem eu mais confio' é arriscado: dicionários de regência (ex.: Luft) registram 'confiar de' como regência rara/antiga, o que abriria recurso. Trocado por 'simpatizar', cuja regência ('com') é inequívoca.",
+   "campos": {
+    "alternativas": [
+     "Esta é a lei que eu me referi durante a reunião.",
+     "Este é o cargo a que todos os candidatos aspiram.",
+     "O colega de quem eu mais simpatizo pediu exoneração.",
+     "A sessão em que assisti terminou depois das dez horas."
+    ],
+    "comentario": "No sentido de desejar, \"aspirar\" exige a preposição \"a\", que aparece antes do relativo (\"a que\"). Nas demais, as formas corretas seriam \"a que me referi\" (referir-se a), \"com quem eu mais simpatizo\" (simpatizar com) e \"a que assisti\" (assistir a, no sentido de presenciar)."
+   }
+  },
+  {
+   "id": "pt-210",
+   "motivo": "Comentário impreciso: diz 'pelo mesmo motivo' (sentido de existir) também para 'fazer', que é impessoal por indicar tempo decorrido, não existência.",
+   "campos": {
+    "comentario": "No sentido de existir, \"haver\" é impessoal e fica no singular, e o verbo auxiliar que o acompanha também (\"Deve haver\"); assim, o correto seria \"Havia muitas pessoas\" e \"Houve várias reclamações\". \"Fazer\" indicando tempo decorrido também é impessoal: \"Fazia dois anos\"."
+   }
+  },
+  {
+   "id": "pt-218",
+   "motivo": "Comentário chama 'informar' de transitivo direto; a gramática o classifica como transitivo direto e indireto (informar algo a alguém). A classificação da oração (objetiva direta) está certa.",
+   "campos": {
+    "comentario": "A oração completa o sentido do verbo \"informou\" sem preposição, exercendo a função de objeto direto (informou isso); o objeto indireto, que aqui não aparece, seria a pessoa informada. Seria subjetiva se funcionasse como sujeito, como em \"É provável que as inscrições sejam reabertas\"."
+   }
+  }
+ ],
+ "remover": []
+}

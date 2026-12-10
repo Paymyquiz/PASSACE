@@ -1,0 +1,33 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 38,
+ "corrigir": [
+  {
+   "id": "ped-213",
+   "motivo": "Art. 14 da LDB foi alterado pela Lei 14.644/2023: o caput passou a dizer que 'Lei dos respectivos Estados e Municípios e do Distrito Federal definirá as normas da gestão democrática' (não mais 'os sistemas de ensino definirão'), e o inciso II passou a prever 'Conselhos Escolares e Fóruns dos Conselhos Escolares ou equivalentes'. Enunciado, alternativa correta e comentário desatualizados.",
+   "campos": {
+    "enunciado": "O art. 14 da LDB, com a redação dada pela Lei nº 14.644/2023, determina que lei dos respectivos Estados, Municípios e do Distrito Federal definirá as normas da gestão democrática do ensino público na educação básica, de acordo com as suas peculiaridades. Assinale a opção que apresenta os princípios expressamente previstos nesse artigo.",
+    "alternativas": [
+     "Participação dos profissionais da educação na elaboração do projeto pedagógico da escola e participação das comunidades escolar e local em Conselhos Escolares e em Fóruns dos Conselhos Escolares ou equivalentes.",
+     "Eleição direta obrigatória para diretor escolar e aprovação do calendário letivo em assembleia de pais.",
+     "Participação dos estudantes na escolha dos professores e autonomia financeira plena das escolas.",
+     "Elaboração do projeto pedagógico pela secretaria de educação e fiscalização das escolas pelo conselho tutelar."
+    ],
+    "comentario": "O art. 14 prevê dois princípios: participação dos profissionais da educação na elaboração do projeto pedagógico e participação das comunidades escolar e local em Conselhos Escolares e Fóruns dos Conselhos Escolares ou equivalentes. A LDB não impõe eleição direta de diretores, deixando as normas à lei de cada ente federado."
+   }
+  },
+  {
+   "id": "ped-225",
+   "motivo": "Ajuste de literalidade: o art. 3º, VIII, diz 'na forma desta Lei e da legislação dos sistemas de ensino', não 'na forma da lei'.",
+   "campos": {
+    "alternativas": [
+     "Pluralismo de ideias e de concepções pedagógicas.",
+     "Valorização da experiência extraescolar.",
+     "Gestão democrática do ensino público, na forma desta Lei e da legislação dos sistemas de ensino.",
+     "Obrigatoriedade de matrícula no ensino religioso nas escolas públicas de ensino fundamental."
+    ]
+   }
+  }
+ ],
+ "remover": []
+}
