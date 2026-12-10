@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#0b5d3b">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
@@ -47,6 +48,26 @@ h1,h2,h3{font-family:var(--font-display);line-height:1.15;text-wrap:balance;marg
 .logo{font-family:var(--font-display);font-weight:800;font-size:1.45rem;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
 .logo b{background:var(--sun);color:var(--sun-ink);padding:0 8px;border-radius:8px}
 .top small{margin-left:auto;opacity:.85;font-size:.8rem;text-align:right}
+.acct{flex:none;border:1.5px solid rgba(255,255,255,.55);background:none;color:inherit;border-radius:99px;padding:6px 12px;font-weight:700;font-size:.85rem;cursor:pointer;display:flex;align-items:center;gap:6px}
+.acct .ini{width:24px;height:24px;border-radius:50%;background:var(--sun);color:var(--sun-ink);display:grid;place-items:center;font-size:.75rem;font-weight:800}
+.acct.on{padding:3px 10px 3px 3px}
+.acct:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (max-width:380px){ .top small{display:none} .acct{margin-left:auto} }
+
+/* Conta */
+.form{display:grid;gap:12px}
+.form label{display:grid;gap:4px;font-size:.88rem;font-weight:600}
+.form input{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;background:var(--surface);font-size:1rem}
+.form input:focus{outline:none;border-color:var(--brand)}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--surface-2);border-radius:12px;padding:4px;gap:4px}
+.seg button{border:0;background:none;border-radius:9px;padding:9px;font-weight:700;cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--fg);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.card a,.note a{color:var(--brand);font-weight:600}
+.err{color:var(--bad);font-size:.88rem;font-weight:600;margin:0}
+.sync{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--muted)}
+.sync i{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.sync.wait i{background:var(--sun)}
+.sync.off i{background:var(--bad)}
 
 main.wrap{padding-block:20px;display:grid;gap:18px}
 
@@ -158,6 +179,7 @@ details+details{margin-top:8px}
   <div class="wrap">
     <div class="logo">Passa <b>CE</b></div>
     <small>Concursos do Ceará<br>Fortaleza e interior</small>
+    <button class="acct" id="btn-conta" data-go="conta" aria-label="Minha conta">Entrar</button>
   </div>
 </header>
 
@@ -218,6 +240,11 @@ details+details{margin-top:8px}
     <div id="desemp-box" style="display:grid;gap:14px"></div>
   </section>
 
+  <!-- CONTA -->
+  <section id="view-conta" data-view hidden>
+    <div id="conta-box" style="display:grid;gap:14px"></div>
+  </section>
+
 </main>
 
 <nav class="tabs" aria-label="Navegação principal">
@@ -241,7 +268,139 @@ const KEY = 'passace:v1';
 const blank = () => ({ stats: {}, caderno: {}, prova: null });
 let store = blank();
 try { store = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
-function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} scheduleSync(); }
+
+/* ================= Conta (opcional) ================= */
+const TKEY = 'passace:token', UKEY = 'passace:user';
+let auth = { token: null, user: null };
+try { auth.token = localStorage.getItem(TKEY); auth.user = JSON.parse(localStorage.getItem(UKEY) || 'null'); } catch (e) {}
+let syncState = 'ok', syncTimer = null, loginAvailable = true;
+
+function setAuth(token, user){
+  auth = { token, user };
+  try {
+    if (token) { localStorage.setItem(TKEY, token); localStorage.setItem(UKEY, JSON.stringify(user)); }
+    else { localStorage.removeItem(TKEY); localStorage.removeItem(UKEY); }
+  } catch (e) {}
+  renderAcctButton();
+}
+function renderAcctButton(){
+  const b = $('#btn-conta'); if (!b) return;
+  if (auth.user) {
+    const ini = auth.user.nome.split(' ').map(p=>p[0]).slice(0,2).join('').toUpperCase();
+    b.className = 'acct on';
+    b.replaceChildren(h('span',{class:'ini'},ini), auth.user.nome.split(' ')[0]);
+    b.setAttribute('aria-label','Minha conta: '+auth.user.nome);
+  } else {
+    b.className = 'acct'; b.replaceChildren('Entrar'); b.setAttribute('aria-label','Entrar ou criar conta');
+  }
+}
+async function api(path, opts={}){
+  const headers = { 'Content-Type':'application/json' };
+  if (auth.token) headers.Authorization = 'Bearer '+auth.token;
+  const r = await fetch(path, { ...opts, headers });
+  const data = await r.json().catch(()=>({}));
+  if (r.status === 401 && auth.token && path !== '/api/auth/login') { setAuth(null,null); }
+  if (!r.ok) throw Object.assign(new Error(data.erro || 'Sem conexão. Tente de novo.'), { status:r.status });
+  return data;
+}
+// Junta o progresso do servidor com o do aparelho sem perder respostas
+function mergeIntoStore(srv){
+  if (!srv) return;
+  for (const [id,s] of Object.entries(srv.stats||{})) {
+    const o = store.stats[id] || {a:0,e:0};
+    store.stats[id] = { a:Math.max(o.a,s.a), e:Math.max(o.e,s.e) };
+  }
+  for (const [id,v] of Object.entries(srv.caderno||{})) if (!(id in store.caderno)) store.caderno[id] = v;
+  if (!store.prova && srv.prova) store.prova = srv.prova;
+  try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {}
+}
+function scheduleSync(delay=1500){
+  if (!auth.token) return;
+  syncState = 'wait'; updateSyncBadge();
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(syncNow, delay);
+}
+async function syncNow(){
+  if (!auth.token) return;
+  try {
+    await api('/api/progress',{ method:'PUT', body:JSON.stringify(store) });
+    syncState = 'ok';
+  } catch (e) { syncState = 'off'; }
+  updateSyncBadge();
+}
+function syncBadge(){
+  const txt = { ok:'Progresso salvo na nuvem', wait:'Salvando…', off:'Sem conexão — salvo no aparelho' }[syncState];
+  return h('span',{class:'sync '+(syncState==='ok'?'':syncState),id:'sync-badge'}, h('i',{'aria-hidden':'true'}), txt);
+}
+function updateSyncBadge(){ const b = $('#sync-badge'); if (b) b.replaceWith(syncBadge()); }
+window.addEventListener('online', ()=>{ if (auth.token && syncState==='off') syncNow(); });
+
+function renderConta(mode='entrar'){
+  const box = $('#conta-box'); box.replaceChildren();
+  if (auth.user) {
+    const t = totals();
+    box.append(h('div',{class:'card',style:'display:grid;gap:10px'},
+      h('span',{class:'eyebrow'},'Minha conta'),
+      h('h1',{style:'font-size:1.5rem'}, auth.user.nome),
+      h('p',{class:'muted',style:'margin:0'}, auth.user.email),
+      syncBadge(),
+      h('p',{class:'note',style:'margin:0'}, `${t.t} ${t.t===1?'resposta':'respostas'} · ${Object.keys(store.caderno).length} no caderno de erros. Entre com este e-mail em outro celular ou computador para continuar de onde parou.`),
+      h('div',{class:'row'},
+        h('button',{class:'btn sec',onclick:async()=>{ try{ await api('/api/auth/logout',{method:'POST'}); }catch(e){} setAuth(null,null); toast('Você saiu da conta. O progresso continua neste aparelho.'); renderConta(); }},'Sair da conta'))));
+    const senha = h('input',{type:'password',autocomplete:'current-password',required:true,id:'del-senha'});
+    const msg = h('p',{class:'err',role:'alert'});
+    box.append(h('details',{},
+      h('summary',{},'Excluir minha conta'),
+      h('form',{class:'form',style:'margin-top:12px',onsubmit:async e=>{
+          e.preventDefault(); msg.textContent='';
+          try { await api('/api/account/delete',{method:'POST',body:JSON.stringify({senha:senha.value})});
+            setAuth(null,null); toast('Conta excluída. Apagamos seus dados do servidor.'); renderConta();
+          } catch(err){ msg.textContent = err.message; }
+        }},
+        h('p',{class:'note',style:'margin:0'},'Apaga seu nome, e-mail e progresso do servidor. O progresso neste aparelho continua.'),
+        h('label',{for:'del-senha'},'Confirme sua senha', senha), msg,
+        h('button',{class:'btn',type:'submit',style:'background:var(--bad);color:#fff;justify-self:start'},'Excluir conta'))));
+    return;
+  }
+  if (!loginAvailable) {
+    box.append(h('div',{class:'card empty'}, h('h2',{},'Login em breve'),
+      h('p',{class:'muted'},'Estamos ativando as contas. Seu progresso continua salvo neste aparelho.')));
+    return;
+  }
+  const isNew = mode === 'criar';
+  const nome = h('input',{id:'f-nome',autocomplete:'name',required:true,maxlength:'60'});
+  const email = h('input',{id:'f-email',type:'email',autocomplete:'email',required:true,maxlength:'120',inputmode:'email'});
+  const senha = h('input',{id:'f-senha',type:'password',autocomplete:isNew?'new-password':'current-password',required:true,minlength:isNew?'8':null,maxlength:'128'});
+  const msg = h('p',{class:'err',role:'alert'});
+  const btn = h('button',{class:'btn',type:'submit'}, isNew?'Criar conta grátis':'Entrar');
+  const form = h('form',{class:'form',onsubmit:async e=>{
+      e.preventDefault(); msg.textContent=''; btn.disabled = true;
+      try {
+        const body = isNew ? {nome:nome.value,email:email.value,senha:senha.value} : {email:email.value,senha:senha.value};
+        const d = await api(isNew?'/api/auth/register':'/api/auth/login',{method:'POST',body:JSON.stringify(body)});
+        setAuth(d.token, d.user);
+        mergeIntoStore(d.progresso);
+        await syncNow();
+        toast(isNew ? 'Conta criada! Seu progresso agora fica salvo na nuvem.' : 'Bem-vindo de volta, '+d.user.nome.split(' ')[0]+'!');
+        go('inicio');
+      } catch(err){ msg.textContent = err.message; btn.disabled = false; }
+    }},
+    isNew ? h('label',{for:'f-nome'},'Seu nome', nome) : null,
+    h('label',{for:'f-email'},'E-mail', email),
+    h('label',{for:'f-senha'}, isNew?'Crie uma senha (mínimo 8 caracteres)':'Senha', senha),
+    msg, btn,
+    isNew ? h('p',{class:'note',style:'margin:0'},'Guardamos só seu nome, e-mail e seu progresso nas questões. Não vendemos nem compartilhamos seus dados, e você pode excluir a conta quando quiser. ', h('a',{href:'/privacidade.html'},'Política de privacidade')) : null);
+  box.append(h('div',{class:'card',style:'display:grid;gap:14px'},
+    h('div',{style:'display:grid;gap:4px'},
+      h('h1',{style:'font-size:1.5rem'}, isNew?'Crie sua conta':'Entre na sua conta'),
+      h('p',{class:'muted',style:'margin:0'},'Com a conta, seu progresso e caderno de erros ficam salvos e você estuda no celular e no computador.')),
+    h('div',{class:'seg',role:'group','aria-label':'Entrar ou criar conta'},
+      h('button',{type:'button','aria-pressed':String(!isNew),onclick:()=>renderConta('entrar')},'Entrar'),
+      h('button',{type:'button','aria-pressed':String(isNew),onclick:()=>renderConta('criar')},'Criar conta')),
+    form));
+  if (!isNew) box.append(h('p',{class:'note'},'Esqueceu a senha? Por enquanto, crie uma conta nova com outro e-mail. A recuperação por e-mail chega numa próxima versão.'));
+}
 
 let QUESTIONS = [];
 const MATERIAS_ORDEM = ['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Conhecimentos do Ceará','Legislação do Ceará','Legislação de Fortaleza','Administração Pública','Noções de Arquivologia','Direito Constitucional','Direito Administrativo','Ética no Serviço Público','SUS','Saúde: ACS e ACE','Conhecimentos Pedagógicos'];
@@ -304,6 +463,7 @@ function go(view, opts={}){
   if (view === 'simulado') renderSimSetup();
   if (view === 'erros') renderErros();
   if (view === 'desempenho') renderDesempenho();
+  if (view === 'conta') renderConta();
   window.scrollTo({ top:0 });
 }
 document.addEventListener('click', e => {
@@ -646,7 +806,8 @@ function renderDesempenho(){
   if (fracos.length) box.append(h('div',{class:'card'},
     h('h2',{style:'font-size:1.1rem;margin-bottom:6px'},'Assuntos para reforçar'),
     h('table',{}, h('tbody',{}, ...fracos.map(([k,v])=>h('tr',{}, h('td',{},k), h('td',{class:'num'},pct(v.a,v.t)+'%')))))));
-  box.append(h('p',{class:'note'},'Seu progresso fica salvo neste aparelho. Em breve: conta para sincronizar entre celular e computador.'));
+  if (auth.user) box.append(syncBadge());
+  else box.append(h('p',{class:'note'},'Seu progresso fica salvo neste aparelho. ', h('button',{class:'btn ghost',style:'padding:0;color:var(--brand)','data-go':'conta'},'Crie uma conta grátis'),' para não perder nada ao trocar de celular.'));
 }
 
 /* ================= Reportar erro ================= */
@@ -679,16 +840,23 @@ function openReport(q){
 document.addEventListener('keydown', e => { if (e.key==='Escape') $('#modal-root').replaceChildren(); });
 
 /* ================= Início do app ================= */
+renderAcctButton();
+fetch('/api/health').then(r=>r.json()).then(hh=>{ loginAvailable = !!hh.login; }).catch(()=>{});
 fetch('/api/questions').then(r=>r.json()).then(list=>{
   QUESTIONS = Array.isArray(list) ? list : [];
   setMaterias();
   go('inicio');
+  if (auth.token) api('/api/me').then(d=>{
+    setAuth(auth.token, d.user); mergeIntoStore(d.progresso); scheduleSync(300);
+    if (current === 'inicio') renderInicio();
+  }).catch(()=>{ syncState = auth.token ? 'off' : 'ok'; });
 }).catch(()=>{
   $('#app').replaceChildren(h('div',{class:'card empty'},
     h('h2',{},'Não foi possível carregar as questões'),
     h('p',{class:'muted'},'Verifique sua internet e toque em tentar de novo. Se o servidor estava parado, ele pode levar até 1 minuto para acordar.'),
     h('button',{class:'btn',onclick:()=>location.reload()},'Tentar de novo')));
 });
+if ('serviceWorker' in navigator) window.addEventListener('load', ()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
 })();
 </script>
 </body>

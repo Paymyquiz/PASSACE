@@ -1,21 +1,17 @@
-// Passa CE – servidor sem dependências externas (Node 18+)
+// Passa CE – servidor (Node 18+). Única dependência: pg (só usada quando há DATABASE_URL).
 // Rodar: node server.js   |   Render: Start Command = node server.js
+// Variáveis no Render (Environment): DATABASE_URL = conexão do Supabase (NUNCA no código)
 'use strict';
 
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
+const db = require('./db');
 
 const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const QUESTIONS_FILE = path.join(__dirname, 'data', 'questions.json');
-
-// Supabase é opcional. Configure no Render (Environment):
-//   SUPABASE_URL=https://xxxx.supabase.co
-//   SUPABASE_SERVICE_ROLE_KEY=...   (NUNCA coloque esta chave no código)
-const SUPABASE_URL = (process.env.SUPABASE_URL || '').replace(/\/$/, '');
-const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
-const HAS_DB = Boolean(SUPABASE_URL && SUPABASE_KEY);
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -26,13 +22,16 @@ const MIME = {
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.ico': 'image/x-icon',
+  '.txt': 'text/plain; charset=utf-8',
 };
 
 // ---------- Questões ----------
 let questions = [];
+let questionIds = new Set();
 function loadQuestions() {
   try {
     questions = JSON.parse(fs.readFileSync(QUESTIONS_FILE, 'utf8'));
+    questionIds = new Set(questions.map((q) => q.id));
     console.log(`[passa-ce] ${questions.length} questões carregadas`);
   } catch (err) {
     console.error('[passa-ce] Erro ao ler data/questions.json:', err.message);
@@ -41,35 +40,74 @@ function loadQuestions() {
 }
 loadQuestions();
 
-// ---------- Reportes de erro ----------
-const memoryReports = []; // usado quando o Supabase não está configurado
-const reportHits = new Map(); // limite por IP
-
-function rateLimited(ip, max = 20, windowMs = 60 * 60 * 1000) {
+// ---------- Limites por IP ----------
+const buckets = new Map();
+function rateLimited(key, max, windowMs) {
   const now = Date.now();
-  const hits = (reportHits.get(ip) || []).filter((t) => now - t < windowMs);
+  const hits = (buckets.get(key) || []).filter((t) => now - t < windowMs);
   hits.push(now);
-  reportHits.set(ip, hits);
+  buckets.set(key, hits);
   return hits.length > max;
 }
+setInterval(() => {
+  const now = Date.now();
+  for (const [k, hits] of buckets) if (!hits.some((t) => now - t < 3600000)) buckets.delete(k);
+}, 600000).unref();
 
-async function saveReport(report) {
-  if (!HAS_DB) {
-    memoryReports.push(report);
-    console.log('[passa-ce] reporte (memória):', JSON.stringify(report));
-    return;
-  }
-  const res = await fetch(`${SUPABASE_URL}/rest/v1/passace_reports`, {
-    method: 'POST',
-    headers: {
-      apikey: SUPABASE_KEY,
-      Authorization: `Bearer ${SUPABASE_KEY}`,
-      'Content-Type': 'application/json',
-      Prefer: 'return=minimal',
-    },
-    body: JSON.stringify(report),
+// ---------- Senhas (scrypt, embutido no Node) ----------
+function hashPassword(senha) {
+  return new Promise((resolve, reject) => {
+    const salt = crypto.randomBytes(16);
+    crypto.scrypt(senha, salt, 64, (err, key) => (err ? reject(err) : resolve(`scrypt$${salt.toString('hex')}$${key.toString('hex')}`)));
   });
-  if (!res.ok) throw new Error(`Supabase respondeu ${res.status}`);
+}
+function verifyPassword(senha, stored) {
+  return new Promise((resolve) => {
+    const [alg, saltHex, hashHex] = String(stored || '').split('$');
+    if (alg !== 'scrypt' || !saltHex || !hashHex) return resolve(false);
+    crypto.scrypt(senha, Buffer.from(saltHex, 'hex'), 64, (err, key) => {
+      if (err) return resolve(false);
+      const expected = Buffer.from(hashHex, 'hex');
+      resolve(expected.length === key.length && crypto.timingSafeEqual(expected, key));
+    });
+  });
+}
+const DUMMY_HASH = 'scrypt$' + '00'.repeat(16) + '$' + '00'.repeat(64);
+
+// ---------- Validação ----------
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const cleanEmail = (v) => String(v || '').trim().toLowerCase().slice(0, 120);
+const cleanNome = (v) => String(v || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+
+function sanitizeProgress(raw) {
+  const out = { stats: {}, caderno: {}, prova: null };
+  if (!raw || typeof raw !== 'object') return out;
+  const nat = (n) => Math.max(0, Math.min(100000, Math.floor(Number(n) || 0)));
+  if (raw.stats && typeof raw.stats === 'object') {
+    for (const [id, s] of Object.entries(raw.stats)) {
+      if (!questionIds.has(id) || !s || typeof s !== 'object') continue;
+      out.stats[id] = { a: nat(s.a), e: nat(s.e) };
+    }
+  }
+  if (raw.caderno && typeof raw.caderno === 'object') {
+    for (const [id, v] of Object.entries(raw.caderno)) if (questionIds.has(id)) out.caderno[id] = Math.min(5, nat(v));
+  }
+  if (raw.prova && typeof raw.prova === 'object') {
+    const data = String(raw.prova.data || '');
+    out.prova = { nome: String(raw.prova.nome || '').slice(0, 80), data: /^\d{4}-\d{2}-\d{2}$/.test(data) ? data : '' };
+  }
+  return out;
+}
+
+// Junta o que veio do aparelho com o que está no servidor sem perder respostas:
+// contadores ficam com o maior valor; caderno e prova vêm do aparelho (estado mais recente).
+function mergeProgress(server, client) {
+  const out = { stats: { ...(server?.stats || {}) }, caderno: client.caderno, prova: client.prova || server?.prova || null };
+  for (const [id, s] of Object.entries(client.stats)) {
+    const o = out.stats[id] || { a: 0, e: 0 };
+    out.stats[id] = { a: Math.max(o.a, s.a), e: Math.max(o.e, s.e) };
+  }
+  return out;
 }
 
 // ---------- Utilidades HTTP ----------
@@ -84,7 +122,7 @@ function readBody(req, limit = 10_000) {
     req.on('data', (chunk) => {
       body += chunk;
       if (body.length > limit) {
-        reject(new Error('corpo muito grande'));
+        reject(Object.assign(new Error('corpo muito grande'), { status: 413 }));
         req.destroy();
       }
     });
@@ -92,10 +130,22 @@ function readBody(req, limit = 10_000) {
     req.on('error', reject);
   });
 }
+async function readJson(req, limit) {
+  try {
+    return JSON.parse(await readBody(req, limit));
+  } catch (err) {
+    if (err.status === 413) throw err;
+    throw Object.assign(new Error('json inválido'), { status: 400 });
+  }
+}
 
 function clientIp(req) {
   const fwd = req.headers['x-forwarded-for'];
   return (fwd ? String(fwd).split(',')[0] : req.socket.remoteAddress || '').trim();
+}
+function bearer(req) {
+  const m = /^Bearer\s+(.+)$/i.exec(req.headers.authorization || '');
+  return m ? m[1].trim() : '';
 }
 
 function serveStatic(req, res, pathname) {
@@ -110,69 +160,146 @@ function serveStatic(req, res, pathname) {
       // SPA: qualquer rota desconhecida devolve o app
       fs.readFile(path.join(PUBLIC_DIR, 'index.html'), (e2, html) => {
         if (e2) return res.writeHead(404).end('Não encontrado');
-        res.writeHead(200, { 'Content-Type': MIME['.html'] }).end(html);
+        res.writeHead(200, { 'Content-Type': MIME['.html'], 'Cache-Control': 'no-cache' }).end(html);
       });
       return;
     }
-    const type = MIME[path.extname(file).toLowerCase()] || 'application/octet-stream';
-    res.writeHead(200, { 'Content-Type': type, 'Cache-Control': 'public, max-age=300' });
+    const ext = path.extname(file).toLowerCase();
+    const type = MIME[ext] || 'application/octet-stream';
+    // HTML e service worker sempre conferem versão nova; o resto pode ficar 5 min em cache
+    const cache = ext === '.html' || rel === 'sw.js' ? 'no-cache' : 'public, max-age=300';
+    res.writeHead(200, { 'Content-Type': type, 'Cache-Control': cache });
     res.end(data);
   });
 }
 
+const LOGIN_OFF = 'O login ainda está sendo ativado. Seu progresso continua salvo neste aparelho.';
+const publicUser = (u) => ({ nome: u.nome, email: u.email });
+
 // ---------- Rotas ----------
 const REPORT_REASONS = ['gabarito_errado', 'enunciado_confuso', 'desatualizada', 'outro'];
 
+async function handleApi(req, res, url) {
+  const { pathname } = url;
+  const ip = clientIp(req);
+
+  if (pathname === '/api/health') {
+    return sendJson(res, 200, { ok: true, questoes: questions.length, banco: db.getMode(), login: db.canLogin() });
+  }
+
+  if (pathname === '/api/questions' && req.method === 'GET') {
+    const materia = url.searchParams.get('materia');
+    const banca = url.searchParams.get('banca');
+    let list = questions;
+    if (materia) list = list.filter((q) => q.materia === materia);
+    if (banca) list = list.filter((q) => q.banca_estilo === banca);
+    return sendJson(res, 200, list);
+  }
+
+  if (pathname === '/api/report' && req.method === 'POST') {
+    if (rateLimited('report:' + ip, 20, 3600000)) return sendJson(res, 429, { erro: 'Você enviou muitos reportes. Tente de novo mais tarde.' });
+    const data = await readJson(req);
+    const questionId = String(data.question_id || '').slice(0, 40);
+    const reason = REPORT_REASONS.includes(data.reason) ? data.reason : 'outro';
+    const note = String(data.note || '').slice(0, 500);
+    if (!questionIds.has(questionId)) return sendJson(res, 400, { erro: 'Questão não encontrada.' });
+    const user = db.canLogin() ? await db.getSessionUser(bearer(req)) : null;
+    await db.saveReport({ question_id: questionId, reason, note, user_id: user ? user.id : null });
+    return sendJson(res, 201, { ok: true });
+  }
+
+  // ----- Conta -----
+  if (pathname.startsWith('/api/auth/') || pathname === '/api/me' || pathname === '/api/progress' || pathname === '/api/account/delete') {
+    if (!db.canLogin()) return sendJson(res, 503, { erro: LOGIN_OFF });
+  }
+
+  if (pathname === '/api/auth/register' && req.method === 'POST') {
+    if (rateLimited('reg:' + ip, 10, 3600000)) return sendJson(res, 429, { erro: 'Muitas contas criadas daqui. Tente mais tarde.' });
+    const data = await readJson(req);
+    const nome = cleanNome(data.nome);
+    const email = cleanEmail(data.email);
+    const senha = String(data.senha || '');
+    if (nome.length < 2) return sendJson(res, 400, { erro: 'Digite seu nome.' });
+    if (!EMAIL_RE.test(email)) return sendJson(res, 400, { erro: 'Digite um e-mail válido.' });
+    if (senha.length < 8 || senha.length > 128) return sendJson(res, 400, { erro: 'A senha precisa ter pelo menos 8 caracteres.' });
+    let user;
+    try {
+      user = await db.createUser({ nome, email, senhaHash: await hashPassword(senha) });
+    } catch (err) {
+      if (err.code === 'EMAIL_EXISTS') return sendJson(res, 409, { erro: 'Este e-mail já tem conta. Toque em "Entrar".' });
+      throw err;
+    }
+    const token = await db.createSession(user.id);
+    return sendJson(res, 201, { token, user: publicUser(user), progresso: null });
+  }
+
+  if (pathname === '/api/auth/login' && req.method === 'POST') {
+    if (rateLimited('login:' + ip, 20, 15 * 60000)) return sendJson(res, 429, { erro: 'Muitas tentativas. Espere 15 minutos.' });
+    const data = await readJson(req);
+    const email = cleanEmail(data.email);
+    const senha = String(data.senha || '').slice(0, 128);
+    const user = EMAIL_RE.test(email) ? await db.findUserByEmail(email) : null;
+    const ok = await verifyPassword(senha, user ? user.senha_hash : DUMMY_HASH);
+    if (!user || !ok) return sendJson(res, 401, { erro: 'E-mail ou senha incorretos.' });
+    const token = await db.createSession(user.id);
+    return sendJson(res, 200, { token, user: publicUser(user), progresso: await db.getProgress(user.id) });
+  }
+
+  if (pathname === '/api/auth/logout' && req.method === 'POST') {
+    await db.deleteSession(bearer(req));
+    return sendJson(res, 200, { ok: true });
+  }
+
+  if (pathname === '/api/me' && req.method === 'GET') {
+    const user = await db.getSessionUser(bearer(req));
+    if (!user) return sendJson(res, 401, { erro: 'Sessão expirada. Entre de novo.' });
+    return sendJson(res, 200, { user: publicUser(user), progresso: await db.getProgress(user.id) });
+  }
+
+  if (pathname === '/api/progress' && req.method === 'PUT') {
+    const user = await db.getSessionUser(bearer(req));
+    if (!user) return sendJson(res, 401, { erro: 'Sessão expirada. Entre de novo.' });
+    if (rateLimited('prog:' + user.id, 120, 3600000)) return sendJson(res, 429, { erro: 'Sincronização muito frequente.' });
+    const client = sanitizeProgress(await readJson(req, 500_000));
+    const merged = mergeProgress(await db.getProgress(user.id), client);
+    await db.saveProgress(user.id, merged);
+    return sendJson(res, 200, { ok: true, progresso: merged });
+  }
+
+  if (pathname === '/api/account/delete' && req.method === 'POST') {
+    const user = await db.getSessionUser(bearer(req));
+    if (!user) return sendJson(res, 401, { erro: 'Sessão expirada. Entre de novo.' });
+    if (rateLimited('del:' + ip, 10, 3600000)) return sendJson(res, 429, { erro: 'Muitas tentativas. Tente mais tarde.' });
+    const data = await readJson(req);
+    const full = await db.findUserByEmail(user.email);
+    if (!full || !(await verifyPassword(String(data.senha || ''), full.senha_hash))) return sendJson(res, 401, { erro: 'Senha incorreta.' });
+    await db.deleteUser(user.id);
+    return sendJson(res, 200, { ok: true });
+  }
+
+  return sendJson(res, 404, { erro: 'Rota não encontrada.' });
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
-  const { pathname } = url;
-
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
-
+  res.setHeader('X-Frame-Options', 'DENY');
   try {
-    if (pathname === '/api/health') {
-      return sendJson(res, 200, { ok: true, questoes: questions.length, banco: HAS_DB ? 'supabase' : 'memoria' });
-    }
-
-    if (pathname === '/api/questions' && req.method === 'GET') {
-      const materia = url.searchParams.get('materia');
-      const banca = url.searchParams.get('banca');
-      let list = questions;
-      if (materia) list = list.filter((q) => q.materia === materia);
-      if (banca) list = list.filter((q) => q.banca_estilo === banca);
-      return sendJson(res, 200, list);
-    }
-
-    if (pathname === '/api/report' && req.method === 'POST') {
-      if (rateLimited(clientIp(req))) {
-        return sendJson(res, 429, { erro: 'Você enviou muitos reportes. Tente de novo mais tarde.' });
-      }
-      let data;
-      try {
-        data = JSON.parse(await readBody(req));
-      } catch {
-        return sendJson(res, 400, { erro: 'Dados inválidos.' });
-      }
-      const questionId = String(data.question_id || '').slice(0, 40);
-      const reason = REPORT_REASONS.includes(data.reason) ? data.reason : 'outro';
-      const note = String(data.note || '').slice(0, 500);
-      if (!questions.some((q) => q.id === questionId)) {
-        return sendJson(res, 400, { erro: 'Questão não encontrada.' });
-      }
-      await saveReport({ question_id: questionId, reason, note, created_at: new Date().toISOString() });
-      return sendJson(res, 201, { ok: true });
-    }
-
-    if (pathname.startsWith('/api/')) return sendJson(res, 404, { erro: 'Rota não encontrada.' });
-
-    return serveStatic(req, res, pathname);
+    if (url.pathname.startsWith('/api/')) return await handleApi(req, res, url);
+    return serveStatic(req, res, url.pathname);
   } catch (err) {
+    if (err.status === 400) return sendJson(res, 400, { erro: 'Dados inválidos.' });
+    if (err.status === 413) return sendJson(res, 413, { erro: 'Dados grandes demais.' });
     console.error('[passa-ce] erro:', err);
     return sendJson(res, 500, { erro: 'Erro interno. Tente novamente.' });
   }
 });
 
-server.listen(PORT, () => {
-  console.log(`[passa-ce] rodando na porta ${PORT} | banco: ${HAS_DB ? 'Supabase' : 'memória (configure SUPABASE_URL)'}`);
-});
+db.init()
+  .catch((err) => console.error('[passa-ce] banco indisponível, login desligado:', err.message))
+  .finally(() => {
+    server.listen(PORT, () => {
+      console.log(`[passa-ce] rodando na porta ${PORT} | banco: ${db.getMode()} | login: ${db.canLogin() ? 'ligado' : 'desligado (falta DATABASE_URL)'}`);
+    });
+  });

@@ -2,7 +2,7 @@
 
 Plataforma de estudos para concursos públicos do Ceará (Fortaleza e interior).
 
-**Versão 0.4** – 653 questões revisadas, 12 bancas, 15 matérias (inclui Legislação do Ceará e de Fortaleza, Raciocínio Lógico, Arquivologia, ACS/ACE, Pedagogia, Direito e Ética), alternativas embaralhadas.
+**Versão 0.5** – 653 questões revisadas, 12 bancas, 15 matérias, login opcional com progresso na nuvem, funciona sem internet (PWA).
 
 ## O que já funciona
 - Questões comentadas no estilo das bancas cearenses (Consulpam, IMPARH, UECE-CEV, IDECAN)
@@ -40,3 +40,6 @@ Sem Supabase o app funciona normalmente; os reportes ficam só no log do servido
 - Toda questão tem: banca/estilo, matéria, assunto, nível, dificuldade, origem, fonte, status e comentário.
 - Provas reais: só da fonte oficial (site da banca/órgão), gabarito definitivo, anuladas marcadas.
 - Nunca copiar comentários de outros sites de questões.
+
+## Login (v0.5)
+No Render, serviço **passa-ce** → Environment → adicionar `DATABASE_URL` (a conexão do Supabase; pode ser a mesma do Pay My Quiz). As tabelas `passace_*` são criadas sozinhas ao iniciar. Sem essa variável o app funciona, mas a conta fica desligada.

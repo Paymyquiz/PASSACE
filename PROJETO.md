@@ -37,14 +37,18 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 - ⚠️ Legislação de Fortaleza conferida em cópias oficiais atualizadas até 2021 (Estatuto 6.794/1990 e Lei Orgânica); LC 382/2023 (licença-paternidade) não foi lida. Professor precisa conferir antes de vender.
 - Constituição do Ceará conferida contra as emendas até a EC 136/2026; Estatuto 9.826/1974 na compilação INESP 2025.
 - Treino com comentário, simulado com nota por matéria, caderno de erros (sai após 2 acertos seguidos), contagem regressiva, desempenho por matéria/assunto, reportar erro, alternativas embaralhadas, PWA
-- Progresso do aluno salvo só no aparelho (localStorage)
-- Reportes de erro vão só para o log do servidor (Supabase ainda não ligado)
+- **v0.5: login opcional** (nome, e-mail, senha com scrypt) + progresso sincronizado na nuvem (tabelas `passace_users`, `passace_sessions`, `passace_progress`, `passace_reports` no mesmo Supabase do Pay My Quiz, com RLS). Sem conta, progresso fica só no aparelho.
+- Login só liga quando existir `DATABASE_URL` no Render (serviço passa-ce). Sem ela, o app funciona e a conta aparece como "em breve".
+- PWA instalável: ícones PNG (192/512/maskable), service worker (abre e treina sem internet), página `/privacidade.html` (LGPD)
 - Todas as questões com `status: revisao_pendente` (revisadas por IA, falta revisão humana)
 
 ## Próximas tarefas (em ordem)
 - [ ] **Revisão humana**: um professor confere as 653 questões (prioridade: Legislação de Fortaleza e do Ceará) antes de cobrar
 - [ ] **Ligar o Supabase**: rodar `supabase/schema.sql`, configurar `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY` no Render, mover as questões para a tabela `passace_questions`
-- [ ] **Login** (e-mail + senha) para o progresso não se perder ao trocar de aparelho
+- [x] **Login** (e-mail + senha) com sincronização – v0.5
+- [ ] **Recuperar senha por e-mail** (precisa de serviço de e-mail, ex.: Resend, com chave em variável de ambiente)
+- [ ] **APK / Play Store** via PWABuilder (TWA). Depois de gerar, colocar o `assetlinks.json` em `public/.well-known/` para tirar a barra de endereço
+- [ ] Contato do responsável (e-mail) na página de privacidade — obrigatório para a Play Store
 - [ ] **Tela de admin** (senha em variável de ambiente): ver reportes, corrigir/aprovar/apagar questões; questão com 3+ reportes sai do sorteio
 - [ ] **Chegar a 1.000 questões**: mais Ética, Direito, Matemática; cargos de Enfermagem/Técnico, Guarda Municipal, Professor por disciplina
 - [ ] **Filtro por cargo/nível** (fundamental, médio, superior)
@@ -56,6 +60,7 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 - A atualização automática do Render não dispara com push no GitHub. Até o dono reconectar o repositório no Render (Settings → Repository, via conta do GitHub), o deploy é disparado manualmente.
 
 ## Histórico
+- **v0.5** – Login opcional + sincronização entre aparelhos, excluir conta (LGPD), PWA instalável (ícones, offline, privacidade)
 - **v0.4** – +278 questões revisadas (Legislação do Ceará e de Fortaleza com pesquisa no texto oficial, Raciocínio Lógico, Arquivologia, SUS, Adm. Pública, Português, Informática, Ceará, Pedagogia). 2 removidas na revisão, ~20 corrigidas.
 - **v0.3** – +200 questões revisadas (8 correções, 0 removidas): ACS/ACE, Pedagogia, Direito Const./Adm., Ética; bancas FGV, Cebraspe, Instituto AOCP, IBFC
 - **v0.2** – 132 questões novas revisadas, 4 bancas novas, Administração Pública, alternativas embaralhadas, treino por banca
