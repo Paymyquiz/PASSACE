@@ -1,6 +1,6 @@
 {
   "name": "passa-ce",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Passa CE – estudos para concursos do Ceará",
   "main": "server.js",
   "private": true,

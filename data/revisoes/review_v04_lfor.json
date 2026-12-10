@@ -1,0 +1,69 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 33,
+ "corrigir": [
+  {
+   "id": "lfor-303",
+   "motivo": "A transferência (passagem para cargo de outro quadro sem concurso) é forma de provimento incompatível com a CF/88 (Súmula Vinculante 43); não convém cobrá-la como instituto vigente. Troquei a resposta por promoção, que também consta dos arts. 7º, II, e 39, III.",
+   "campos": {
+    "alternativas": [
+     "Reintegração.",
+     "Aposentadoria.",
+     "Exoneração.",
+     "Promoção."
+    ],
+    "comentario": "A promoção consta do art. 7º, II (provimento), e do art. 39, III (vacância), da Lei 6.794/1990, assim como a readaptação: o servidor passa a ocupar um cargo e deixa vago o anterior. A reintegração é só forma de provimento; aposentadoria e exoneração são só causas de vacância."
+   }
+  },
+  {
+   "id": "lfor-308",
+   "motivo": "O comentário explicava a transferência como instituto vigente, mas ela é incompatível com a CF/88 (SV 43). Reescrito sem depender dela.",
+   "campos": {
+    "comentario": "Conforme o art. 27 da Lei 6.794/1990, readaptação é a passagem do servidor para outra carreira, de referência de igual valor salarial, mais compatível com sua capacidade funcional, verificada em inspeção médica. A reversão, por outro lado, é o reingresso do aposentado (art. 31), e a recondução decorre da reintegração do anterior ocupante (art. 36, §1º)."
+   }
+  },
+  {
+   "id": "lfor-309",
+   "motivo": "O comentário não citava o dispositivo que trata do ocupante do cargo (art. 37, §1º). Ajustado.",
+   "campos": {
+    "comentario": "Pelo art. 37 da Lei 6.794/1990, reintegração é a reinvestidura no cargo anteriormente ocupado quando invalidada a demissão, com ressarcimento de todas as vantagens. Encontrando-se provido o cargo, o ocupante é reconduzido ao cargo de origem (art. 37, §1º, e art. 36, §1º), sem prejuízo das outras saídas que o §1º prevê."
+   }
+  },
+  {
+   "id": "lfor-314",
+   "motivo": "A expressão 'independentemente de solicitação' não foi confirmada no texto do art. 71. Retirada do comentário.",
+   "campos": {
+    "comentario": "O art. 71 da Lei 6.794/1990 prevê licença sem remuneração ao servidor cujo cônjuge ou companheiro for mandado servir em outro ponto do território nacional ou no exterior. O §1º afasta a licença quando o deslocamento é para município da Região Metropolitana de Fortaleza."
+   }
+  },
+  {
+   "id": "lfor-328",
+   "motivo": "O número de vereadores (43) depende da população (art. 29, IV, da CF) e pode mudar por emenda. Reformulei a questão para cobrar o sistema de eleição (art. 16) e a duração da legislatura (art. 18), que não dependem do número.",
+   "campos": {
+    "enunciado": "De acordo com a Lei Orgânica do Município de Fortaleza, os vereadores que compõem a Câmara Municipal são eleitos pelo sistema:",
+    "alternativas": [
+     "proporcional, e cada legislatura tem a duração de quatro anos.",
+     "majoritário, e cada legislatura tem a duração de quatro anos.",
+     "proporcional, e cada legislatura tem a duração de dois anos.",
+     "majoritário, e cada legislatura tem a duração de cinco anos."
+    ],
+    "correta": 0,
+    "comentario": "O art. 16 da Lei Orgânica do Município de Fortaleza dispõe que os vereadores, representantes da comunidade, são eleitos pelo sistema proporcional, e o art. 18 fixa em quatro anos a duração de cada legislatura. O sistema majoritário é o usado na eleição do Prefeito."
+   }
+  },
+  {
+   "id": "lfor-330",
+   "motivo": "O art. 24 da LOM (redação da Emenda 18/2020) diz 'em caso de urgência e de interesse público relevante' (conjunção 'e', não 'ou'). Enunciado e comentário ajustados ao texto.",
+   "campos": {
+    "enunciado": "Em caso de urgência e de interesse público relevante, a convocação extraordinária da Câmara Municipal de Fortaleza, conforme a Lei Orgânica, será feita:",
+    "comentario": "O art. 24 da Lei Orgânica do Município de Fortaleza atribui a convocação extraordinária ao Prefeito, ao Presidente da Câmara ou à maioria absoluta da Casa, em caso de urgência e de interesse público relevante. Na sessão extraordinária, a Câmara delibera somente sobre a matéria para a qual foi convocada."
+   }
+  }
+ ],
+ "remover": [
+  {
+   "id": "lfor-331",
+   "motivo": "O art. 25-B da LOM (Emenda 18/2020) permite a reeleição da Mesa 'independentemente de legislatura', mas o STF (ADIs/ADPFs sobre Mesas legislativas, aplicadas também a Câmaras Municipais) limita a uma única reeleição consecutiva para o mesmo cargo. A alternativa dada como correta pode ser inconstitucional, e não se sabe se a LOM foi alterada depois de 2021. Duvidosa: removida."
+  }
+ ]
+}

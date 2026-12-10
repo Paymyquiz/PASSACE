@@ -1,0 +1,21 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 38,
+ "corrigir": [
+  {
+   "id": "lce-331",
+   "motivo": "Datas do caput do art. 47 confirmadas na redação atual (dada pela EC 105/2020), mas o comentário afirmava, sem fonte verificada, que as mesmas datas constam do Regimento Interno. Trecho retirado e redação atual citada.",
+   "campos": {
+    "comentario": "O caput do art. 47 da Constituição do Ceará, na redação dada pela EC 105/2020, fixa as reuniões anuais da Assembleia Legislativa de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro. São as mesmas datas previstas para o Congresso Nacional no art. 57 da Constituição Federal."
+   }
+  },
+  {
+   "id": "lce-320",
+   "motivo": "Comentário impreciso: o art. 202, I, atribui a competência privativa para demissão e cassação aos Chefes dos Poderes Legislativo e Executivo (não a qualquer 'chefe de Poder') e, no inciso II, aos dirigentes de autarquias.",
+   "campos": {
+    "comentario": "O art. 202, IV, da Lei 9.826/1974 atribui aos chefes de unidades administrativas a aplicação de repreensão, suspensão até 30 dias e multa correspondente. A demissão e a cassação de aposentadoria ou de disponibilidade são privativas dos Chefes dos Poderes Legislativo e Executivo e dos dirigentes de autarquias (art. 202, I e II)."
+   }
+  }
+ ],
+ "remover": []
+}

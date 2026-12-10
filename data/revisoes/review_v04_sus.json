@@ -1,0 +1,31 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 37,
+ "corrigir": [
+  {
+   "id": "sus-303",
+   "motivo": "O art. 5º, III, da Lei 8.080/1990 teve redação dada pela Lei 15.571/2026, que acrescentou 'e com o estímulo ao autocuidado responsável'. O item III reproduzia a redação antiga, de forma incompleta; atualizado para a redação vigente (gabarito mantido).",
+   "campos": {
+    "enunciado": "Considerando os objetivos do Sistema Único de Saúde previstos no art. 5º da Lei nº 8.080/1990, analise as assertivas.\nI. A identificação e a divulgação dos fatores condicionantes e determinantes da saúde.\nII. A execução exclusiva, pelo Poder Público, de todas as ações de saúde, sendo vedada qualquer participação da iniciativa privada.\nIII. A assistência às pessoas por intermédio de ações de promoção, proteção e recuperação da saúde, com a realização integrada das ações assistenciais e das atividades preventivas e com o estímulo ao autocuidado responsável.\nEstá(ão) correta(s):",
+    "comentario": "Os itens I e III correspondem aos incisos I e III do art. 5º da Lei nº 8.080/1990 (o inciso III tem redação dada pela Lei nº 15.571/2026, que incluiu o estímulo ao autocuidado responsável). O item II é falso: o art. 4º, § 2º, da mesma lei permite que a iniciativa privada participe do SUS em caráter complementar."
+   }
+  },
+  {
+   "id": "sus-330",
+   "motivo": "Gabarito correto, mas os arts. 6º e 7º da LC 141/2012 tiveram o caput reescrito pela LC 227/2026 (inclusão na base de cálculo da receita do imposto do art. 156-A da CF). Comentário atualizado para refletir a redação vigente.",
+   "campos": {
+    "comentario": "Arts. 6º e 7º da LC nº 141/2012 (redação dada pela LC nº 227/2026): os Estados aplicam, no mínimo, 12% e os Municípios, no mínimo, 15% das receitas indicadas na lei, que agora incluem a parcela que lhes cabe do imposto do art. 156-A da Constituição. É comum a banca inverter esses números."
+   }
+  },
+  {
+   "id": "sus-332",
+   "motivo": "A Portaria 4.279/2010 foi revogada por consolidação (art. 6º, I, da Portaria de Consolidação nº 3/2017), e seu conteúdo está no Anexo I da PRC 3. Enunciado ajustado para não indicar como vigente a portaria original. Conceitos (relações horizontais, APS como centro de comunicação, organização poliárquica) conferidos em material do MS/SES.",
+   "campos": {
+    "enunciado": "Sobre as Redes de Atenção à Saúde (RAS), conforme as diretrizes do Ministério da Saúde estabelecidas originalmente na Portaria nº 4.279/2010 (hoje consolidada na Portaria de Consolidação nº 3/2017), assinale a alternativa correta."
+   }
+  }
+ ],
+ "remover": [],
+ "antigas_corrigir": [],
+ "antigas_remover": []
+}

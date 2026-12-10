@@ -2,7 +2,7 @@
 
 Plataforma de estudos para concursos públicos do Ceará (Fortaleza e interior).
 
-**Versão 0.3** – 375 questões revisadas, 12 bancas, 11 matérias (inclui ACS/ACE, Pedagogia, Direito e Ética), alternativas embaralhadas.
+**Versão 0.4** – 653 questões revisadas, 12 bancas, 15 matérias (inclui Legislação do Ceará e de Fortaleza, Raciocínio Lógico, Arquivologia, ACS/ACE, Pedagogia, Direito e Ética), alternativas embaralhadas.
 
 ## O que já funciona
 - Questões comentadas no estilo das bancas cearenses (Consulpam, IMPARH, UECE-CEV, IDECAN)

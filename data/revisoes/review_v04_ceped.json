@@ -1,0 +1,42 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 35,
+ "corrigir": [
+  {
+   "id": "ce-301",
+   "motivo": "Comentário impreciso: Martim Soares Moreno integrou, ainda jovem, a própria expedição de 1603; não 'veio depois' apenas. O gabarito está mantido (ele não era o líder).",
+   "campos": {
+    "comentario": "Pero Coelho de Sousa liderou a expedição de 1603, ergueu o fortim de São Tiago e chamou a região de Nova Lusitânia, mas teve de recuar por causa da seca e da resistência indígena. Martim Soares Moreno participou dessa expedição ainda jovem, mas só voltou como comandante em 1611–1612, e é lembrado como o fundador do Ceará."
+   }
+  },
+  {
+   "id": "ce-303",
+   "motivo": "Comentário com detalhe não confirmado ('ritmo mais lento'); fontes descrevem passos mais suaves. Ajustado para o que é confirmado.",
+   "campos": {
+    "comentario": "O Torém é o ritual característico dos Tremembé, dançado em roda ao som do maracá. Os demais povos indígenas cearenses costumam praticar o Toré, ritual semelhante, mas distinto."
+   }
+  },
+  {
+   "id": "ce-304",
+   "motivo": "Comentário incompleto: os Anacé vivem em Caucaia, mas também em São Gonçalo do Amarante. Gabarito correto.",
+   "campos": {
+    "comentario": "Os Tapeba vivem em Caucaia, e os Jenipapo-Kanindé, em Aquiraz. A assertiva III está errada: os Anacé vivem na Região Metropolitana de Fortaleza, sobretudo em Caucaia e em São Gonçalo do Amarante, e não na Serra da Ibiapaba."
+   }
+  },
+  {
+   "id": "ce-310",
+   "motivo": "Data exata do decreto (4 de junho de 2017) não confirmada de forma consistente pelas fontes (há divergência sobre a data/número do decreto). Mantido só o ano, que é seguro.",
+   "campos": {
+    "comentario": "O Parque Estadual do Cocó foi regulamentado por decreto estadual em 2017 como unidade de conservação de proteção integral, abrangendo o manguezal do rio Cocó. O parque com cavernas na Ibiapaba é o Parque Nacional de Ubajara."
+   }
+  },
+  {
+   "id": "ped-311",
+   "motivo": "Comentário com afirmação incorreta: o Ideb pode subir pela melhora de apenas um dos componentes; dizer que 'só melhora se' os alunos aprenderem e avançarem é falso.",
+   "campos": {
+    "comentario": "O Ideb combina a taxa de aprovação, obtida no Censo Escolar, com as médias de desempenho no Saeb. Assim, o índice depende tanto do fluxo escolar quanto da aprendizagem medida nas avaliações."
+   }
+  }
+ ],
+ "remover": []
+}

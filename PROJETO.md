@@ -31,20 +31,22 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 5. Estudo solo **sem cronômetro por questão**. Simulado com tempo total (3 min/questão).
 6. Explicar tudo ao dono em português simples.
 
-## Estado atual – v0.3 (10/12/2026)
-- 375 questões: Português 60, Ceará 58, Matemática/RLM 53, Informática 42, ACS/ACE 40, Conhecimentos Pedagógicos 40, Direito Constitucional 22, SUS 18, Direito Administrativo 18, Administração Pública 16, Ética 8
-- 12 bancas (estilo): Consulpam, IMPARH, UECE-CEV, IDECAN, IDIB, FGV, FCC, Instituto AOCP, Instituto Objetiva, Cebraspe, CCV-UFC, IBFC
+## Estado atual – v0.4 (10/12/2026)
+- 653 questões: Português 82, Ceará 78, Pedagogia 60, Informática 59, SUS 58, Matemática 53, ACS/ACE 40, Legislação do Ceará 40, Raciocínio Lógico 40, Legislação de Fortaleza 39, Administração Pública 38, Direito Constitucional 22, Direito Administrativo 18, Arquivologia 18, Ética 8
+- 12 bancas (estilo): Consulpam 143, IMPARH 105, UECE-CEV 72, FGV 58, IDECAN 54, IDIB 45, Instituto AOCP 36, FCC 35, Cebraspe 29, CCV-UFC 26, Instituto Objetiva 25, IBFC 25
+- ⚠️ Legislação de Fortaleza conferida em cópias oficiais atualizadas até 2021 (Estatuto 6.794/1990 e Lei Orgânica); LC 382/2023 (licença-paternidade) não foi lida. Professor precisa conferir antes de vender.
+- Constituição do Ceará conferida contra as emendas até a EC 136/2026; Estatuto 9.826/1974 na compilação INESP 2025.
 - Treino com comentário, simulado com nota por matéria, caderno de erros (sai após 2 acertos seguidos), contagem regressiva, desempenho por matéria/assunto, reportar erro, alternativas embaralhadas, PWA
 - Progresso do aluno salvo só no aparelho (localStorage)
 - Reportes de erro vão só para o log do servidor (Supabase ainda não ligado)
 - Todas as questões com `status: revisao_pendente` (revisadas por IA, falta revisão humana)
 
 ## Próximas tarefas (em ordem)
-- [ ] **Revisão humana**: um professor confere as 375 questões antes de cobrar
+- [ ] **Revisão humana**: um professor confere as 653 questões (prioridade: Legislação de Fortaleza e do Ceará) antes de cobrar
 - [ ] **Ligar o Supabase**: rodar `supabase/schema.sql`, configurar `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY` no Render, mover as questões para a tabela `passace_questions`
 - [ ] **Login** (e-mail + senha) para o progresso não se perder ao trocar de aparelho
 - [ ] **Tela de admin** (senha em variável de ambiente): ver reportes, corrigir/aprovar/apagar questões; questão com 3+ reportes sai do sorteio
-- [ ] **Chegar a 600+ questões**: mais Ética, Adm. Pública, SUS, Direito; Raciocínio Lógico separado; Legislação de Fortaleza/Ceará (com fonte oficial)
+- [ ] **Chegar a 1.000 questões**: mais Ética, Direito, Matemática; cargos de Enfermagem/Técnico, Guarda Municipal, Professor por disciplina
 - [ ] **Filtro por cargo/nível** (fundamental, médio, superior)
 - [ ] **Salas de estudo por cidade** com ranking (diferencial para viralizar no WhatsApp)
 - [ ] **Pagamento**: Pacote do Concurso (R$ 19,90–29,90) via Pix; depois plano para cursinhos (R$ 150–300/mês)
@@ -54,6 +56,7 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 - A atualização automática do Render não dispara com push no GitHub. Até o dono reconectar o repositório no Render (Settings → Repository, via conta do GitHub), o deploy é disparado manualmente.
 
 ## Histórico
+- **v0.4** – +278 questões revisadas (Legislação do Ceará e de Fortaleza com pesquisa no texto oficial, Raciocínio Lógico, Arquivologia, SUS, Adm. Pública, Português, Informática, Ceará, Pedagogia). 2 removidas na revisão, ~20 corrigidas.
 - **v0.3** – +200 questões revisadas (8 correções, 0 removidas): ACS/ACE, Pedagogia, Direito Const./Adm., Ética; bancas FGV, Cebraspe, Instituto AOCP, IBFC
 - **v0.2** – 132 questões novas revisadas, 4 bancas novas, Administração Pública, alternativas embaralhadas, treino por banca
 - **v0.1** – primeira versão: 43 questões, treino, simulado, caderno de erros, contagem regressiva

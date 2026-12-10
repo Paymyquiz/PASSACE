@@ -1,0 +1,26 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 38,
+ "corrigir": [
+  {
+   "id": "pt-310",
+   "motivo": "Comentário afirma que o sentido de 'envergonhado' 'só cabe para pessoas', o que é impreciso (também se aplica a animais, por exemplo). Reformulado.",
+   "campos": {
+    "comentario": "O conectivo \"porém\" mostra que a chuva aliviou, mas não bastou para encher os reservatórios; logo, \"tímido\" indica volume pequeno, insuficiente. O sentido de \"envergonhado\" é o sentido próprio da palavra e não se aplica a um volume de chuva."
+   }
+  },
+  {
+   "id": "pt-311",
+   "motivo": "Norma-padrão: não se contrai a preposição com o artigo do sujeito de infinitivo ('do lixo ir' -> 'de o lixo ir').",
+   "campos": {
+    "comentario": "\"Embora\" introduz um fato que não impede o problema (concessão); \"já que\" apresenta o motivo de o lixo ir ao aterro (causa); \"Assim\" fecha o raciocínio (conclusão). O desconhecimento dos dias é a causa, e não a consequência."
+   }
+  }
+ ],
+ "remover": [
+  {
+   "id": "in-301",
+   "motivo": "Atalhos do Writer pt-BR não confirmados em fonte oficial específica (decisão do Claude: na dúvida, remove)."
+  }
+ ]
+}
