@@ -1,216 +1,3502 @@
 [
-{"id":"ce-001","banca_estilo":"IMPARH","materia":"Conhecimentos do Ceará","assunto":"História","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O dia 25 de março é feriado estadual no Ceará, chamado de Data Magna, porque nessa data, em 1884:",
-"alternativas":["foi fundada a cidade de Fortaleza","o Ceará aboliu a escravidão em seu território","foi inaugurado o Porto do Mucuripe","o Ceará foi elevado à condição de província"],"correta":1,
-"comentario":"O Ceará aboliu a escravidão em 25 de março de 1884, quatro anos antes da Lei Áurea (1888). Por isso José do Patrocínio o chamou de \"Terra da Luz\"."},
-
-{"id":"ce-002","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"História","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O jangadeiro que, em 1881, liderou a recusa dos jangadeiros em transportar escravizados no porto de Fortaleza, ficando conhecido como \"Dragão do Mar\", foi:",
-"alternativas":["José do Patrocínio","Francisco José do Nascimento","Padre Cícero Romão Batista","Antônio Conselheiro"],"correta":1,
-"comentario":"Francisco José do Nascimento, o Dragão do Mar, tornou-se símbolo do abolicionismo cearense. Hoje dá nome ao Centro Dragão do Mar de Arte e Cultura, em Fortaleza."},
-
-{"id":"ce-003","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"História","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Em 1º de janeiro de 1883, um município cearense libertou todos os seus escravizados, sendo o primeiro do Brasil a fazê-lo. Esse município, que mais tarde recebeu um nome ligado a esse fato, é:",
-"alternativas":["Redenção","Sobral","Aracati","Baturité"],"correta":0,
-"comentario":"A antiga vila de Acarape libertou seus escravizados em 1º de janeiro de 1883 e passou a se chamar Redenção, em homenagem ao fato."},
-
-{"id":"ce-004","banca_estilo":"UECE-CEV","materia":"Conhecimentos do Ceará","assunto":"Literatura e cultura","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O romance \"O Quinze\", publicado em 1930, retrata a grande seca que atingiu o Ceará em 1915. Sua autora, que mais tarde se tornou a primeira mulher eleita para a Academia Brasileira de Letras, é:",
-"alternativas":["Cecília Meireles","Clarice Lispector","Rachel de Queiroz","Cora Coralina"],"correta":2,
-"comentario":"Rachel de Queiroz, cearense de Fortaleza, publicou \"O Quinze\" aos 20 anos. Em 1977 tornou-se a primeira mulher a ingressar na Academia Brasileira de Letras."},
-
-{"id":"ce-005","banca_estilo":"IMPARH","materia":"Conhecimentos do Ceará","assunto":"Literatura e cultura","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"\"Iracema, a virgem dos lábios de mel\" é personagem do romance indianista \"Iracema\" (1865), escrito por um autor nascido em Messejana, hoje bairro de Fortaleza. Esse autor é:",
-"alternativas":["Machado de Assis","José de Alencar","Gonçalves Dias","Castro Alves"],"correta":1,
-"comentario":"José de Alencar nasceu em Messejana em 1829. \"Iracema\" é um dos principais romances indianistas do Romantismo brasileiro e símbolo do Ceará."},
-
-{"id":"ce-006","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Entre os estados abaixo, aquele que NÃO faz divisa com o Ceará é:",
-"alternativas":["Piauí","Rio Grande do Norte","Bahia","Pernambuco"],"correta":2,
-"comentario":"O Ceará faz divisa com o Piauí (oeste), Rio Grande do Norte e Paraíba (leste) e Pernambuco (sul). A Bahia não faz divisa com o Ceará."},
-
-{"id":"ce-007","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O maior açude do Ceará, construído no vale do principal rio do estado, é o:",
-"alternativas":["Açude Orós, no rio Acaraú","Açude Castanhão, no rio Jaguaribe","Açude Banabuiú, no rio Curu","Açude Cedro, no rio Jaguaribe"],"correta":1,
-"comentario":"O Castanhão, no rio Jaguaribe, é o maior açude do Ceará. O Jaguaribe é o principal rio do estado."},
-
-{"id":"ce-008","banca_estilo":"UECE-CEV","materia":"Conhecimentos do Ceará","assunto":"História","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Em 29 de maio de 1919, a observação de um eclipse solar em um município cearense ajudou a comprovar a Teoria da Relatividade Geral, de Albert Einstein. Esse município é:",
-"alternativas":["Crato","Quixadá","Sobral","Iguatu"],"correta":2,
-"comentario":"Cientistas observaram o eclipse em Sobral. As medições do desvio da luz das estrelas confirmaram a previsão de Einstein."},
-
-{"id":"ce-009","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O bioma predominante no território cearense, adaptado ao clima semiárido, é:",
-"alternativas":["Cerrado","Mata Atlântica","Pantanal","Caatinga"],"correta":3,
-"comentario":"A Caatinga cobre a maior parte do Ceará. É um bioma exclusivamente brasileiro, típico do semiárido nordestino."},
-
-{"id":"ce-010","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O estado do Ceará é dividido atualmente em quantos municípios?",
-"alternativas":["167","184","217","223"],"correta":1,
-"comentario":"O Ceará tem 184 municípios. Os outros números lembram estados vizinhos: o Rio Grande do Norte tem 167, a Paraíba 223 e o Piauí 224."},
-
-{"id":"ce-011","banca_estilo":"IDECAN","materia":"Conhecimentos do Ceará","assunto":"Economia","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O Porto do Pecém, parte do Complexo Industrial e Portuário do Pecém, está localizado no município de:",
-"alternativas":["Fortaleza","Aquiraz","São Gonçalo do Amarante","Paracuru"],"correta":2,
-"comentario":"O Pecém é distrito de São Gonçalo do Amarante, na Região Metropolitana de Fortaleza. O complexo também se estende por Caucaia."},
-
-{"id":"ce-012","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"A vila de Jericoacoara, um dos destinos turísticos mais procurados do Ceará, pertence ao município de:",
-"alternativas":["Camocim","Jijoca de Jericoacoara","Acaraú","Cruz"],"correta":1,
-"comentario":"Jericoacoara fica no município de Jijoca de Jericoacoara, no litoral oeste, e integra a Rota das Emoções."},
-
-{"id":"ce-013","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Cultura e religiosidade","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O município cearense que é um dos maiores centros de romaria do Nordeste, ligado à figura do Padre Cícero, é:",
-"alternativas":["Juazeiro do Norte","Canindé","Quixeramobim","Barbalha"],"correta":0,
-"comentario":"Juazeiro do Norte, no Cariri, recebe romeiros de todo o Nordeste por causa do Padre Cícero. Atenção: Canindé também é centro de romaria, mas ligado a São Francisco das Chagas."},
-
-{"id":"ce-014","banca_estilo":"UECE-CEV","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Localizado na região do Cariri, o Geopark Araripe se destaca por ter sido:",
-"alternativas":["o primeiro parque nacional criado no Brasil","o primeiro geoparque das Américas reconhecido pela UNESCO","a primeira reserva indígena demarcada no Nordeste","o primeiro sítio de energia eólica do país"],"correta":1,
-"comentario":"Em 2006, o Geopark Araripe foi o primeiro geoparque das Américas reconhecido pela UNESCO, famoso por seus fósseis da Chapada do Araripe."},
-
-{"id":"ce-015","banca_estilo":"IMPARH","materia":"Conhecimentos do Ceará","assunto":"Fortaleza","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"A padroeira de Fortaleza, homenageada em feriado municipal no dia 15 de agosto, é:",
-"alternativas":["Nossa Senhora Aparecida","Nossa Senhora da Assunção","Nossa Senhora de Fátima","Nossa Senhora das Dores"],"correta":1,
-"comentario":"Nossa Senhora da Assunção é a padroeira de Fortaleza. O nome remete à antiga Fortaleza de Nossa Senhora da Assunção, que deu origem à cidade."},
-
-{"id":"pt-001","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Crase","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Assinale a frase em que o uso do acento grave está correto:",
-"alternativas":["Fui à Fortaleza na semana passada.","Ele voltou à Bahia depois das férias.","Começou à chover no fim da tarde.","Entreguei o documento à ele."],"correta":1,
-"comentario":"Dica: troque \"ir a\" por \"voltar de\". Volto DA Bahia, então vou À Bahia. Volto DE Fortaleza, então vou A Fortaleza, sem crase. Nunca há crase antes de verbo (chover) nem de pronome pessoal (ele)."},
-
-{"id":"pt-002","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Concordância verbal","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Está de acordo com a norma-padrão a frase:",
-"alternativas":["Fazem dois anos que me mudei para Sobral.","Haviam muitas pessoas na fila do posto.","Faz dois anos que me mudei para Sobral.","Houveram problemas na reunião."],"correta":2,
-"comentario":"\"Fazer\" indicando tempo decorrido e \"haver\" no sentido de existir são impessoais: ficam sempre no singular. Certo: faz dois anos, havia muitas pessoas, houve problemas."},
-
-{"id":"pt-003","banca_estilo":"IMPARH","materia":"Língua Portuguesa","assunto":"Ortografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"A palavra escrita corretamente é:",
-"alternativas":["excessão","exceção","previlégio","beneficiente"],"correta":1,
-"comentario":"Formas corretas: exceção, privilégio, beneficente. \"Excesso\" (com ss) é outra palavra, que significa exagero."},
-
-{"id":"pt-004","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Acentuação","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"A palavra acentuada pela mesma regra de \"café\" é:",
-"alternativas":["lápis","árvore","você","saída"],"correta":2,
-"comentario":"\"Café\" e \"você\" são oxítonas terminadas em E. \"Lápis\" é paroxítona terminada em IS, \"árvore\" é proparoxítona e \"saída\" leva acento pela regra do hiato."},
-
-{"id":"pt-005","banca_estilo":"IMPARH","materia":"Língua Portuguesa","assunto":"Semântica","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Na frase \"O secretário ratificou a decisão tomada na reunião\", o verbo destacado significa:",
-"alternativas":["corrigiu","confirmou","cancelou","adiou"],"correta":1,
-"comentario":"Ratificar = confirmar. Retificar = corrigir. Pegadinha clássica de prova: as duas palavras têm sentidos diferentes."},
-
-{"id":"pt-006","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Pontuação","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"A frase corretamente pontuada é:",
-"alternativas":["Os candidatos aprovados, serão convocados amanhã.","Maria, traga os documentos do concurso.","O prefeito anunciou, o novo concurso.","Eu, gosto de estudar à noite."],"correta":1,
-"comentario":"Em \"Maria, traga...\" a vírgula isola o vocativo. Nas outras, a vírgula separa sujeito do verbo ou verbo do complemento, o que é erro."},
-
-{"id":"pt-007","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Mal x mau","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Complete corretamente: \"Ele se comportou ___ na reunião, pois é um ___ ouvinte.\"",
-"alternativas":["mau / mal","mal / mau","mal / mal","mau / mau"],"correta":1,
-"comentario":"Mal é o oposto de bem (comportou-se mal x bem). Mau é o oposto de bom (mau ouvinte x bom ouvinte)."},
-
-{"id":"pt-008","banca_estilo":"IMPARH","materia":"Língua Portuguesa","assunto":"Uso dos porquês","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Complete corretamente: \"Não sei ___ ele faltou à prova.\"",
-"alternativas":["porque","por que","porquê","por quê"],"correta":1,
-"comentario":"Usa-se \"por que\" separado e sem acento quando equivale a \"por qual motivo\" ou \"pelo qual\": \"Não sei por qual motivo ele faltou\". \"Por quê\" com acento só no fim da frase."},
-
-{"id":"pt-009","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Classes de palavras","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Na frase \"Os servidores resolveram rapidamente o problema\", a palavra \"rapidamente\" é classificada como:",
-"alternativas":["adjetivo","substantivo","advérbio","preposição"],"correta":2,
-"comentario":"\"Rapidamente\" é advérbio de modo: indica como a ação foi feita. Palavras terminadas em -mente costumam ser advérbios."},
-
-{"id":"pt-010","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Plural","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O plural correto de \"cidadão\" é:",
-"alternativas":["cidadões","cidadãos","cidadães","cidadans"],"correta":1,
-"comentario":"Cidadão faz o plural cidadãos. Compare: pão → pães, leão → leões, cidadão → cidadãos. Não existe regra única para palavras em -ão: é preciso memorizar."},
-
-{"id":"mt-001","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Porcentagem","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Um produto custava R$ 80,00, teve aumento de 15% e, no mês seguinte, desconto de 15% sobre o novo preço. O preço final é:",
-"alternativas":["R$ 80,00","R$ 81,80","R$ 78,20","R$ 76,00"],"correta":2,
-"comentario":"80 × 1,15 = 92,00. Depois, 92 × 0,85 = 78,20. Aumento e desconto do mesmo percentual não se anulam, pois o desconto incide sobre um valor maior."},
-
-{"id":"mt-002","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Regra de três","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Três servidores, trabalhando no mesmo ritmo, organizam um arquivo em 12 dias. Quatro servidores, no mesmo ritmo, organizariam o mesmo arquivo em:",
-"alternativas":["16 dias","10 dias","9 dias","8 dias"],"correta":2,
-"comentario":"Mais servidores, menos dias: grandezas inversamente proporcionais. 3 × 12 = 4 × d, logo d = 36 ÷ 4 = 9 dias."},
-
-{"id":"mt-003","banca_estilo":"IMPARH","materia":"Matemática","assunto":"Porcentagem","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Em um concurso com 360 inscritos, 25% faltaram à prova. Quantos candidatos faltaram?",
-"alternativas":["72","80","90","100"],"correta":2,
-"comentario":"25% é a quarta parte: 360 ÷ 4 = 90 candidatos."},
-
-{"id":"mt-004","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Média aritmética","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Um candidato obteve as notas 6, 7, 8 e 9 em quatro simulados. Sua média aritmética foi:",
-"alternativas":["7,0","7,5","8,0","8,5"],"correta":1,
-"comentario":"Soma: 6 + 7 + 8 + 9 = 30. Média: 30 ÷ 4 = 7,5."},
-
-{"id":"mt-005","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Frações","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Uma prefeitura tem 150 servidores, e 2/5 deles trabalham na área da saúde. Quantos servidores trabalham na saúde?",
-"alternativas":["30","50","60","75"],"correta":2,
-"comentario":"Divida pelo denominador e multiplique pelo numerador: 150 ÷ 5 = 30; 30 × 2 = 60."},
-
-{"id":"mt-006","banca_estilo":"IDECAN","materia":"Matemática","assunto":"Juros simples","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Um capital de R$ 1.000,00 foi aplicado a juros simples de 2% ao mês durante 6 meses. O valor dos juros obtidos é:",
-"alternativas":["R$ 12,00","R$ 120,00","R$ 126,16","R$ 200,00"],"correta":1,
-"comentario":"J = C × i × t = 1.000 × 0,02 × 6 = 120. O valor R$ 126,16 seria o de juros compostos, que não é o caso."},
-
-{"id":"mt-007","banca_estilo":"IDECAN","materia":"Matemática","assunto":"Raciocínio lógico","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"A negação lógica da proposição \"Todos os candidatos estudaram\" é:",
-"alternativas":["Nenhum candidato estudou.","Algum candidato não estudou.","Todos os candidatos não estudaram.","Algum candidato estudou."],"correta":1,
-"comentario":"Para negar \"todos\", basta um contraexemplo: \"pelo menos um (algum) não\". \"Nenhum estudou\" é afirmação mais forte e não é a negação."},
-
-{"id":"mt-008","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Sequências","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Na sequência 2, 6, 18, 54, ..., o próximo termo é:",
-"alternativas":["108","148","162","216"],"correta":2,
-"comentario":"Cada termo é o anterior multiplicado por 3 (progressão geométrica de razão 3): 54 × 3 = 162."},
-
-{"id":"in-001","banca_estilo":"Consulpam","materia":"Informática","assunto":"Atalhos","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"No Windows, em sua configuração padrão, o atalho de teclado Ctrl + C é usado para:",
-"alternativas":["colar","recortar","copiar","desfazer"],"correta":2,
-"comentario":"Ctrl + C copia, Ctrl + X recorta, Ctrl + V cola e Ctrl + Z desfaz."},
-
-{"id":"in-002","banca_estilo":"Consulpam","materia":"Informática","assunto":"Planilhas","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Em uma planilha do Excel, as células A1, A2 e A3 contêm 5, 10 e 15. O resultado da fórmula =SOMA(A1:A3) é:",
-"alternativas":["15","25","30","50"],"correta":2,
-"comentario":"Os dois-pontos indicam intervalo: soma de A1 até A3, ou seja, 5 + 10 + 15 = 30."},
-
-{"id":"in-003","banca_estilo":"IMPARH","materia":"Informática","assunto":"Planilhas","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"No Excel, as células B1 a B4 contêm 4, 6, 8 e 10. O resultado de =MÉDIA(B1:B4) é:",
-"alternativas":["6","7","8","28"],"correta":1,
-"comentario":"MÉDIA soma os valores e divide pela quantidade: (4 + 6 + 8 + 10) ÷ 4 = 28 ÷ 4 = 7."},
-
-{"id":"in-004","banca_estilo":"IDECAN","materia":"Informática","assunto":"Segurança da informação","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O golpe em que o criminoso envia mensagem fingindo ser um banco ou órgão público para induzir a vítima a informar senhas ou dados pessoais é conhecido como:",
-"alternativas":["phishing","backup","firewall","spam legítimo"],"correta":0,
-"comentario":"Phishing (de \"fishing\", pescar) é a \"pescaria\" de dados por mensagens falsas. Firewall é um mecanismo de proteção e backup é cópia de segurança."},
-
-{"id":"in-005","banca_estilo":"Consulpam","materia":"Informática","assunto":"Navegadores","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Entre os programas abaixo, aquele que é um navegador de internet é:",
-"alternativas":["Microsoft Word","Mozilla Firefox","Microsoft Excel","Microsoft PowerPoint"],"correta":1,
-"comentario":"Firefox, Chrome, Edge e Safari são navegadores. Word (textos), Excel (planilhas) e PowerPoint (apresentações) são aplicativos de escritório."},
-
-{"id":"in-006","banca_estilo":"IMPARH","materia":"Informática","assunto":"Correio eletrônico","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"Ao enviar um e-mail, o campo usado para incluir destinatários cujos endereços NÃO serão vistos pelos demais destinatários é:",
-"alternativas":["Para","Cc","Cco","Assunto"],"correta":2,
-"comentario":"Cco significa \"com cópia oculta\" (em inglês, Bcc). Quem está em Para e Cc fica visível para todos."},
-
-{"id":"sus-001","banca_estilo":"Consulpam","materia":"SUS","assunto":"Legislação","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"A lei que trata da participação da comunidade na gestão do SUS, instituindo as Conferências e os Conselhos de Saúde, é a:",
-"alternativas":["Lei nº 8.080/1990","Lei nº 8.142/1990","Lei nº 8.666/1993","Lei nº 14.133/2021"],"correta":1,
-"comentario":"A Lei 8.142/1990 trata da participação da comunidade e das transferências de recursos. A 8.080/1990 é a Lei Orgânica da Saúde. As outras são leis de licitações."},
-
-{"id":"sus-002","banca_estilo":"Consulpam","materia":"SUS","assunto":"Legislação","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"A Lei nº 8.080/1990, que dispõe sobre as condições para a promoção, proteção e recuperação da saúde e a organização dos serviços, é conhecida como:",
-"alternativas":["Lei Orgânica da Saúde","Lei de Responsabilidade Fiscal","Estatuto do Idoso","Lei da Participação Popular"],"correta":0,
-"comentario":"A 8.080/1990 é a Lei Orgânica da Saúde, que organiza o SUS. Ela é complementada pela 8.142/1990."},
-
-{"id":"sus-003","banca_estilo":"IMPARH","materia":"SUS","assunto":"Princípios","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O princípio do SUS que orienta a tratar desigualmente os desiguais, investindo mais onde a necessidade é maior, é o da:",
-"alternativas":["universalidade","integralidade","equidade","descentralização"],"correta":2,
-"comentario":"Equidade = dar mais a quem precisa mais. Universalidade = acesso para todos. Integralidade = atenção completa (prevenção, tratamento e reabilitação). Descentralização é diretriz organizativa."},
-
-{"id":"sus-004","banca_estilo":"Consulpam","materia":"SUS","assunto":"Constituição Federal","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
-"enunciado":"O artigo da Constituição Federal de 1988 que afirma que \"a saúde é direito de todos e dever do Estado\" é o:",
-"alternativas":["art. 5º","art. 37","art. 196","art. 205"],"correta":2,
-"comentario":"Art. 196 trata da saúde. Fique atento: o art. 205 traz frase parecida sobre a educação, o art. 5º trata dos direitos fundamentais e o art. 37 dos princípios da administração pública."}
+{
+"id": "ce-001",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O dia 25 de março é feriado estadual no Ceará, chamado de Data Magna, porque nessa data, em 1884:",
+"alternativas": [
+"foi fundada a cidade de Fortaleza",
+"o Ceará aboliu a escravidão em seu território",
+"foi inaugurado o Porto do Mucuripe",
+"o Ceará foi elevado à condição de província"
+],
+"correta": 1,
+"comentario": "O Ceará aboliu a escravidão em 25 de março de 1884, quatro anos antes da Lei Áurea (1888). Por isso José do Patrocínio o chamou de \"Terra da Luz\"."
+},
+{
+"id": "ce-002",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O jangadeiro que, em 1881, liderou a recusa dos jangadeiros em transportar escravizados no porto de Fortaleza, ficando conhecido como \"Dragão do Mar\", foi:",
+"alternativas": [
+"José do Patrocínio",
+"Francisco José do Nascimento",
+"Padre Cícero Romão Batista",
+"Antônio Conselheiro"
+],
+"correta": 1,
+"comentario": "Francisco José do Nascimento, o Dragão do Mar, tornou-se símbolo do abolicionismo cearense. Hoje dá nome ao Centro Dragão do Mar de Arte e Cultura, em Fortaleza."
+},
+{
+"id": "ce-003",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em 1º de janeiro de 1883, um município cearense libertou todos os seus escravizados, sendo o primeiro do Brasil a fazê-lo. Esse município, que mais tarde recebeu um nome ligado a esse fato, é:",
+"alternativas": [
+"Redenção",
+"Sobral",
+"Aracati",
+"Baturité"
+],
+"correta": 0,
+"comentario": "A antiga vila de Acarape libertou seus escravizados em 1º de janeiro de 1883 e passou a se chamar Redenção, em homenagem ao fato."
+},
+{
+"id": "ce-004",
+"banca_estilo": "UECE-CEV",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Literatura e cultura",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O romance \"O Quinze\", publicado em 1930, retrata a grande seca que atingiu o Ceará em 1915. Sua autora, que mais tarde se tornou a primeira mulher eleita para a Academia Brasileira de Letras, é:",
+"alternativas": [
+"Cecília Meireles",
+"Clarice Lispector",
+"Rachel de Queiroz",
+"Cora Coralina"
+],
+"correta": 2,
+"comentario": "Rachel de Queiroz, cearense de Fortaleza, publicou \"O Quinze\" aos 20 anos. Em 1977 tornou-se a primeira mulher a ingressar na Academia Brasileira de Letras."
+},
+{
+"id": "ce-005",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Literatura e cultura",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "\"Iracema, a virgem dos lábios de mel\" é personagem do romance indianista \"Iracema\" (1865), escrito por um autor nascido em Messejana, hoje bairro de Fortaleza. Esse autor é:",
+"alternativas": [
+"Machado de Assis",
+"José de Alencar",
+"Gonçalves Dias",
+"Castro Alves"
+],
+"correta": 1,
+"comentario": "José de Alencar nasceu em Messejana em 1829. \"Iracema\" é um dos principais romances indianistas do Romantismo brasileiro e símbolo do Ceará."
+},
+{
+"id": "ce-006",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Entre os estados abaixo, aquele que NÃO faz divisa com o Ceará é:",
+"alternativas": [
+"Piauí",
+"Rio Grande do Norte",
+"Bahia",
+"Pernambuco"
+],
+"correta": 2,
+"comentario": "O Ceará faz divisa com o Piauí (oeste), Rio Grande do Norte e Paraíba (leste) e Pernambuco (sul). A Bahia não faz divisa com o Ceará."
+},
+{
+"id": "ce-007",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O maior açude do Ceará, construído no vale do principal rio do estado, é o:",
+"alternativas": [
+"Açude Orós, no rio Acaraú",
+"Açude Castanhão, no rio Jaguaribe",
+"Açude Banabuiú, no rio Curu",
+"Açude Cedro, no rio Jaguaribe"
+],
+"correta": 1,
+"comentario": "O Castanhão, no rio Jaguaribe, é o maior açude do Ceará. O Jaguaribe é o principal rio do estado."
+},
+{
+"id": "ce-008",
+"banca_estilo": "UECE-CEV",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em 29 de maio de 1919, a observação de um eclipse solar em um município cearense ajudou a comprovar a Teoria da Relatividade Geral, de Albert Einstein. Esse município é:",
+"alternativas": [
+"Crato",
+"Quixadá",
+"Sobral",
+"Iguatu"
+],
+"correta": 2,
+"comentario": "Cientistas observaram o eclipse em Sobral. As medições do desvio da luz das estrelas confirmaram a previsão de Einstein."
+},
+{
+"id": "ce-009",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O bioma predominante no território cearense, adaptado ao clima semiárido, é:",
+"alternativas": [
+"Cerrado",
+"Mata Atlântica",
+"Pantanal",
+"Caatinga"
+],
+"correta": 3,
+"comentario": "A Caatinga cobre a maior parte do Ceará. É um bioma exclusivamente brasileiro, típico do semiárido nordestino."
+},
+{
+"id": "ce-010",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O estado do Ceará é dividido atualmente em quantos municípios?",
+"alternativas": [
+"167",
+"184",
+"217",
+"223"
+],
+"correta": 1,
+"comentario": "O Ceará tem 184 municípios. Os outros números lembram estados vizinhos: o Rio Grande do Norte tem 167, a Paraíba 223 e o Piauí 224."
+},
+{
+"id": "ce-011",
+"banca_estilo": "IDECAN",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Economia",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O Porto do Pecém, parte do Complexo Industrial e Portuário do Pecém, está localizado no município de:",
+"alternativas": [
+"Fortaleza",
+"Aquiraz",
+"São Gonçalo do Amarante",
+"Paracuru"
+],
+"correta": 2,
+"comentario": "O Pecém é distrito de São Gonçalo do Amarante, na Região Metropolitana de Fortaleza. O complexo também se estende por Caucaia."
+},
+{
+"id": "ce-012",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A vila de Jericoacoara, um dos destinos turísticos mais procurados do Ceará, pertence ao município de:",
+"alternativas": [
+"Camocim",
+"Jijoca de Jericoacoara",
+"Acaraú",
+"Cruz"
+],
+"correta": 1,
+"comentario": "Jericoacoara fica no município de Jijoca de Jericoacoara, no litoral oeste, e integra a Rota das Emoções."
+},
+{
+"id": "ce-013",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Cultura e religiosidade",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O município cearense que é um dos maiores centros de romaria do Nordeste, ligado à figura do Padre Cícero, é:",
+"alternativas": [
+"Juazeiro do Norte",
+"Canindé",
+"Quixeramobim",
+"Barbalha"
+],
+"correta": 0,
+"comentario": "Juazeiro do Norte, no Cariri, recebe romeiros de todo o Nordeste por causa do Padre Cícero. Atenção: Canindé também é centro de romaria, mas ligado a São Francisco das Chagas."
+},
+{
+"id": "ce-014",
+"banca_estilo": "UECE-CEV",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Localizado na região do Cariri, o Geopark Araripe se destaca por ter sido:",
+"alternativas": [
+"o primeiro parque nacional criado no Brasil",
+"o primeiro geoparque das Américas reconhecido pela UNESCO",
+"a primeira reserva indígena demarcada no Nordeste",
+"o primeiro sítio de energia eólica do país"
+],
+"correta": 1,
+"comentario": "Em 2006, o Geopark Araripe foi o primeiro geoparque das Américas reconhecido pela UNESCO, famoso por seus fósseis da Chapada do Araripe."
+},
+{
+"id": "ce-015",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Fortaleza",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A padroeira de Fortaleza, homenageada em feriado municipal no dia 15 de agosto, é:",
+"alternativas": [
+"Nossa Senhora Aparecida",
+"Nossa Senhora da Assunção",
+"Nossa Senhora de Fátima",
+"Nossa Senhora das Dores"
+],
+"correta": 1,
+"comentario": "Nossa Senhora da Assunção é a padroeira de Fortaleza. O nome remete à antiga Fortaleza de Nossa Senhora da Assunção, que deu origem à cidade."
+},
+{
+"id": "pt-001",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Crase",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a frase em que o uso do acento grave está correto:",
+"alternativas": [
+"Fui à Fortaleza na semana passada.",
+"Ele voltou à Bahia depois das férias.",
+"Começou à chover no fim da tarde.",
+"Entreguei o documento à ele."
+],
+"correta": 1,
+"comentario": "Dica: troque \"ir a\" por \"voltar de\". Volto DA Bahia, então vou À Bahia. Volto DE Fortaleza, então vou A Fortaleza, sem crase. Nunca há crase antes de verbo (chover) nem de pronome pessoal (ele)."
+},
+{
+"id": "pt-002",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Concordância verbal",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Está de acordo com a norma-padrão a frase:",
+"alternativas": [
+"Fazem dois anos que me mudei para Sobral.",
+"Haviam muitas pessoas na fila do posto.",
+"Faz dois anos que me mudei para Sobral.",
+"Houveram problemas na reunião."
+],
+"correta": 2,
+"comentario": "\"Fazer\" indicando tempo decorrido e \"haver\" no sentido de existir são impessoais: ficam sempre no singular. Certo: faz dois anos, havia muitas pessoas, houve problemas."
+},
+{
+"id": "pt-003",
+"banca_estilo": "IMPARH",
+"materia": "Língua Portuguesa",
+"assunto": "Ortografia",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A palavra escrita corretamente é:",
+"alternativas": [
+"excessão",
+"exceção",
+"previlégio",
+"beneficiente"
+],
+"correta": 1,
+"comentario": "Formas corretas: exceção, privilégio, beneficente. \"Excesso\" (com ss) é outra palavra, que significa exagero."
+},
+{
+"id": "pt-004",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Acentuação",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A palavra acentuada pela mesma regra de \"café\" é:",
+"alternativas": [
+"lápis",
+"árvore",
+"você",
+"saída"
+],
+"correta": 2,
+"comentario": "\"Café\" e \"você\" são oxítonas terminadas em E. \"Lápis\" é paroxítona terminada em IS, \"árvore\" é proparoxítona e \"saída\" leva acento pela regra do hiato."
+},
+{
+"id": "pt-005",
+"banca_estilo": "IMPARH",
+"materia": "Língua Portuguesa",
+"assunto": "Semântica",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na frase \"O secretário ratificou a decisão tomada na reunião\", o verbo destacado significa:",
+"alternativas": [
+"corrigiu",
+"confirmou",
+"cancelou",
+"adiou"
+],
+"correta": 1,
+"comentario": "Ratificar = confirmar. Retificar = corrigir. Pegadinha clássica de prova: as duas palavras têm sentidos diferentes."
+},
+{
+"id": "pt-006",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Pontuação",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A frase corretamente pontuada é:",
+"alternativas": [
+"Os candidatos aprovados, serão convocados amanhã.",
+"Maria, traga os documentos do concurso.",
+"O prefeito anunciou, o novo concurso.",
+"Eu, gosto de estudar à noite."
+],
+"correta": 1,
+"comentario": "Em \"Maria, traga...\" a vírgula isola o vocativo. Nas outras, a vírgula separa sujeito do verbo ou verbo do complemento, o que é erro."
+},
+{
+"id": "pt-007",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Mal x mau",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Complete corretamente: \"Ele se comportou ___ na reunião, pois é um ___ ouvinte.\"",
+"alternativas": [
+"mau / mal",
+"mal / mau",
+"mal / mal",
+"mau / mau"
+],
+"correta": 1,
+"comentario": "Mal é o oposto de bem (comportou-se mal x bem). Mau é o oposto de bom (mau ouvinte x bom ouvinte)."
+},
+{
+"id": "pt-008",
+"banca_estilo": "IMPARH",
+"materia": "Língua Portuguesa",
+"assunto": "Uso dos porquês",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Complete corretamente: \"Não sei ___ ele faltou à prova.\"",
+"alternativas": [
+"porque",
+"por que",
+"porquê",
+"por quê"
+],
+"correta": 1,
+"comentario": "Usa-se \"por que\" separado e sem acento quando equivale a \"por qual motivo\" ou \"pelo qual\": \"Não sei por qual motivo ele faltou\". \"Por quê\" com acento só no fim da frase."
+},
+{
+"id": "pt-009",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Classes de palavras",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na frase \"Os servidores resolveram rapidamente o problema\", a palavra \"rapidamente\" é classificada como:",
+"alternativas": [
+"adjetivo",
+"substantivo",
+"advérbio",
+"preposição"
+],
+"correta": 2,
+"comentario": "\"Rapidamente\" é advérbio de modo: indica como a ação foi feita. Palavras terminadas em -mente costumam ser advérbios."
+},
+{
+"id": "pt-010",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Plural",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O plural correto de \"cidadão\" é:",
+"alternativas": [
+"cidadões",
+"cidadãos",
+"cidadães",
+"cidadans"
+],
+"correta": 1,
+"comentario": "Cidadão faz o plural cidadãos. Compare: pão → pães, leão → leões, cidadão → cidadãos. Não existe regra única para palavras em -ão: é preciso memorizar."
+},
+{
+"id": "mt-001",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Porcentagem",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um produto custava R$ 80,00, teve aumento de 15% e, no mês seguinte, desconto de 15% sobre o novo preço. O preço final é:",
+"alternativas": [
+"R$ 80,00",
+"R$ 81,80",
+"R$ 78,20",
+"R$ 76,00"
+],
+"correta": 2,
+"comentario": "80 × 1,15 = 92,00. Depois, 92 × 0,85 = 78,20. Aumento e desconto do mesmo percentual não se anulam, pois o desconto incide sobre um valor maior."
+},
+{
+"id": "mt-002",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Regra de três",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Três servidores, trabalhando no mesmo ritmo, organizam um arquivo em 12 dias. Quatro servidores, no mesmo ritmo, organizariam o mesmo arquivo em:",
+"alternativas": [
+"16 dias",
+"10 dias",
+"9 dias",
+"8 dias"
+],
+"correta": 2,
+"comentario": "Mais servidores, menos dias: grandezas inversamente proporcionais. 3 × 12 = 4 × d, logo d = 36 ÷ 4 = 9 dias."
+},
+{
+"id": "mt-003",
+"banca_estilo": "IMPARH",
+"materia": "Matemática",
+"assunto": "Porcentagem",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em um concurso com 360 inscritos, 25% faltaram à prova. Quantos candidatos faltaram?",
+"alternativas": [
+"72",
+"80",
+"90",
+"100"
+],
+"correta": 2,
+"comentario": "25% é a quarta parte: 360 ÷ 4 = 90 candidatos."
+},
+{
+"id": "mt-004",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Média aritmética",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um candidato obteve as notas 6, 7, 8 e 9 em quatro simulados. Sua média aritmética foi:",
+"alternativas": [
+"7,0",
+"7,5",
+"8,0",
+"8,5"
+],
+"correta": 1,
+"comentario": "Soma: 6 + 7 + 8 + 9 = 30. Média: 30 ÷ 4 = 7,5."
+},
+{
+"id": "mt-005",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Frações",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Uma prefeitura tem 150 servidores, e 2/5 deles trabalham na área da saúde. Quantos servidores trabalham na saúde?",
+"alternativas": [
+"30",
+"50",
+"60",
+"75"
+],
+"correta": 2,
+"comentario": "Divida pelo denominador e multiplique pelo numerador: 150 ÷ 5 = 30; 30 × 2 = 60."
+},
+{
+"id": "mt-006",
+"banca_estilo": "IDECAN",
+"materia": "Matemática",
+"assunto": "Juros simples",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um capital de R$ 1.000,00 foi aplicado a juros simples de 2% ao mês durante 6 meses. O valor dos juros obtidos é:",
+"alternativas": [
+"R$ 12,00",
+"R$ 120,00",
+"R$ 126,16",
+"R$ 200,00"
+],
+"correta": 1,
+"comentario": "J = C × i × t = 1.000 × 0,02 × 6 = 120. O valor R$ 126,16 seria o de juros compostos, que não é o caso."
+},
+{
+"id": "mt-007",
+"banca_estilo": "IDECAN",
+"materia": "Matemática",
+"assunto": "Raciocínio lógico",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A negação lógica da proposição \"Todos os candidatos estudaram\" é:",
+"alternativas": [
+"Nenhum candidato estudou.",
+"Algum candidato não estudou.",
+"Todos os candidatos não estudaram.",
+"Algum candidato estudou."
+],
+"correta": 1,
+"comentario": "Para negar \"todos\", basta um contraexemplo: \"pelo menos um (algum) não\". \"Nenhum estudou\" é afirmação mais forte e não é a negação."
+},
+{
+"id": "mt-008",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Sequências",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na sequência 2, 6, 18, 54, ..., o próximo termo é:",
+"alternativas": [
+"108",
+"148",
+"162",
+"216"
+],
+"correta": 2,
+"comentario": "Cada termo é o anterior multiplicado por 3 (progressão geométrica de razão 3): 54 × 3 = 162."
+},
+{
+"id": "in-001",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "Atalhos",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No Windows, em sua configuração padrão, o atalho de teclado Ctrl + C é usado para:",
+"alternativas": [
+"colar",
+"recortar",
+"copiar",
+"desfazer"
+],
+"correta": 2,
+"comentario": "Ctrl + C copia, Ctrl + X recorta, Ctrl + V cola e Ctrl + Z desfaz."
+},
+{
+"id": "in-002",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "Planilhas",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma planilha do Excel, as células A1, A2 e A3 contêm 5, 10 e 15. O resultado da fórmula =SOMA(A1:A3) é:",
+"alternativas": [
+"15",
+"25",
+"30",
+"50"
+],
+"correta": 2,
+"comentario": "Os dois-pontos indicam intervalo: soma de A1 até A3, ou seja, 5 + 10 + 15 = 30."
+},
+{
+"id": "in-003",
+"banca_estilo": "IMPARH",
+"materia": "Informática",
+"assunto": "Planilhas",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No Excel, as células B1 a B4 contêm 4, 6, 8 e 10. O resultado de =MÉDIA(B1:B4) é:",
+"alternativas": [
+"6",
+"7",
+"8",
+"28"
+],
+"correta": 1,
+"comentario": "MÉDIA soma os valores e divide pela quantidade: (4 + 6 + 8 + 10) ÷ 4 = 28 ÷ 4 = 7."
+},
+{
+"id": "in-004",
+"banca_estilo": "IDECAN",
+"materia": "Informática",
+"assunto": "Segurança da informação",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O golpe em que o criminoso envia mensagem fingindo ser um banco ou órgão público para induzir a vítima a informar senhas ou dados pessoais é conhecido como:",
+"alternativas": [
+"phishing",
+"backup",
+"firewall",
+"spam legítimo"
+],
+"correta": 0,
+"comentario": "Phishing (de \"fishing\", pescar) é a \"pescaria\" de dados por mensagens falsas. Firewall é um mecanismo de proteção e backup é cópia de segurança."
+},
+{
+"id": "in-005",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "Navegadores",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Entre os programas abaixo, aquele que é um navegador de internet é:",
+"alternativas": [
+"Microsoft Word",
+"Mozilla Firefox",
+"Microsoft Excel",
+"Microsoft PowerPoint"
+],
+"correta": 1,
+"comentario": "Firefox, Chrome, Edge e Safari são navegadores. Word (textos), Excel (planilhas) e PowerPoint (apresentações) são aplicativos de escritório."
+},
+{
+"id": "in-006",
+"banca_estilo": "IMPARH",
+"materia": "Informática",
+"assunto": "Correio eletrônico",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Ao enviar um e-mail, o campo usado para incluir destinatários cujos endereços NÃO serão vistos pelos demais destinatários é:",
+"alternativas": [
+"Para",
+"Cc",
+"Cco",
+"Assunto"
+],
+"correta": 2,
+"comentario": "Cco significa \"com cópia oculta\" (em inglês, Bcc). Quem está em Para e Cc fica visível para todos."
+},
+{
+"id": "sus-001",
+"banca_estilo": "Consulpam",
+"materia": "SUS",
+"assunto": "Legislação",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A lei que trata da participação da comunidade na gestão do SUS, instituindo as Conferências e os Conselhos de Saúde, é a:",
+"alternativas": [
+"Lei nº 8.080/1990",
+"Lei nº 8.142/1990",
+"Lei nº 8.666/1993",
+"Lei nº 14.133/2021"
+],
+"correta": 1,
+"comentario": "A Lei 8.142/1990 trata da participação da comunidade e das transferências de recursos. A 8.080/1990 é a Lei Orgânica da Saúde. As outras são leis de licitações."
+},
+{
+"id": "sus-002",
+"banca_estilo": "Consulpam",
+"materia": "SUS",
+"assunto": "Legislação",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A Lei nº 8.080/1990, que dispõe sobre as condições para a promoção, proteção e recuperação da saúde e a organização dos serviços, é conhecida como:",
+"alternativas": [
+"Lei Orgânica da Saúde",
+"Lei de Responsabilidade Fiscal",
+"Estatuto do Idoso",
+"Lei da Participação Popular"
+],
+"correta": 0,
+"comentario": "A 8.080/1990 é a Lei Orgânica da Saúde, que organiza o SUS. Ela é complementada pela 8.142/1990."
+},
+{
+"id": "sus-003",
+"banca_estilo": "IMPARH",
+"materia": "SUS",
+"assunto": "Princípios",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O princípio do SUS que orienta a tratar desigualmente os desiguais, investindo mais onde a necessidade é maior, é o da:",
+"alternativas": [
+"universalidade",
+"integralidade",
+"equidade",
+"descentralização"
+],
+"correta": 2,
+"comentario": "Equidade = dar mais a quem precisa mais. Universalidade = acesso para todos. Integralidade = atenção completa (prevenção, tratamento e reabilitação). Descentralização é diretriz organizativa."
+},
+{
+"id": "sus-004",
+"banca_estilo": "Consulpam",
+"materia": "SUS",
+"assunto": "Constituição Federal",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O artigo da Constituição Federal de 1988 que afirma que \"a saúde é direito de todos e dever do Estado\" é o:",
+"alternativas": [
+"art. 5º",
+"art. 37",
+"art. 196",
+"art. 205"
+],
+"correta": 2,
+"comentario": "Art. 196 trata da saúde. Fique atento: o art. 205 traz frase parecida sobre a educação, o art. 5º trata dos direitos fundamentais e o art. 37 dos princípios da administração pública."
+},
+{
+"id": "ce-101",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Considerado o fundador do Ceará, o colonizador português que, no início do século XVII, ergueu o Fortim de São Sebastião na barra do rio Ceará e que inspirou o personagem Martim, do romance \"Iracema\", foi:",
+"alternativas": [
+"Matias Beck",
+"Pero Coelho de Sousa",
+"Martim Soares Moreno",
+"Duarte Coelho"
+],
+"correta": 2,
+"comentario": "Martim Soares Moreno é tradicionalmente apontado como o fundador do Ceará e serviu de inspiração para o guerreiro branco Martim, de José de Alencar. Matias Beck foi o comandante holandês que ergueu um forte no século XVII, e Duarte Coelho foi donatário de Pernambuco. Dica: o \"Martim\" de Iracema é o Martim Soares Moreno."
+},
+{
+"id": "ce-102",
+"banca_estilo": "UECE-CEV",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Durante a ocupação holandesa no Ceará, Matias Beck mandou construir, às margens do riacho Pajeú, um forte que, após a saída dos holandeses, passou a ser chamado pelos portugueses de Fortaleza de Nossa Senhora da Assunção, dando origem ao nome da capital. O nome do forte holandês era:",
+"alternativas": [
+"Schoonenborch",
+"Forte Orange",
+"Forte dos Reis Magos",
+"Fortim de São Sebastião"
+],
+"correta": 0,
+"comentario": "O forte holandês Schoonenborch, construído por Matias Beck, foi rebatizado pelos portugueses como Fortaleza de Nossa Senhora da Assunção, origem do nome da cidade. O Forte dos Reis Magos fica em Natal, o Forte Orange fica em Itamaracá (PE) e o Fortim de São Sebastião foi erguido por Martim Soares Moreno na barra do rio Ceará."
+},
+{
+"id": "ce-103",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A primeira vila da então capitania do Ceará, considerada a primeira capital cearense, foi:",
+"alternativas": [
+"Fortaleza",
+"Icó",
+"Sobral",
+"Aquiraz"
+],
+"correta": 3,
+"comentario": "Aquiraz foi a primeira vila do Ceará (criada por carta régia de 1699 e instalada definitivamente no local atual em 1713) e funcionou como a primeira sede administrativa da capitania. Fortaleza só foi elevada à categoria de vila em 1726. Icó e Sobral tornaram-se vilas depois. Dica: Aquiraz veio antes; Fortaleza veio depois."
+},
+{
+"id": "ce-104",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Fortaleza",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O aniversário de Fortaleza é comemorado em 13 de abril. Essa data remete ao ano de 1726, quando a povoação:",
+"alternativas": [
+"foi elevada à categoria de cidade",
+"foi elevada à categoria de vila",
+"teve inaugurado o Porto do Mucuripe",
+"recebeu a construção do Theatro José de Alencar"
+],
+"correta": 1,
+"comentario": "Em 13 de abril de 1726, Fortaleza foi elevada à categoria de vila, data que hoje marca o aniversário da cidade. A elevação a cidade só ocorreu no século XIX, e o Theatro José de Alencar é de 1910. Dica: 13 de abril de 1726 = vila."
+},
+{
+"id": "ce-105",
+"banca_estilo": "UECE-CEV",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em 1824, o Ceará aderiu à Confederação do Equador, movimento iniciado em Pernambuco. Entre as principais motivações do movimento, destaca-se:",
+"alternativas": [
+"a defesa do retorno do Brasil à condição de colônia de Portugal",
+"a luta contra a ocupação holandesa no litoral nordestino",
+"a reação à proclamação da República e à queda da monarquia",
+"a reação ao autoritarismo de D. Pedro I, que dissolveu a Assembleia Constituinte e outorgou a Constituição de 1824"
+],
+"correta": 3,
+"comentario": "A Confederação do Equador foi uma reação ao centralismo de D. Pedro I, que dissolveu a Constituinte em 1823 e outorgou a Constituição de 1824. No Ceará, destacaram-se nomes como Tristão Gonçalves de Alencar Araripe e Padre Mororó. As demais alternativas estão fora de época: os holandeses saíram no século XVII e a República só viria em 1889."
+},
+{
+"id": "ce-106",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Fortaleza",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O Passeio Público, uma das praças mais antigas de Fortaleza, também é conhecido como Praça dos Mártires porque ali foram executados, em 1825, participantes de qual movimento?",
+"alternativas": [
+"Inconfidência Mineira",
+"Confederação do Equador",
+"Sedição de Juazeiro",
+"Balaiada"
+],
+"correta": 1,
+"comentario": "Os \"mártires\" que dão nome à praça foram participantes da Confederação do Equador, executados em 1825, entre eles o Padre Mororó. A Inconfidência Mineira foi em Minas Gerais (1789), a Balaiada no Maranhão, e a Sedição de Juazeiro ocorreu em 1914. Dica: Mártires = Confederação do Equador."
+},
+{
+"id": "ce-107",
+"banca_estilo": "IDECAN",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Cultura e religiosidade",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O município cearense de Canindé é um dos maiores centros de peregrinação do Brasil, recebendo anualmente milhares de romeiros devotos de:",
+"alternativas": [
+"São Francisco das Chagas",
+"Padre Cícero",
+"Nossa Senhora de Fátima",
+"São José"
+],
+"correta": 0,
+"comentario": "Canindé é famoso pelas romarias a São Francisco das Chagas, com festa que culmina em 4 de outubro. Padre Cícero é ligado a Juazeiro do Norte, não a Canindé. Dica: Canindé = São Francisco; Juazeiro = Padre Cícero."
+},
+{
+"id": "ce-108",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A Sedição de Juazeiro, ocorrida em 1914, mobilizou forças ligadas ao Padre Cícero e a Floro Bartolomeu e teve como principal resultado:",
+"alternativas": [
+"a emancipação de Juazeiro em relação ao Crato",
+"a transferência da capital do Ceará para o Crato",
+"a deposição do governador Franco Rabelo",
+"a destruição da comunidade do Caldeirão"
+],
+"correta": 2,
+"comentario": "As tropas sertanejas ligadas a Padre Cícero e Floro Bartolomeu marcharam até Fortaleza e o governador Franco Rabelo acabou deposto. A emancipação de Juazeiro é anterior (1911), a capital nunca foi transferida para o Crato e o Caldeirão foi destruído na década de 1930."
+},
+{
+"id": "ce-109",
+"banca_estilo": "CCV-UFC",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em 1889, um episódio ocorrido em Juazeiro, envolvendo a beata Maria de Araújo, projetou nacionalmente o nome do Padre Cícero. Esse episódio ficou conhecido como:",
+"alternativas": [
+"a Sedição de Juazeiro, em que romeiros marcharam até Fortaleza",
+"a fundação do Caldeirão de Santa Cruz do Deserto",
+"a construção da estátua do Padre Cícero na Serra do Horto",
+"o \"milagre da hóstia\", em que a hóstia teria se transformado em sangue na boca da beata"
+],
+"correta": 3,
+"comentario": "Em 1889, ao comungar, a beata Maria de Araújo teria tido a hóstia transformada em sangue, fato que ficou conhecido como \"milagre da hóstia\" e atraiu multidões a Juazeiro. A Sedição foi em 1914, e o Caldeirão e a estátua do Horto são posteriores."
+},
+{
+"id": "ce-110",
+"banca_estilo": "UECE-CEV",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A comunidade do Caldeirão de Santa Cruz do Deserto, no Crato, organizada de forma coletiva por sertanejos e destruída por forças do governo na década de 1930, era liderada pelo:",
+"alternativas": [
+"beato Antônio Conselheiro",
+"beato José Lourenço",
+"Padre Cícero Romão Batista",
+"deputado Floro Bartolomeu"
+],
+"correta": 1,
+"comentario": "O Caldeirão era liderado pelo beato José Lourenço, ligado ao Padre Cícero, e foi destruído pelas forças do governo na década de 1930. Antônio Conselheiro liderou Canudos, na Bahia, no século XIX, uma pegadinha clássica. Dica: Caldeirão = José Lourenço; Canudos = Conselheiro."
+},
+{
+"id": "ce-111",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Nas secas de 1915 e de 1932, o governo instalou no Ceará os chamados \"campos de concentração\", conhecidos popularmente como \"currais do governo\". O principal objetivo desses campos era:",
+"alternativas": [
+"conter os retirantes da seca, evitando que circulassem livremente pela capital",
+"abrigar prisioneiros estrangeiros capturados na Segunda Guerra Mundial",
+"treinar trabalhadores para a construção do Porto do Pecém",
+"receber imigrantes europeus que chegavam pelo porto de Fortaleza"
+],
+"correta": 0,
+"comentario": "Os campos de concentração reuniam os flagelados que fugiam da seca para impedir que chegassem e circulassem livremente em Fortaleza. O de 1915 ficava no Alagadiço, e em 1932 vários foram espalhados pelo interior. As demais alternativas não têm relação com esses campos."
+},
+{
+"id": "ce-112",
+"banca_estilo": "IDIB",
+"materia": "Conhecimentos do Ceará",
+"assunto": "História",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A grande seca de 1877–1879 provocou um forte êxodo de cearenses. Muitos deles seguiram para a Região Norte, onde trabalharam principalmente na:",
+"alternativas": [
+"mineração de ouro em Serra Pelada",
+"produção de café para exportação",
+"extração do látex para a produção de borracha",
+"extração de petróleo na plataforma continental"
+],
+"correta": 2,
+"comentario": "Fugindo da seca, muitos cearenses migraram para a Amazônia e se tornaram seringueiros no ciclo da borracha. Serra Pelada é dos anos 1980 e a exploração de petróleo é muito posterior. Dica: seca de 1877 + Amazônia = borracha."
+},
+{
+"id": "ce-113",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A Serra da Ibiapaba, onde fica o Parque Nacional de Ubajara, localiza-se na porção:",
+"alternativas": [
+"leste do Ceará, na divisa com o Rio Grande do Norte",
+"oeste do Ceará, na divisa com o Piauí",
+"sul do Ceará, na divisa com Pernambuco",
+"norte do Ceará, junto ao litoral"
+],
+"correta": 1,
+"comentario": "A Ibiapaba fica no oeste do estado, na divisa com o Piauí, e abriga cidades como Tianguá, Ubajara e Viçosa do Ceará. A divisa sul com Pernambuco é marcada pela Chapada do Araripe, uma confusão comum. Dica: Ibiapaba = oeste/Piauí; Araripe = sul/Pernambuco."
+},
+{
+"id": "ce-114",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Conhecido pelo clima ameno e pelo festival de jazz e blues que realiza, o município de Guaramiranga está localizado:",
+"alternativas": [
+"na Chapada do Araripe",
+"na Serra da Ibiapaba",
+"no litoral leste do estado",
+"no Maciço de Baturité"
+],
+"correta": 3,
+"comentario": "Guaramiranga integra o Maciço de Baturité, serra úmida próxima a Fortaleza, ao lado de municípios como Pacoti, Mulungu e Baturité. A Chapada do Araripe fica no sul e a Ibiapaba no oeste. Dica: Guaramiranga, Pacoti e Baturité = Maciço de Baturité."
+},
+{
+"id": "ce-115",
+"banca_estilo": "IDIB",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A cidade de Sobral, principal polo da região norte do Ceará, é banhada pelo rio:",
+"alternativas": [
+"Jaguaribe",
+"Banabuiú",
+"Acaraú",
+"Salgado"
+],
+"correta": 2,
+"comentario": "Sobral fica às margens do rio Acaraú, um dos principais rios da porção norte do estado. Jaguaribe, Banabuiú e Salgado pertencem à bacia do Jaguaribe, que drena o centro, o leste e o sul do Ceará. Dica: Sobral = Acaraú."
+},
+{
+"id": "ce-116",
+"banca_estilo": "UECE-CEV",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Geografia",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No Ceará, a maior parte das chuvas do ano se concentra em um período conhecido como \"quadra chuvosa\", que corresponde aos meses de:",
+"alternativas": [
+"junho a setembro",
+"fevereiro a maio",
+"setembro a dezembro",
+"novembro a fevereiro"
+],
+"correta": 1,
+"comentario": "A quadra chuvosa cearense vai de fevereiro a maio, quando atua o principal sistema causador de chuvas no estado, a Zona de Convergência Intertropical. O segundo semestre é o período seco. Dica: \"quadra\" = quatro meses, de fevereiro a maio."
+},
+{
+"id": "ce-117",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Literatura e cultura",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Agremiação literária fundada em Fortaleza em 1892, cujos membros eram chamados de \"padeiros\" e que publicava o jornal \"O Pão\":",
+"alternativas": [
+"Padaria Espiritual",
+"Academia Cearense de Letras",
+"Grupo Clã",
+"Semana de Arte Moderna"
+],
+"correta": 0,
+"comentario": "A Padaria Espiritual, idealizada por Antônio Sales, reunia escritores em tom irreverente, com membros chamados de \"padeiros\" e o jornal \"O Pão\". A Academia Cearense de Letras é uma instituição diferente, o Grupo Clã é modernista do século XX e a Semana de Arte Moderna ocorreu em São Paulo em 1922."
+},
+{
+"id": "ce-118",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Literatura e cultura",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Antônio Gonçalves da Silva, poeta popular cearense, autor de \"A Triste Partida\", canção eternizada na voz de Luiz Gonzaga, ficou conhecido como:",
+"alternativas": [
+"Cego Aderaldo",
+"Juvenal Galeno",
+"Leandro Gomes de Barros",
+"Patativa do Assaré"
+],
+"correta": 3,
+"comentario": "Antônio Gonçalves da Silva é o Patativa do Assaré, nome que une um pássaro canoro à sua cidade natal. \"A Triste Partida\" retrata a saída do sertanejo por causa da seca. Leandro Gomes de Barros foi cordelista paraibano, e Juvenal Galeno foi um poeta cearense do século XIX."
+},
+{
+"id": "ce-119",
+"banca_estilo": "IDECAN",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Literatura e cultura",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Nascido em Sobral e integrante da geração de músicos conhecida como \"Pessoal do Ceará\", o compositor de \"Como Nossos Pais\" e \"Velha Roupa Colorida\", canções que fizeram sucesso na voz de Elis Regina, é:",
+"alternativas": [
+"Belchior",
+"Fagner",
+"Ednardo",
+"Fausto Nilo"
+],
+"correta": 0,
+"comentario": "Belchior, nascido em Sobral, compôs \"Como Nossos Pais\" e \"Velha Roupa Colorida\", gravadas por Elis Regina. Fagner e Ednardo também integram o \"Pessoal do Ceará\", mas não são os autores dessas canções."
+},
+{
+"id": "ce-120",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Literatura e cultura",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A canção \"Mucuripe\", que faz referência ao tradicional bairro de pescadores e jangadas de Fortaleza, é uma parceria de:",
+"alternativas": [
+"Ednardo e Rodger Rogério",
+"Belchior e Ednardo",
+"Fagner e Belchior",
+"Fagner e Fausto Nilo"
+],
+"correta": 2,
+"comentario": "\"Mucuripe\" foi composta por Fagner e Belchior e se tornou conhecida nacionalmente nas vozes de Elis Regina e Roberto Carlos. Os demais nomes também são do \"Pessoal do Ceará\", mas não assinam essa canção."
+},
+{
+"id": "ce-121",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Fortaleza",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O Theatro José de Alencar, inaugurado em Fortaleza em 1910, chama a atenção pela estrutura em ferro fundido no estilo art nouveau, que foi importada:",
+"alternativas": [
+"da França",
+"dos Estados Unidos",
+"de Portugal",
+"da Escócia"
+],
+"correta": 3,
+"comentario": "A estrutura metálica do Theatro José de Alencar foi fabricada na Escócia e trazida em partes para Fortaleza. O estilo art nouveau pode levar o candidato a pensar na França, uma pegadinha comum. Dica: teatro de ferro em Fortaleza = ferro escocês."
+},
+{
+"id": "ce-122",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Literatura e cultura",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Técnica artesanal tradicional do litoral cearense em que a artesã trabalha sobre uma almofada, trançando fios presos a pequenas peças de madeira:",
+"alternativas": [
+"labirinto",
+"renda de bilro",
+"crochê",
+"tear manual"
+],
+"correta": 1,
+"comentario": "Na renda de bilro, a rendeira usa uma almofada e os bilros, pequenas peças de madeira em que os fios são enrolados. O labirinto é feito desfiando um tecido e preenchendo os espaços, e o crochê usa uma agulha com gancho. Dica: bilro é a pecinha de madeira."
+},
+{
+"id": "ce-123",
+"banca_estilo": "UECE-CEV",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Símbolos e economia",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Conhecida como \"árvore da vida\" por ter quase todas as suas partes aproveitadas, e de cujas folhas se extrai uma cera de grande valor comercial, a árvore símbolo do Ceará é:",
+"alternativas": [
+"o cajueiro",
+"a oiticica",
+"a carnaúba",
+"o juazeiro"
+],
+"correta": 2,
+"comentario": "A carnaúba é a árvore símbolo do Ceará e fornece a cera de carnaúba, extraída do pó de suas folhas, além de madeira, palha e frutos. O cajueiro também é importante na economia cearense, mas não é chamado de \"árvore da vida\" nem produz cera."
+},
+{
+"id": "ce-124",
+"banca_estilo": "IMPARH",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Fortaleza",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Episódio famoso do chamado \"Ceará moleque\", em 1942 populares vaiaram o sol, que reapareceu depois de dias nublados. Esse fato ocorreu em qual logradouro de Fortaleza?",
+"alternativas": [
+"Praça do Ferreira",
+"Praça José de Alencar",
+"Passeio Público",
+"Avenida Beira-Mar"
+],
+"correta": 0,
+"comentario": "A célebre vaia ao sol aconteceu na Praça do Ferreira, coração do Centro de Fortaleza e ponto tradicional de encontro e manifestações populares. O episódio é lembrado como símbolo do humor irreverente do cearense."
+},
+{
+"id": "ce-125",
+"banca_estilo": "Consulpam",
+"materia": "Conhecimentos do Ceará",
+"assunto": "Literatura e cultura",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O humorista Chico Anysio, criador de centenas de personagens e um dos maiores nomes do humor brasileiro, nasceu no município cearense de:",
+"alternativas": [
+"Sobral",
+"Crato",
+"Quixadá",
+"Maranguape"
+],
+"correta": 3,
+"comentario": "Chico Anysio nasceu em Maranguape, na Região Metropolitana de Fortaleza. Sobral é a terra natal de outro grande humorista, Renato Aragão, o Didi. Dica: Chico = Maranguape; Didi = Sobral."
+},
+{
+"id": "in-101",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "Windows – atalhos",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No Windows 10 e no Windows 11, em configuração padrão, qual combinação de teclas abre o Explorador de Arquivos?",
+"alternativas": [
+"Windows + D",
+"Windows + L",
+"Windows + E",
+"Windows + R"
+],
+"correta": 2,
+"comentario": "Windows + E abre o Explorador de Arquivos (E de \"Explorer\"). Windows + D mostra a área de trabalho, Windows + L bloqueia a sessão e Windows + R abre a caixa \"Executar\". Dica: E = Explorador."
+},
+{
+"id": "in-102",
+"banca_estilo": "IMPARH",
+"materia": "Informática",
+"assunto": "Windows – Lixeira",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No Explorador de Arquivos do Windows 10/11, em configuração padrão, ao selecionar um arquivo em disco local e pressionar Shift + Delete, o sistema:",
+"alternativas": [
+"exclui o arquivo permanentemente, sem enviá-lo para a Lixeira, após pedir confirmação.",
+"envia o arquivo para a Lixeira, de onde ele poderá ser restaurado.",
+"abre o arquivo para renomeação.",
+"recorta o arquivo para a área de transferência."
+],
+"correta": 0,
+"comentario": "Shift + Delete exclui o item definitivamente, sem passar pela Lixeira, por isso o Windows pede confirmação. Só a tecla Delete é que envia para a Lixeira; renomear é F2 e recortar é Ctrl + X. Dica: o Shift \"pula\" a Lixeira."
+},
+{
+"id": "in-103",
+"banca_estilo": "UECE-CEV",
+"materia": "Informática",
+"assunto": "Armazenamento e memória",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Sobre dispositivos de armazenamento e memória, assinale a alternativa correta.",
+"alternativas": [
+"A memória RAM mantém os dados gravados mesmo depois que o computador é desligado.",
+"O pendrive é uma memória volátil, que perde os dados quando é retirado da porta USB.",
+"1 megabyte (MB) é uma unidade de medida maior que 1 gigabyte (GB).",
+"O SSD armazena dados em memória flash e não possui partes mecânicas móveis, ao contrário do HD tradicional."
+],
+"correta": 3,
+"comentario": "O SSD usa memória flash, sem discos giratórios nem cabeça de leitura, o que o torna mais rápido e resistente a impactos que o HD. A RAM é volátil (perde os dados ao desligar), o pendrive é não volátil e o GB é maior que o MB. Ordem crescente: KB, MB, GB, TB."
+},
+{
+"id": "in-104",
+"banca_estilo": "IDECAN",
+"materia": "Informática",
+"assunto": "Word – atalhos",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No Microsoft Word, em português e com configuração padrão, o atalho que aplica o estilo negrito ao texto selecionado é:",
+"alternativas": [
+"Ctrl + B",
+"Ctrl + N",
+"Ctrl + S",
+"Ctrl + I"
+],
+"correta": 1,
+"comentario": "No Word em português, Ctrl + N aplica negrito (N de Negrito). Ctrl + B salva o documento, Ctrl + S aplica sublinhado e Ctrl + I aplica itálico. Pegadinha clássica: Ctrl + B é negrito no Word em inglês (Bold) e também no LibreOffice Writer, mesmo em português; no Word em português, Ctrl + B salva."
+},
+{
+"id": "in-105",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "LibreOffice Writer",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No LibreOffice Writer, em configuração padrão, um documento de texto salvo pelo comando Salvar recebe, por padrão, a extensão:",
+"alternativas": [
+".odt",
+".docx",
+".ods",
+".odp"
+],
+"correta": 0,
+"comentario": "O formato padrão do Writer é o ODT (OpenDocument Text). O .docx é o padrão do Microsoft Word, o .ods é o das planilhas do Calc e o .odp é o das apresentações do Impress. Dica: T de Texto, S de Spreadsheet (planilha), P de Presentation."
+},
+{
+"id": "in-106",
+"banca_estilo": "IDIB",
+"materia": "Informática",
+"assunto": "Excel – função SE",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma planilha do Excel, a célula A1 contém o valor 7. Na célula B1 foi digitada a fórmula =SE(A1>=7;\"Aprovado\";\"Reprovado\"). O resultado exibido em B1 será:",
+"alternativas": [
+"Reprovado",
+"FALSO",
+"Aprovado",
+"#VALOR!"
+],
+"correta": 2,
+"comentario": "A função SE testa a condição A1>=7; como 7 é maior ou IGUAL a 7, o teste é verdadeiro e retorna o segundo argumento, \"Aprovado\". \"Reprovado\" só apareceria se o teste fosse falso, e não há erro na fórmula. Atenção ao sinal >=, que inclui o próprio valor."
+},
+{
+"id": "in-107",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Informática",
+"assunto": "Excel – MÁXIMO e MÍNIMO",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma planilha do Excel, as células A1, A2, A3 e A4 contêm, respectivamente, os valores 3, 12, 7 e 5. Qual será o resultado da fórmula =MÁXIMO(A1:A4)-MÍNIMO(A1:A4)?",
+"alternativas": [
+"15",
+"27",
+"4",
+"9"
+],
+"correta": 3,
+"comentario": "MÁXIMO(A1:A4) retorna 12 e MÍNIMO(A1:A4) retorna 3; logo, 12 - 3 = 9. O valor 15 seria a soma do maior com o menor, 27 é a soma de todos os valores e 4 é a quantidade de células. Dica: MÁXIMO menos MÍNIMO dá a amplitude dos dados."
+},
+{
+"id": "in-108",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "Excel – CONT.SE",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma planilha do Excel, as células B1 a B5 contêm, respectivamente, os valores 10, 25, 30, 8 e 25. O resultado da fórmula =CONT.SE(B1:B5;\">20\") é:",
+"alternativas": [
+"2",
+"3",
+"80",
+"5"
+],
+"correta": 1,
+"comentario": "CONT.SE conta quantas células atendem ao critério: os valores maiores que 20 são 25, 30 e 25, ou seja, 3 células. O valor 80 seria a soma desses números (resultado da SOMASE), e 5 é o total de células do intervalo. Dica: CONT conta, SOMA soma."
+},
+{
+"id": "in-109",
+"banca_estilo": "FCC",
+"materia": "Informática",
+"assunto": "Excel – referência absoluta",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma planilha do Excel, a célula C1 contém a fórmula =A1*$B$1. Se essa célula for copiada e colada na célula C2, a fórmula em C2 será:",
+"alternativas": [
+"=A1*$B$1",
+"=A2*$B$2",
+"=A2*$B$1",
+"=B2*$B$1"
+],
+"correta": 2,
+"comentario": "Ao copiar uma linha para baixo, a referência relativa A1 vira A2, enquanto $B$1 permanece fixa, pois o cifrão trava a coluna e a linha. Por isso $B$1 não pode virar $B$2, e a coluna A não muda porque a cópia foi feita na mesma coluna. Dica: o $ funciona como um \"cadeado\"."
+},
+{
+"id": "in-110",
+"banca_estilo": "IMPARH",
+"materia": "Informática",
+"assunto": "Excel – operadores",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No Excel, ao digitar em uma célula a fórmula =2+3*2^2, o resultado obtido será:",
+"alternativas": [
+"14",
+"20",
+"38",
+"64"
+],
+"correta": 0,
+"comentario": "O Excel respeita a precedência: primeiro a potenciação (2^2 = 4), depois a multiplicação (3*4 = 12) e por último a adição (2 + 12 = 14). O 20 viria de (2+3)*4, o 38 de 2+(3*2)^2 e o 64 de (2+3*2)^2. Dica: potência, depois multiplicação/divisão, depois soma/subtração."
+},
+{
+"id": "in-111",
+"banca_estilo": "FCC",
+"materia": "Informática",
+"assunto": "Excel – PROCV",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma planilha do Excel, o intervalo A2:C5 contém códigos na coluna A, nomes de produtos na coluna B e preços na coluna C, assim: linha 2 – 101, Caneta, 2,50; linha 3 – 102, Caderno, 15,00; linha 4 – 103, Lápis, 1,20; linha 5 – 104, Borracha, 0,80. O resultado da fórmula =PROCV(103;A2:C5;3;FALSO) é:",
+"alternativas": [
+"Lápis",
+"15,00",
+"103",
+"1,20"
+],
+"correta": 3,
+"comentario": "PROCV procura o valor 103 na primeira coluna do intervalo (coluna A), encontra-o na linha 4 e retorna o conteúdo da 3ª coluna do intervalo (coluna C), que é 1,20. \"Lápis\" estaria na 2ª coluna, e o argumento FALSO exige correspondência exata. Dica: o número do meio indica a coluna do intervalo, contada a partir da primeira."
+},
+{
+"id": "in-112",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "PowerPoint",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No Microsoft PowerPoint, em configuração padrão, a tecla que inicia a apresentação de slides a partir do primeiro slide é:",
+"alternativas": [
+"F7",
+"F5",
+"F12",
+"Ctrl + P"
+],
+"correta": 1,
+"comentario": "F5 inicia a apresentação desde o primeiro slide; Shift + F5 inicia a partir do slide atual. F7 verifica a ortografia, F12 abre o \"Salvar como\" e Ctrl + P abre a impressão. No Impress, F5 também inicia a apresentação."
+},
+{
+"id": "in-113",
+"banca_estilo": "UECE-CEV",
+"materia": "Informática",
+"assunto": "Internet – HTTPS",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Sobre o protocolo HTTPS, utilizado em endereços como https://www.exemplo.com.br, é correto afirmar que ele:",
+"alternativas": [
+"garante que o site é confiável e que não aplica golpes, pois exibe o cadeado no navegador.",
+"é utilizado exclusivamente para o envio de mensagens de correio eletrônico.",
+"utiliza criptografia (SSL/TLS) para proteger os dados trocados entre o navegador e o servidor.",
+"dispensa o uso de endereços IP e do serviço DNS."
+],
+"correta": 2,
+"comentario": "O HTTPS é o HTTP com uma camada de criptografia (SSL/TLS), que protege os dados em trânsito. O cadeado indica conexão criptografada, mas não garante que o site seja honesto: sites falsos também podem usar HTTPS. Envio de e-mail usa outros protocolos, como o SMTP."
+},
+{
+"id": "in-114",
+"banca_estilo": "IDECAN",
+"materia": "Informática",
+"assunto": "Internet – navegação anônima",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Sobre o modo de navegação anônima (privada) dos navegadores, como Chrome, Edge e Firefox, assinale a alternativa correta.",
+"alternativas": [
+"Ele torna o usuário invisível para o provedor de internet e para a rede da empresa.",
+"Ele impede que o usuário faça downloads de arquivos.",
+"Ele apaga automaticamente do computador os arquivos baixados durante a sessão.",
+"Ao fechar a janela anônima, o histórico e os cookies da sessão são descartados, mas a navegação ainda pode ser vista pelo provedor de internet ou pela rede da empresa."
+],
+"correta": 3,
+"comentario": "O modo anônimo apenas evita que o próprio navegador guarde histórico, cookies e dados de formulário após fechar a janela. Ele não esconde a navegação do provedor, do empregador ou dos sites visitados, e os arquivos baixados continuam no computador. Dica: anônimo para o navegador, não para a rede."
+},
+{
+"id": "in-115",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Informática",
+"assunto": "Correio eletrônico",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um servidor recebeu um e-mail com um arquivo anexo e deseja enviar essa mesma mensagem, com o anexo, a um colega que não estava entre os destinatários originais. A opção mais adequada é:",
+"alternativas": [
+"Encaminhar.",
+"Responder.",
+"Responder a todos.",
+"Arquivar."
+],
+"correta": 0,
+"comentario": "Encaminhar reenvia a mensagem a novos destinatários e, por padrão, mantém os anexos. Responder e Responder a todos enviam a resposta ao remetente (e, no segundo caso, aos demais destinatários) e normalmente não incluem os anexos originais. Arquivar apenas guarda a mensagem."
+},
+{
+"id": "in-116",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "Segurança – malwares",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O código malicioso capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo de computador para computador, sem precisar se anexar a outro arquivo ou programa, é denominado:",
+"alternativas": [
+"vírus.",
+"worm.",
+"spyware.",
+"cavalo de troia."
+],
+"correta": 1,
+"comentario": "O worm (verme) se espalha sozinho explorando falhas e conexões de rede, sem depender de um arquivo hospedeiro. O vírus precisa se anexar a um arquivo e ser executado, o spyware espiona o usuário e o cavalo de troia se disfarça de programa útil. Dica: worm anda sozinho; vírus pega carona."
+},
+{
+"id": "in-117",
+"banca_estilo": "IDIB",
+"materia": "Informática",
+"assunto": "Segurança – ransomware",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um usuário percebeu que seus arquivos ficaram inacessíveis, pois foram criptografados, e recebeu uma mensagem exigindo pagamento, geralmente em criptomoeda, para liberá-los. Esse ataque é característico de:",
+"alternativas": [
+"spyware.",
+"adware.",
+"ransomware.",
+"worm."
+],
+"correta": 2,
+"comentario": "O ransomware \"sequestra\" os dados por meio de criptografia e cobra um resgate (ransom, em inglês). O spyware coleta informações às escondidas, o adware exibe propagandas e o worm se propaga pela rede. A melhor prevenção é manter backups atualizados e guardados fora do computador."
+},
+{
+"id": "in-118",
+"banca_estilo": "UECE-CEV",
+"materia": "Informática",
+"assunto": "Segurança – backup",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Uma empresa realiza backup completo todo domingo e backup diferencial ao final de cada dia, de segunda a sábado. Na quinta-feira pela manhã, antes do expediente, o servidor falhou. Para restaurar os dados até a última cópia disponível, serão necessários:",
+"alternativas": [
+"o backup completo de domingo e o backup diferencial de quarta-feira.",
+"o backup completo de domingo e todos os backups diferenciais de segunda a quarta-feira.",
+"apenas o backup diferencial de quarta-feira.",
+"apenas o backup completo de domingo."
+],
+"correta": 0,
+"comentario": "O backup diferencial copia tudo o que mudou desde o último backup completo; por isso, basta o completo de domingo mais o último diferencial (o de quarta). Usar todos os backups do período é o procedimento do backup incremental, que copia só o que mudou desde o backup anterior. Dica: diferencial = completo + último; incremental = completo + todos."
+},
+{
+"id": "in-119",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "Segurança – autenticação",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A autenticação em dois fatores combina elementos de categorias diferentes: algo que o usuário sabe, algo que possui e algo que ele é. Qual das combinações abaixo caracteriza corretamente a autenticação em dois fatores?",
+"alternativas": [
+"Senha e resposta a uma pergunta secreta.",
+"Senha e PIN numérico.",
+"Duas senhas diferentes digitadas em sequência.",
+"Senha e código gerado por aplicativo no celular do usuário."
+],
+"correta": 3,
+"comentario": "A senha é algo que o usuário sabe e o código do aplicativo depende do celular, algo que ele possui, formando dois fatores distintos. Pergunta secreta, PIN e uma segunda senha são todos \"algo que se sabe\", ou seja, repetem o mesmo fator. Dica: dois fatores exigem duas categorias, e não duas etapas iguais."
+},
+{
+"id": "in-120",
+"banca_estilo": "CCV-UFC",
+"materia": "Informática",
+"assunto": "Segurança – firewall",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Sobre o firewall, assinale a alternativa correta.",
+"alternativas": [
+"Remove vírus de arquivos que já estão infectados no computador.",
+"Filtra o tráfego de rede que entra e sai do computador, permitindo ou bloqueando conexões conforme regras definidas.",
+"Torna desnecessário o uso de antivírus, pois oferece proteção completa.",
+"Realiza cópias de segurança automáticas dos arquivos do usuário."
+],
+"correta": 1,
+"comentario": "O firewall funciona como um porteiro da rede, controlando as conexões de acordo com regras. Quem detecta e remove vírus de arquivos é o antivírus, e as duas ferramentas se complementam; cópias de segurança são função do backup. Dica: firewall cuida da porta, antivírus cuida do que já entrou."
+},
+{
+"id": "in-121",
+"banca_estilo": "IMPARH",
+"materia": "Informática",
+"assunto": "Redes – DNS",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na internet, o serviço DNS (Domain Name System) tem como principal função:",
+"alternativas": [
+"traduzir nomes de domínio, como www.exemplo.com.br, em endereços IP.",
+"atribuir automaticamente endereços IP aos computadores de uma rede local.",
+"criptografar as páginas acessadas pelo navegador.",
+"enviar mensagens de correio eletrônico entre servidores."
+],
+"correta": 0,
+"comentario": "O DNS funciona como uma \"agenda telefônica\" da internet: converte nomes fáceis de lembrar nos endereços IP dos servidores. A atribuição automática de IP é feita pelo DHCP, a criptografia das páginas pelo HTTPS e o envio de e-mails pelo SMTP."
+},
+{
+"id": "in-122",
+"banca_estilo": "Consulpam",
+"materia": "Informática",
+"assunto": "Hardware – periféricos",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a alternativa que apresenta apenas periféricos de entrada.",
+"alternativas": [
+"Teclado, monitor e mouse.",
+"Impressora, scanner e microfone.",
+"Teclado, mouse e scanner.",
+"Caixa de som, webcam e teclado."
+],
+"correta": 2,
+"comentario": "Teclado, mouse e scanner enviam dados para o computador, sendo periféricos de entrada. Monitor, impressora e caixa de som são periféricos de saída, pois apresentam informações ao usuário. Dica: entrada leva dados para dentro do computador; saída mostra o resultado."
+},
+{
+"id": "mt-101",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Operações com decimais",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um agente administrativo da prefeitura comprou 3 resmas de papel a R$ 24,90 cada e 2 caixas de canetas a R$ 18,75 cada. Se ele pagou com uma nota de R$ 150,00, quanto recebeu de troco?",
+"alternativas": [
+"R$ 47,80",
+"R$ 38,20",
+"R$ 37,80",
+"R$ 36,80"
+],
+"correta": 2,
+"comentario": "As resmas custaram 3 × 24,90 = R$ 74,70 e as canetas, 2 × 18,75 = R$ 37,50, totalizando R$ 112,20. O troco é 150,00 − 112,20 = R$ 37,80. Ao subtrair decimais, alinhe as vírgulas para não errar na casa dos centavos."
+},
+{
+"id": "mt-102",
+"banca_estilo": "IMPARH",
+"materia": "Matemática",
+"assunto": "MMC",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em um posto de saúde, a equipe A realiza uma ação de vacinação a cada 12 dias, e a equipe B, a cada 18 dias. Em 1º de março, as duas equipes realizaram a ação no mesmo dia. A próxima data em que as duas ações voltarão a coincidir será:",
+"alternativas": [
+"6 de abril",
+"5 de abril",
+"19 de março",
+"7 de abril"
+],
+"correta": 0,
+"comentario": "Eventos que se repetem e voltam a coincidir pedem o MMC: MMC(12, 18) = 36 dias. Contando 36 dias a partir de 1º de março (que tem 31 dias), chega-se a 6 de abril. A alternativa \"19 de março\" usa apenas o ciclo da equipe B, e as datas 5 e 7 de abril resultam de erros na contagem dos dias de março."
+},
+{
+"id": "mt-103",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "MDC",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na feira de um município cearense, um produtor quer montar kits iguais com 84 cajus, 126 mangas e 210 bananas, usando todas as frutas e formando o maior número possível de kits. Quantas frutas haverá em cada kit?",
+"alternativas": [
+"42",
+"14",
+"20",
+"10"
+],
+"correta": 3,
+"comentario": "O maior número de kits iguais, sem sobras, é o MDC(84, 126, 210) = 42. Assim, cada kit terá 84 ÷ 42 = 2 cajus, 126 ÷ 42 = 3 mangas e 210 ÷ 42 = 5 bananas, ou seja, 10 frutas. A alternativa 42 é o número de kits, não de frutas por kit. Dica: \"dividir em partes iguais, o maior possível\" lembra MDC."
+},
+{
+"id": "mt-104",
+"banca_estilo": "UECE-CEV",
+"materia": "Matemática",
+"assunto": "Frações",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Uma prefeitura destinou 1/3 de uma verba para a saúde e 1/4 do restante para a educação, sobrando ainda R$ 90.000,00. O valor total da verba era de:",
+"alternativas": [
+"R$ 120.000,00",
+"R$ 180.000,00",
+"R$ 216.000,00",
+"R$ 150.000,00"
+],
+"correta": 1,
+"comentario": "Após a saúde, restam 2/3 da verba; a educação recebe 1/4 desses 2/3, isto é, 1/6 do total. Sobram 2/3 − 1/6 = 1/2 da verba, logo metade vale R$ 90.000,00 e o total é R$ 180.000,00. O erro comum é calcular 1/4 da verba inteira, e não do restante; leia sempre \"do restante\" com atenção."
+},
+{
+"id": "mt-105",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Razão e proporção",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma secretaria municipal trabalham 48 servidores. A razão entre o número de homens e o número de mulheres é de 3 para 5. Quantas mulheres trabalham nessa secretaria?",
+"alternativas": [
+"18",
+"30",
+"32",
+"16"
+],
+"correta": 1,
+"comentario": "Razão 3 para 5 significa 3 + 5 = 8 partes; cada parte vale 48 ÷ 8 = 6. As mulheres correspondem a 5 × 6 = 30, e os homens a 3 × 6 = 18. A alternativa 18 é o número de homens, pegadinha clássica de quem inverte a razão."
+},
+{
+"id": "mt-106",
+"banca_estilo": "IDECAN",
+"materia": "Matemática",
+"assunto": "Divisão proporcional",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Uma gratificação de R$ 7.800,00 será dividida entre três agentes de forma inversamente proporcional ao número de faltas de cada um no ano: 2, 3 e 4 faltas. O agente que teve 4 faltas receberá:",
+"alternativas": [
+"R$ 1.800,00",
+"R$ 3.600,00",
+"R$ 2.400,00",
+"R$ 2.600,00"
+],
+"correta": 0,
+"comentario": "Inversamente proporcional a 2, 3 e 4 equivale a diretamente proporcional a 1/2, 1/3 e 1/4, ou, multiplicando por 12, a 6, 4 e 3. A soma é 13 e cada parte vale 7.800 ÷ 13 = 600, então quem faltou 4 vezes recebe 3 × 600 = R$ 1.800,00. R$ 3.600,00 é a parte de quem faltou 2 vezes e R$ 2.600,00 seria a divisão igualitária. Lembre: no inverso, quem tem mais faltas recebe menos."
+},
+{
+"id": "mt-107",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Regra de três composta",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Quatro agentes comunitários de saúde, trabalhando 6 horas por dia, visitam 240 domicílios em 5 dias. Mantido o mesmo ritmo, em quantos dias 6 agentes, trabalhando 8 horas por dia, visitarão 480 domicílios?",
+"alternativas": [
+"10 dias",
+"7,5 dias",
+"4 dias",
+"5 dias"
+],
+"correta": 3,
+"comentario": "Os dias são diretamente proporcionais aos domicílios e inversamente proporcionais aos agentes e às horas diárias: 5 × (480/240) × (4/6) × (6/8) = 5 dias. A alternativa 10 dias considera só o dobro de domicílios, e 7,5 dias esquece o aumento do número de agentes (5 × 2 × 6/8 = 7,5). Dica: pergunte para cada grandeza \"se ela aumenta, preciso de mais ou de menos dias?\"."
+},
+{
+"id": "mt-108",
+"banca_estilo": "IDIB",
+"materia": "Matemática",
+"assunto": "Porcentagem",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O preço de uma cesta básica em uma feira subiu 20% em um mês e, no mês seguinte, teve redução de 10%. Em relação ao preço inicial, o preço final:",
+"alternativas": [
+"aumentou 8%",
+"aumentou 10%",
+"aumentou 2%",
+"diminuiu 2%"
+],
+"correta": 0,
+"comentario": "Variações sucessivas se multiplicam: 1,20 × 0,90 = 1,08, ou seja, aumento de 8%. Somar e subtrair percentuais (20% − 10% = 10%) é o erro mais comum. Dica: transforme cada variação em fator (aumento de 20% = 1,20; redução de 10% = 0,90) e multiplique."
+},
+{
+"id": "mt-109",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Matemática",
+"assunto": "Juros simples",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um capital de R$ 2.400,00, aplicado a juros simples à taxa de 1,5% ao mês, rendeu R$ 288,00 de juros. O prazo dessa aplicação foi de:",
+"alternativas": [
+"8 meses",
+"6 meses",
+"10 meses",
+"12 meses"
+],
+"correta": 0,
+"comentario": "Nos juros simples, J = C × i × t. Os juros mensais são 2.400 × 0,015 = R$ 36,00, então t = 288 ÷ 36 = 8 meses. Confira substituindo: 2.400 × 0,015 × 8 = 288."
+},
+{
+"id": "mt-110",
+"banca_estilo": "FCC",
+"materia": "Matemática",
+"assunto": "Juros compostos",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um servidor aplicou R$ 5.000,00 a juros compostos de 10% ao ano. Ao final de 2 anos, sem retiradas, os juros obtidos foram de:",
+"alternativas": [
+"R$ 1.000,00",
+"R$ 6.050,00",
+"R$ 1.050,00",
+"R$ 1.100,00"
+],
+"correta": 2,
+"comentario": "Nos juros compostos, M = C × (1 + i)^t = 5.000 × 1,1² = 5.000 × 1,21 = R$ 6.050,00; os juros são 6.050 − 5.000 = R$ 1.050,00. R$ 1.000,00 seria o resultado com juros simples, e R$ 6.050,00 é o montante, não os juros. Lembre: no composto, os juros incidem também sobre os juros anteriores."
+},
+{
+"id": "mt-111",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Equação do 1º grau",
+"nivel": "fundamental",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em um dia, um posto de saúde fez 112 atendimentos. O número de atendimentos pela manhã foi igual ao triplo dos atendimentos da tarde, menos 8. Quantos atendimentos foram feitos pela manhã?",
+"alternativas": [
+"30",
+"90",
+"74",
+"82"
+],
+"correta": 3,
+"comentario": "Sendo x os atendimentos da tarde, a manhã teve 3x − 8. Assim, x + 3x − 8 = 112, logo 4x = 120 e x = 30. A manhã teve 3 × 30 − 8 = 82 atendimentos. A alternativa 30 corresponde à tarde; confira sempre qual incógnita a questão pede."
+},
+{
+"id": "mt-112",
+"banca_estilo": "IMPARH",
+"materia": "Matemática",
+"assunto": "Equação do 2º grau",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um terreno retangular destinado a uma praça tem comprimento 4 m maior que a largura e área de 96 m². O perímetro desse terreno é:",
+"alternativas": [
+"40 m",
+"20 m",
+"44 m",
+"48 m"
+],
+"correta": 0,
+"comentario": "Sendo x a largura, x(x + 4) = 96, ou x² + 4x − 96 = 0, cujas raízes são 8 e −12; como medida não é negativa, a largura é 8 m e o comprimento, 12 m. O perímetro é 2 × (8 + 12) = 40 m. A alternativa 20 m é apenas a soma de dois lados (semiperímetro)."
+},
+{
+"id": "mt-113",
+"banca_estilo": "UECE-CEV",
+"materia": "Matemática",
+"assunto": "Sistema de equações",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma feira, 3 kg de feijão e 2 kg de arroz custam R$ 34,00, enquanto 2 kg de feijão e 5 kg de arroz custam R$ 41,00. O preço do quilo do feijão é:",
+"alternativas": [
+"R$ 5,00",
+"R$ 7,00",
+"R$ 9,00",
+"R$ 8,00"
+],
+"correta": 3,
+"comentario": "Montando o sistema 3f + 2a = 34 e 2f + 5a = 41 e multiplicando a primeira por 2 e a segunda por 3, obtém-se 11a = 55, então a = 5 e f = 8. Conferindo: 3 × 8 + 2 × 5 = 34 e 2 × 8 + 5 × 5 = 41. R$ 5,00 é o preço do arroz, não do feijão."
+},
+{
+"id": "mt-114",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Média ponderada",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em um concurso municipal, a nota final é a média ponderada da prova objetiva (peso 3), da prova discursiva (peso 2) e da avaliação de títulos (peso 1). Um candidato obteve 7,0 na objetiva, 8,5 na discursiva e 4,0 nos títulos. Sua nota final foi:",
+"alternativas": [
+"6,5",
+"7,0",
+"7,6",
+"6,8"
+],
+"correta": 1,
+"comentario": "Média ponderada = (3 × 7,0 + 2 × 8,5 + 1 × 4,0) ÷ (3 + 2 + 1) = (21 + 17 + 4) ÷ 6 = 42 ÷ 6 = 7,0. A alternativa 6,5 é a média simples, que ignora os pesos. Dica: multiplique cada nota pelo seu peso e divida pela soma dos pesos."
+},
+{
+"id": "mt-115",
+"banca_estilo": "IDECAN",
+"materia": "Matemática",
+"assunto": "Área",
+"nivel": "fundamental",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Uma praça circular tem 20 m de diâmetro. Considerando π = 3,14, a área dessa praça é de:",
+"alternativas": [
+"62,8 m²",
+"1.256 m²",
+"314 m²",
+"31,4 m²"
+],
+"correta": 2,
+"comentario": "A área do círculo é A = π × r², e o raio é metade do diâmetro: r = 10 m. Logo, A = 3,14 × 100 = 314 m². 62,8 m é o comprimento da circunferência, e 1.256 m² resulta de usar o diâmetro no lugar do raio."
+},
+{
+"id": "mt-116",
+"banca_estilo": "CCV-UFC",
+"materia": "Matemática",
+"assunto": "Volume e conversão de unidades",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um reservatório de uma escola municipal tem formato de paralelepípedo com 2 m de comprimento, 1,5 m de largura e 1,2 m de altura. Estando vazio, ele é abastecido por uma torneira com vazão de 20 litros por minuto. O tempo necessário para enchê-lo completamente é de:",
+"alternativas": [
+"1 hora e 48 minutos",
+"3 horas",
+"30 minutos",
+"18 horas"
+],
+"correta": 1,
+"comentario": "O volume é 2 × 1,5 × 1,2 = 3,6 m³, e como 1 m³ = 1.000 L, o reservatório comporta 3.600 L. O tempo é 3.600 ÷ 20 = 180 minutos, que equivalem a 3 horas. Lembre: 1 dm³ = 1 L e 1 m³ = 1.000 L."
+},
+{
+"id": "mt-117",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Probabilidade",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em um sorteio entre servidores, há 30 fichas numeradas de 1 a 30. Sorteando-se uma ficha ao acaso, a probabilidade de que seu número seja múltiplo de 3 ou de 5 é:",
+"alternativas": [
+"8/15",
+"1/2",
+"7/15",
+"1/3"
+],
+"correta": 2,
+"comentario": "Há 10 múltiplos de 3 e 6 múltiplos de 5, mas 15 e 30 são contados duas vezes; logo, há 10 + 6 − 2 = 14 casos favoráveis, e a probabilidade é 14/30 = 7/15. A alternativa 8/15 (16/30) esquece de descontar os múltiplos comuns. Dica: no \"ou\", some e retire a interseção."
+},
+{
+"id": "mt-118",
+"banca_estilo": "FCC",
+"materia": "Matemática",
+"assunto": "Análise combinatória",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Desconsiderando o acento, quantos anagramas da palavra CEARA começam por consoante?",
+"alternativas": [
+"48",
+"24",
+"60",
+"12"
+],
+"correta": 1,
+"comentario": "A primeira letra pode ser C ou R (2 opções). Para cada uma, sobram 4 letras com o A repetido duas vezes, gerando 4!/2! = 12 arranjos; pelo princípio fundamental da contagem, 2 × 12 = 24. A alternativa 48 esquece a letra repetida, e 60 é o total de anagramas da palavra (5!/2!). Lembre: letras repetidas dividem pelo fatorial das repetições."
+},
+{
+"id": "mt-119",
+"banca_estilo": "IDIB",
+"materia": "Matemática",
+"assunto": "Conjuntos",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em uma prefeitura com 120 servidores, foram oferecidos três cursos: A, B e C. Sabe-se que 60 fizeram o curso A, 50 fizeram o B, 40 fizeram o C, 20 fizeram A e B, 15 fizeram A e C, 10 fizeram B e C e 5 fizeram os três cursos. Quantos servidores fizeram apenas um dos cursos?",
+"alternativas": [
+"110",
+"65",
+"10",
+"75"
+],
+"correta": 3,
+"comentario": "Pelo diagrama de Venn, começando pela interseção tripla (5): apenas A = 60 − 20 − 15 + 5 = 30; apenas B = 50 − 20 − 10 + 5 = 25; apenas C = 40 − 15 − 10 + 5 = 20. Logo, 30 + 25 + 20 = 75 fizeram só um curso. A alternativa 110 é o total de quem fez pelo menos um curso, e 10 é quem não fez nenhum. Dica: preencha o diagrama sempre de dentro para fora."
+},
+{
+"id": "mt-120",
+"banca_estilo": "IMPARH",
+"materia": "Matemática",
+"assunto": "Raciocínio lógico",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A negação da proposição \"Se chove, então a feira é cancelada\" é:",
+"alternativas": [
+"Chove e a feira não é cancelada.",
+"Se não chove, então a feira não é cancelada.",
+"Não chove e a feira é cancelada.",
+"Não chove ou a feira não é cancelada."
+],
+"correta": 0,
+"comentario": "A condicional p → q só é falsa quando p é verdadeira e q é falsa; por isso, sua negação é \"p e não q\": \"Chove e a feira não é cancelada\". A alternativa com \"Se não chove, então...\" não nega a condicional, apenas troca os termos. Dica: \"Mantém a primeira E nega a segunda\" (regra do MANé)."
+},
+{
+"id": "mt-121",
+"banca_estilo": "UECE-CEV",
+"materia": "Matemática",
+"assunto": "Raciocínio lógico",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Considere a proposição: \"Maria é técnica e João é agente\". Sua negação é:",
+"alternativas": [
+"Maria não é técnica ou João não é agente.",
+"Maria não é técnica e João não é agente.",
+"Maria não é técnica e João é agente.",
+"Maria é técnica ou João não é agente."
+],
+"correta": 0,
+"comentario": "Pela Lei de De Morgan, ¬(p ∧ q) ≡ ¬p ∨ ¬q: negam-se as duas partes e troca-se o \"e\" pelo \"ou\". A alternativa que mantém o \"e\" com as duas negações é a pegadinha mais comum. Dica: na negação, \"e\" vira \"ou\" e \"ou\" vira \"e\"."
+},
+{
+"id": "mt-122",
+"banca_estilo": "Consulpam",
+"materia": "Matemática",
+"assunto": "Raciocínio lógico",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Uma proposição logicamente equivalente a \"Se Pedro é guarda municipal, então ele usa uniforme\" é:",
+"alternativas": [
+"Se Pedro usa uniforme, então ele é guarda municipal.",
+"Se Pedro não é guarda municipal, então ele não usa uniforme.",
+"Se Pedro não usa uniforme, então ele não é guarda municipal.",
+"Pedro é guarda municipal e não usa uniforme."
+],
+"correta": 2,
+"comentario": "A contrapositiva de p → q é ¬q → ¬p, sempre equivalente à original: \"Se não usa uniforme, então não é guarda\". A primeira errada é a recíproca (q → p), a segunda é a inversa (¬p → ¬q), e nenhuma delas é equivalente; a última é a negação. Dica: para a contrapositiva, \"inverte e nega\"."
+},
+{
+"id": "mt-123",
+"banca_estilo": "IDECAN",
+"materia": "Matemática",
+"assunto": "Raciocínio lógico",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Considere as proposições p, q e r, com valores lógicos: p verdadeira, q falsa e r verdadeira. Assinale a alternativa que apresenta uma proposição composta VERDADEIRA.",
+"alternativas": [
+"p ∧ q",
+"p → q",
+"¬p ∨ q",
+"q → r"
+],
+"correta": 3,
+"comentario": "A condicional q → r é verdadeira, pois uma condicional com antecedente falso é sempre verdadeira. Já p ∧ q é falsa (a conjunção exige as duas verdadeiras), p → q é falsa (V → F) e ¬p ∨ q é falsa (F ∨ F). Dica: a condicional só é falsa no caso \"Vera Fischer\" (V → F)."
+},
+{
+"id": "mt-124",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Matemática",
+"assunto": "Raciocínio lógico",
+"nivel": "fundamental",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Observe a sequência numérica: 3, 7, 15, 31, 63, ... O próximo termo é:",
+"alternativas": [
+"95",
+"127",
+"126",
+"125"
+],
+"correta": 1,
+"comentario": "Cada termo é o dobro do anterior mais 1: 3 × 2 + 1 = 7, 7 × 2 + 1 = 15, e assim por diante; logo, 63 × 2 + 1 = 127. Também se observa que as diferenças (4, 8, 16, 32) dobram, e a próxima é 64. A alternativa 126 esquece o \"+1\"."
+},
+{
+"id": "mt-125",
+"banca_estilo": "CCV-UFC",
+"materia": "Matemática",
+"assunto": "Raciocínio lógico",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Uma impressora do setor foi danificada, e sabe-se que apenas um entre Ana, Bruno e Carla foi o responsável. Questionados, eles disseram: Ana: \"Foi o Bruno.\"; Bruno: \"Não fui eu.\"; Carla: \"Não fui eu.\". Sabendo que apenas um deles disse a verdade, o responsável foi:",
+"alternativas": [
+"Ana",
+"Bruno",
+"Carla",
+"Não é possível determinar"
+],
+"correta": 2,
+"comentario": "Testando cada hipótese: se fosse Ana, Bruno e Carla diriam a verdade (duas verdades); se fosse Bruno, Ana e Carla diriam a verdade (duas verdades); se fosse Carla, só Bruno diria a verdade. Como apenas um fala a verdade, a responsável é Carla. Dica: em questões de verdade e mentira, teste cada suspeito e conte quantas falas ficam verdadeiras."
+},
+{
+"id": "pt-101",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Interpretação de texto",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Leia o texto: \"A biblioteca do bairro ampliou seu horário de funcionamento. Agora, estudantes que trabalham durante o dia podem frequentá-la à noite. A medida, embora simples, aumentou bastante a procura pelo espaço.\" De acordo com o texto, infere-se que:",
+"alternativas": [
+"a biblioteca permanecia fechada antes da medida.",
+"o horário anterior dificultava o acesso de estudantes que trabalham de dia.",
+"a medida adotada foi complexa e de alto custo.",
+"a procura pela biblioteca diminuiu após a mudança."
+],
+"correta": 1,
+"comentario": "Se agora os estudantes que trabalham de dia \"podem\" frequentar a biblioteca à noite, conclui-se que antes isso era difícil para eles. O texto não diz que a biblioteca ficava fechada, afirma que a medida foi \"simples\" e que a procura aumentou. Dica: na inferência, a resposta precisa estar apoiada no texto, sem exageros."
+},
+{
+"id": "pt-102",
+"banca_estilo": "IMPARH",
+"materia": "Língua Portuguesa",
+"assunto": "Interpretação de texto",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Leia o texto: \"Muitos acreditam que economizar água é tarefa apenas dos governos. No entanto, pequenos hábitos domésticos, como fechar a torneira ao escovar os dentes, somam milhões de litros ao fim de um ano. A responsabilidade, portanto, é coletiva.\" A ideia central do texto é:",
+"alternativas": [
+"Somente os governos podem resolver a falta de água.",
+"Escovar os dentes desperdiça milhões de litros por dia.",
+"Economizar água depende também das atitudes individuais.",
+"Os hábitos domésticos não interferem no consumo de água."
+],
+"correta": 2,
+"comentario": "O texto contesta a ideia de que a economia de água cabe só aos governos e conclui que a responsabilidade é coletiva, ou seja, inclui as atitudes de cada pessoa. A alternativa A repete a opinião que o texto rebate; a B distorce o dado (o texto fala em milhões de litros ao fim de um ano); a D contradiz o texto. Dica: a ideia central costuma aparecer na conclusão, aqui marcada por \"portanto\"."
+},
+{
+"id": "pt-103",
+"banca_estilo": "UECE-CEV",
+"materia": "Língua Portuguesa",
+"assunto": "Figuras de linguagem",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Leia o texto: \"O vereador prometeu asfaltar a rua em seis meses. Passaram-se três anos. Os moradores, agradecidos, já plantaram flores nos buracos.\" No contexto, o emprego da palavra \"agradecidos\" produz efeito de:",
+"alternativas": [
+"ironia",
+"hipérbole",
+"eufemismo",
+"pleonasmo"
+],
+"correta": 0,
+"comentario": "Os moradores não têm motivo real para agradecer, pois a promessa não foi cumprida; a palavra diz o contrário do que se pensa, o que caracteriza a ironia. Não há exagero (hipérbole), suavização de algo desagradável (eufemismo) nem repetição de ideia (pleonasmo). Dica: ironia = dizer o oposto do que se quer expressar, geralmente com tom de crítica."
+},
+{
+"id": "pt-104",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Concordância verbal",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão:",
+"alternativas": [
+"Faltam ainda três documentos para concluir a inscrição.",
+"Chegou, ontem, os novos computadores da secretaria.",
+"Existe muitas dúvidas sobre o edital.",
+"Já começou as aulas do curso preparatório."
+],
+"correta": 0,
+"comentario": "O sujeito \"três documentos\" está no plural, por isso o verbo fica no plural: \"faltam\". Nas demais, o verbo deveria concordar com o sujeito plural posposto: \"Chegaram os novos computadores\", \"Existem muitas dúvidas\", \"Já começaram as aulas\". Dica: quando o sujeito vem depois do verbo, pergunte \"o que falta/chegou/existe?\" e faça a concordância com a resposta."
+},
+{
+"id": "pt-105",
+"banca_estilo": "IDECAN",
+"materia": "Língua Portuguesa",
+"assunto": "Concordância verbal",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Está correta, quanto à concordância verbal, a frase:",
+"alternativas": [
+"Aluga-se salas comerciais no centro.",
+"Precisam-se de digitadores.",
+"Consertam-se bicicletas e motos.",
+"Vende-se apartamentos na praia."
+],
+"correta": 2,
+"comentario": "Em \"Consertam-se bicicletas e motos\", o \"se\" é pronome apassivador (bicicletas e motos são consertadas); o sujeito é plural, então o verbo vai para o plural. Pelo mesmo motivo, A e D deveriam ser \"Alugam-se salas\" e \"Vendem-se apartamentos\". Em B, o verbo exige preposição (precisar de), o \"se\" é índice de indeterminação do sujeito e o verbo fica no singular: \"Precisa-se de digitadores\". Dica: verbo sem preposição + se = concorda com o termo; verbo com preposição + se = singular."
+},
+{
+"id": "pt-106",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Concordância nominal",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a alternativa correta quanto à concordância nominal:",
+"alternativas": [
+"Seguem anexo as cópias dos documentos.",
+"Ela ficou meia preocupada com o resultado.",
+"Os candidatos estavam bastantes nervosos.",
+"As certidões seguem inclusas no processo."
+],
+"correta": 3,
+"comentario": "\"Incluso\", como \"anexo\", é adjetivo e concorda com o substantivo: \"certidões inclusas\". Em A, o correto é \"Seguem anexas as cópias\"; em B, \"meio\" é advérbio (= um pouco) e não varia: \"meio preocupada\"; em C, \"bastante\" modifica o adjetivo \"nervosos\", é advérbio e não varia: \"bastante nervosos\". Dica: se der para trocar por \"muito\" invariável, \"bastante\" e \"meio\" não vão para o plural nem para o feminino."
+},
+{
+"id": "pt-107",
+"banca_estilo": "FCC",
+"materia": "Língua Portuguesa",
+"assunto": "Concordância nominal",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Considerando as expressões do tipo \"é proibido\", \"é necessário\" e \"é bom\", está correta a frase:",
+"alternativas": [
+"É proibida entrada de pessoas estranhas.",
+"É necessário a apresentação do RG.",
+"Água mineral é bom para a saúde.",
+"A entrada de estranhos é proibido."
+],
+"correta": 2,
+"comentario": "Quando o substantivo aparece sem artigo ou outro determinante, a expressão fica invariável no masculino singular: \"Água mineral é bom\". Em A, sem artigo, deveria ser \"É proibido entrada\"; em B e D, com artigo (\"a apresentação\", \"a entrada\"), o adjetivo deve concordar: \"É necessária a apresentação\" e \"A entrada de estranhos é proibida\". Dica: tem artigo, concorda; não tem artigo, fica no masculino singular."
+},
+{
+"id": "pt-108",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Regência verbal",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Está de acordo com a norma-padrão quanto à regência verbal:",
+"alternativas": [
+"Prefiro estudar do que trabalhar.",
+"Os candidatos assistiram ao filme sobre a história do Ceará.",
+"Todos devem obedecer o regulamento.",
+"Ele aspirava o cargo de coordenador."
+],
+"correta": 1,
+"comentario": "No sentido de \"ver\", o verbo assistir é transitivo indireto e exige a preposição \"a\": \"assistiram ao filme\". Nas outras: preferir pede \"a\" e não \"do que\" (\"Prefiro estudar a trabalhar\"); obedecer exige \"a\" (\"obedecer ao regulamento\"); aspirar, no sentido de desejar, também pede \"a\" (\"aspirava ao cargo\"). Dica: prefere-se uma coisa A outra; nunca use \"do que\" nem \"mais... do que\" com o verbo preferir."
+},
+{
+"id": "pt-109",
+"banca_estilo": "IDIB",
+"materia": "Língua Portuguesa",
+"assunto": "Regência verbal",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a alternativa que respeita a regência verbal da norma-padrão:",
+"alternativas": [
+"Ela chegou no posto de saúde cedo.",
+"Eu lhe vi na praça ontem.",
+"Simpatizei-me com o novo colega.",
+"Esqueci-me do horário da prova."
+],
+"correta": 3,
+"comentario": "O verbo esquecer, quando pronominal (esquecer-se), exige a preposição \"de\": \"Esqueci-me do horário\". Em A, verbos de movimento pedem \"a\": \"chegou ao posto\"; em B, ver é transitivo direto e pede o pronome \"o\": \"Eu o vi\"; em C, simpatizar não é pronominal: \"Simpatizei com o novo colega\". Dica: esquecer algo ou esquecer-se de algo; não misture as duas formas."
+},
+{
+"id": "pt-110",
+"banca_estilo": "UECE-CEV",
+"materia": "Língua Portuguesa",
+"assunto": "Regência nominal",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a alternativa em que a regência nominal está correta:",
+"alternativas": [
+"O servidor é residente à Rua das Flores.",
+"O relatório é passível a revisão.",
+"O documento é compatível do sistema.",
+"Tenho aversão a injustiças."
+],
+"correta": 3,
+"comentario": "O substantivo \"aversão\" rege a preposição \"a\" (ou \"por\"): \"aversão a injustiças\". Nas demais, o correto seria \"residente na Rua das Flores\", \"passível de revisão\" e \"compatível com o sistema\". Dica: quem reside, reside EM; quem é passível, é passível DE."
+},
+{
+"id": "pt-111",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Crase",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O acento indicativo de crase está empregado corretamente em:",
+"alternativas": [
+"A reunião começará às 14 horas.",
+"Ele começou à estudar cedo.",
+"Fomos à pé até o mercado.",
+"Entreguei o ofício à Vossa Senhoria."
+],
+"correta": 0,
+"comentario": "Diante de horas determinadas ocorre crase: \"às 14 horas\". Não há crase antes de verbo (\"a estudar\"), antes de palavra masculina (\"a pé\") nem antes de pronomes de tratamento como Vossa Senhoria e Vossa Excelência (\"a Vossa Senhoria\"). Dica: troque por um termo masculino; se aparecer \"ao\", há crase (às 14 horas = ao meio-dia)."
+},
+{
+"id": "pt-112",
+"banca_estilo": "IDECAN",
+"materia": "Língua Portuguesa",
+"assunto": "Crase",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O acento indicativo de crase é OBRIGATÓRIO na lacuna da alternativa:",
+"alternativas": [
+"Refiro-me ___ sua proposta.",
+"Entregou as flores ___ Mariana.",
+"Ficaram frente ___ frente.",
+"O secretário dirigiu-se ___ população."
+],
+"correta": 3,
+"comentario": "\"Dirigir-se\" exige a preposição \"a\", e \"população\" é palavra feminina que admite o artigo \"a\": \"dirigiu-se à população\" (crase obrigatória). Diante de pronome possessivo feminino (\"sua proposta\") e de nome próprio feminino de pessoa (\"Mariana\"), a crase é facultativa. Entre palavras repetidas (\"frente a frente\"), não há crase. Dica: possessivo e nome de mulher = crase opcional; palavras repetidas = nunca crase."
+},
+{
+"id": "pt-113",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Colocação pronominal",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Está de acordo com a norma-padrão quanto à colocação pronominal:",
+"alternativas": [
+"Não esqueça-se de assinar o termo.",
+"Me empreste a caneta, por favor.",
+"Ninguém nos avisou sobre a mudança.",
+"Tudo resolveu-se rapidamente."
+],
+"correta": 2,
+"comentario": "Pronomes indefinidos como \"ninguém\" e \"tudo\" e palavras negativas como \"não\" atraem o pronome para antes do verbo (próclise): \"Ninguém nos avisou\". Por isso, A e D deveriam ser \"Não se esqueça\" e \"Tudo se resolveu\". Em B, a norma-padrão não admite iniciar a frase com pronome oblíquo átono: \"Empreste-me a caneta\". Dica: palavras negativas, indefinidos, advérbios e pronomes relativos \"puxam\" o pronome para antes do verbo."
+},
+{
+"id": "pt-114",
+"banca_estilo": "CCV-UFC",
+"materia": "Língua Portuguesa",
+"assunto": "Colocação pronominal",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a frase em que a colocação pronominal está correta segundo a norma-padrão:",
+"alternativas": [
+"Convidarei-o para a cerimônia.",
+"Realizar-se-á a audiência na próxima semana.",
+"Daria-lhe uma nova chance.",
+"Quando encontrá-lo, entregarei-lhe o envelope."
+],
+"correta": 1,
+"comentario": "Com verbos no futuro do presente ou no futuro do pretérito, sem palavra atrativa, usa-se a mesóclise: \"Realizar-se-á\". Nunca se coloca pronome depois de verbo no futuro (ênclise); as formas corretas seriam \"Convidá-lo-ei\" e \"Dar-lhe-ia\". Em D há dois erros: a conjunção subordinativa \"quando\" atrai o pronome (\"Quando o encontrar\"), e na oração principal deve-se usar a mesóclise (\"entregar-lhe-ei\"). Dica: futuro não aceita ênclise; sem palavra atrativa, o pronome vai \"no meio\" do verbo."
+},
+{
+"id": "pt-115",
+"banca_estilo": "IMPARH",
+"materia": "Língua Portuguesa",
+"assunto": "Pontuação",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a frase pontuada corretamente:",
+"alternativas": [
+"Fortaleza, que é a capital do Ceará, tem belas praias.",
+"Os servidores da secretaria, receberam o treinamento.",
+"O diretor entregou, os relatórios ao secretário.",
+"Os alunos que, estudaram passaram."
+],
+"correta": 0,
+"comentario": "A oração \"que é a capital do Ceará\" é adjetiva explicativa e deve ficar entre vírgulas. Em B, a vírgula separa o sujeito do verbo; em C, separa o verbo do seu complemento; em D, a vírgula aparece dentro da oração sem motivo, separando o pronome relativo do verbo. Dica: não se separa com vírgula sujeito de verbo nem verbo de complemento."
+},
+{
+"id": "pt-116",
+"banca_estilo": "UECE-CEV",
+"materia": "Língua Portuguesa",
+"assunto": "Pontuação",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Compare as frases: I. \"Os candidatos que chegaram atrasados foram eliminados.\" II. \"Os candidatos, que chegaram atrasados, foram eliminados.\" É correto afirmar que:",
+"alternativas": [
+"em I, todos os candidatos foram eliminados.",
+"em II, apenas parte dos candidatos foi eliminada.",
+"em I, só os que se atrasaram foram eliminados; em II, todos se atrasaram e foram eliminados.",
+"as duas frases têm exatamente o mesmo sentido."
+],
+"correta": 2,
+"comentario": "Em I, a oração adjetiva é restritiva (sem vírgulas): restringe o grupo, ou seja, só os atrasados foram eliminados. Em II, a oração é explicativa (entre vírgulas): informa algo sobre todos os candidatos, que se atrasaram e foram eliminados. As vírgulas, portanto, mudam o sentido. Dica: sem vírgula restringe (\"apenas os que\"); com vírgula generaliza (\"todos eles\")."
+},
+{
+"id": "pt-117",
+"banca_estilo": "IDIB",
+"materia": "Língua Portuguesa",
+"assunto": "Tempos e modos verbais",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Complete de acordo com a norma-padrão: \"Quando eu ___ o diretor, darei o recado.\"",
+"alternativas": [
+"vir",
+"ver",
+"vier",
+"visse"
+],
+"correta": 0,
+"comentario": "A frase pede o futuro do subjuntivo do verbo VER, que é \"quando eu vir\". \"Ver\" é o infinitivo; \"vier\" é o futuro do subjuntivo do verbo VIR (quando eu vier aqui); \"visse\" é pretérito imperfeito do subjuntivo e não combina com \"darei\". Dica: \"Se eu vir\" (enxergar) e \"se eu vier\" (chegar)."
+},
+{
+"id": "pt-118",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Classes de palavras",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em qual alternativa a palavra \"que\" é pronome relativo?",
+"alternativas": [
+"Espero que todos sejam aprovados.",
+"Estudou tanto que passou.",
+"Saia logo, que vai chover.",
+"O livro que comprei é ótimo."
+],
+"correta": 3,
+"comentario": "Em D, \"que\" retoma \"o livro\" e pode ser trocado por \"o qual\" (o livro o qual comprei), o que caracteriza o pronome relativo. Em A, é conjunção integrante (introduz oração que completa \"espero\"); em B, é conjunção consecutiva (após \"tanto\"); em C, é conjunção explicativa (= pois). Dica: se der para trocar por \"o qual/a qual\", é pronome relativo."
+},
+{
+"id": "pt-119",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Língua Portuguesa",
+"assunto": "Sintaxe: sujeito",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a alternativa em que o sujeito é indeterminado:",
+"alternativas": [
+"Choveu muito no sertão.",
+"Falaram mal de você na reunião.",
+"Chegamos cedo à prefeitura.",
+"Os moradores reclamaram do barulho."
+],
+"correta": 1,
+"comentario": "Em \"Falaram mal de você\", o verbo na 3ª pessoa do plural, sem referência a um termo expresso, não permite identificar quem praticou a ação: sujeito indeterminado. Em A, verbo de fenômeno da natureza gera oração sem sujeito; em C, o sujeito é oculto (\"nós\", identificado pela desinência); em D, o sujeito é simples (\"Os moradores\"). Dica: indeterminado = existe alguém, mas não se sabe quem; sem sujeito = não há ninguém praticando a ação."
+},
+{
+"id": "pt-120",
+"banca_estilo": "IDECAN",
+"materia": "Língua Portuguesa",
+"assunto": "Sintaxe: complementos verbais",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na frase \"O prefeito entregou aos moradores as chaves das casas\", os termos \"aos moradores\" e \"as chaves das casas\" exercem, respectivamente, a função de:",
+"alternativas": [
+"objeto direto e objeto indireto",
+"complemento nominal e objeto direto",
+"objeto indireto e adjunto adnominal",
+"objeto indireto e objeto direto"
+],
+"correta": 3,
+"comentario": "O verbo entregar é transitivo direto e indireto: quem entrega, entrega algo (objeto direto: \"as chaves das casas\") a alguém (objeto indireto, com preposição: \"aos moradores\"). Complemento nominal completa nomes, e não verbos. Dica: complemento com preposição obrigatória ligada ao verbo = objeto indireto; sem preposição = objeto direto."
+},
+{
+"id": "pt-121",
+"banca_estilo": "UECE-CEV",
+"materia": "Língua Portuguesa",
+"assunto": "Sintaxe: predicado",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na oração \"Os servidores chegaram cansados da viagem\", o predicado classifica-se como:",
+"alternativas": [
+"predicado nominal",
+"predicado verbal",
+"predicado verbo-nominal",
+"predicado adverbial"
+],
+"correta": 2,
+"comentario": "O predicado tem dois núcleos: o verbo significativo \"chegaram\" (ação) e o predicativo do sujeito \"cansados\" (estado dos servidores). Isso caracteriza o predicado verbo-nominal. Seria nominal se o verbo fosse de ligação (\"estavam cansados\") e verbal se houvesse só a ação (\"chegaram cedo\"); \"predicado adverbial\" não existe na classificação tradicional. Dica: ação + estado do sujeito na mesma oração = verbo-nominal."
+},
+{
+"id": "pt-122",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Orações coordenadas",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em \"Estude bastante, pois a prova está próxima\", a oração \"pois a prova está próxima\" classifica-se como coordenada sindética:",
+"alternativas": [
+"explicativa",
+"conclusiva",
+"adversativa",
+"aditiva"
+],
+"correta": 0,
+"comentario": "A oração justifica a ordem dada (estude), por isso é explicativa; \"pois\" anteposto ao verbo equivale a \"porque\". Seria conclusiva se \"pois\" viesse depois do verbo e equivalesse a \"portanto\" (A prova está próxima; estude, pois, bastante). Não há ideia de oposição (adversativa) nem de soma (aditiva). Dica: \"pois\" antes do verbo explica; \"pois\" entre vírgulas depois do verbo conclui."
+},
+{
+"id": "pt-123",
+"banca_estilo": "FCC",
+"materia": "Língua Portuguesa",
+"assunto": "Conjunções",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na frase \"Embora estivesse cansado, o servidor terminou o relatório\", mantém-se o sentido original substituindo \"Embora\" por:",
+"alternativas": [
+"Porque",
+"Conquanto",
+"Desde que",
+"Portanto"
+],
+"correta": 1,
+"comentario": "\"Embora\" introduz ideia de concessão (um fato que poderia impedir o outro, mas não impede); \"conquanto\" também é conjunção concessiva e exige o mesmo modo subjuntivo. \"Porque\" indica causa, \"desde que\" indica condição e \"portanto\" indica conclusão. Dica: concessivas mais cobradas: embora, conquanto, ainda que, mesmo que, se bem que."
+},
+{
+"id": "pt-124",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Língua Portuguesa",
+"assunto": "Formação de palavras",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A palavra formada por derivação parassintética é:",
+"alternativas": [
+"infelizmente",
+"entristecer",
+"planalto",
+"girassol"
+],
+"correta": 1,
+"comentario": "Em \"entristecer\", o prefixo \"en-\" e o sufixo \"-ecer\" entram ao mesmo tempo no radical \"triste\": não existem \"entriste\" nem \"tristecer\", o que caracteriza a parassíntese. \"Infelizmente\" é derivação prefixal e sufixal, pois existem \"infeliz\" e \"felizmente\"; \"planalto\" (plano + alto) é composição por aglutinação; \"girassol\" (gira + sol) é composição por justaposição. Dica: na parassíntese, tirando o prefixo ou o sufixo, a palavra deixa de existir."
+},
+{
+"id": "pt-125",
+"banca_estilo": "IDIB",
+"materia": "Língua Portuguesa",
+"assunto": "Figuras de linguagem",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na frase \"Nas férias, li Machado de Assis inteiro\", ocorre a figura de linguagem denominada:",
+"alternativas": [
+"metáfora",
+"prosopopeia",
+"antítese",
+"metonímia"
+],
+"correta": 3,
+"comentario": "Houve troca do nome da obra pelo nome do autor (leu os livros de Machado de Assis), o que caracteriza a metonímia. Metáfora é comparação implícita; prosopopeia atribui características humanas a seres não humanos; antítese aproxima ideias opostas. Dica: metonímia é substituir um termo por outro com o qual mantém relação lógica (autor pela obra, marca pelo produto, parte pelo todo)."
+},
+{
+"id": "pt-126",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Semântica: parônimos",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Complete corretamente: \"O risco de desabamento era ___; por isso, chamaram o ___ engenheiro da cidade.\"",
+"alternativas": [
+"eminente / iminente",
+"iminente / eminente",
+"iminente / iminente",
+"eminente / eminente"
+],
+"correta": 1,
+"comentario": "\"Iminente\" significa prestes a acontecer (risco iminente); \"eminente\" significa importante, ilustre (eminente engenheiro). São parônimos: palavras parecidas na escrita e na pronúncia, mas com sentidos diferentes. Dica: Iminente = Imediato; Eminente = Elevado."
+},
+{
+"id": "pt-127",
+"banca_estilo": "Consulpam",
+"materia": "Língua Portuguesa",
+"assunto": "Ortografia: hífen",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com o Novo Acordo Ortográfico, está grafada corretamente a palavra:",
+"alternativas": [
+"auto-estima",
+"anti-social",
+"micro-ondas",
+"semi-árido"
+],
+"correta": 2,
+"comentario": "Usa-se hífen quando o prefixo termina com a mesma vogal que inicia a palavra seguinte: micro-ondas. Quando as vogais são diferentes, não há hífen: autoestima, semiárido. Quando o prefixo termina em vogal e a palavra seguinte começa com \"r\" ou \"s\", dobra-se a consoante e não há hífen: antissocial. Dica: vogais iguais separam (micro-ondas, anti-inflamatório); vogais diferentes se juntam."
+},
+{
+"id": "pt-128",
+"banca_estilo": "IMPARH",
+"materia": "Língua Portuguesa",
+"assunto": "Ortografia: Novo Acordo",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Assinale a alternativa em que todas as palavras estão grafadas de acordo com o Novo Acordo Ortográfico:",
+"alternativas": [
+"idéia, herói, freqüente",
+"ideia, herói, frequente",
+"ideia, heroi, frequente",
+"idéia, heroico, frequente"
+],
+"correta": 1,
+"comentario": "O Novo Acordo eliminou o acento dos ditongos abertos \"ei\" e \"oi\" em palavras paroxítonas (ideia, heroico) e aboliu o trema em palavras portuguesas (frequente). Porém, as oxítonas e os monossílabos com ditongo aberto continuam acentuados: herói, papéis, dói. Dica: caiu o acento da ideia e da assembleia, mas o herói continua com acento."
+},
+{
+"id": "pt-129",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Língua Portuguesa",
+"assunto": "Vozes verbais",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Ao passar a frase \"Os fiscais vistoriaram o prédio\" para a voz passiva analítica, mantendo-se o tempo verbal, obtém-se:",
+"alternativas": [
+"O prédio era vistoriado pelos fiscais.",
+"O prédio tinha sido vistoriado pelos fiscais.",
+"Vistoriou-se o prédio pelos fiscais.",
+"O prédio foi vistoriado pelos fiscais."
+],
+"correta": 3,
+"comentario": "\"Vistoriaram\" está no pretérito perfeito; na passiva analítica, o verbo ser vai para o mesmo tempo (\"foi\") seguido do particípio (\"vistoriado\"), e o antigo sujeito vira agente da passiva (\"pelos fiscais\"). Em A, \"era\" está no pretérito imperfeito; em B, \"tinha sido\" é pretérito mais-que-perfeito composto; em C, a construção com \"se\" é a voz passiva sintética, e não a analítica. Dica: o tempo do verbo ativo passa para o verbo ser."
+},
+{
+"id": "pt-130",
+"banca_estilo": "CCV-UFC",
+"materia": "Língua Portuguesa",
+"assunto": "Redação oficial",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com o Manual de Redação da Presidência da República, está correta a frase dirigida a um prefeito municipal:",
+"alternativas": [
+"Vossa Excelência receberá o relatório em sua sala.",
+"Vossa Senhoria recebereis o relatório em vossa sala.",
+"Vossa Excelência recebereis o relatório em vossa sala.",
+"Vossa Senhoria receberá o relatório em sua sala."
+],
+"correta": 0,
+"comentario": "Prefeitos são tratados por Vossa Excelência, e os pronomes de tratamento exigem verbo e possessivos na 3ª pessoa: \"receberá\" e \"sua\". B e C erram ao usar a 2ª pessoa do plural (\"recebereis\", \"vossa\"); D usa a concordância certa, mas o tratamento errado, pois Vossa Senhoria é destinado às demais autoridades e aos particulares. Dica: apesar do \"Vossa\", o pronome de tratamento concorda sempre na 3ª pessoa."
+},
+{
+"id": "sus-101",
+"banca_estilo": "Consulpam",
+"materia": "SUS",
+"assunto": "Princípios do SUS – integralidade",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com a Lei nº 8.080/1990, o princípio do SUS entendido como o conjunto articulado e contínuo das ações e serviços preventivos e curativos, individuais e coletivos, exigidos para cada caso em todos os níveis de complexidade do sistema denomina-se:",
+"alternativas": [
+"Universalidade de acesso.",
+"Descentralização político-administrativa.",
+"Integralidade de assistência.",
+"Preservação da autonomia das pessoas."
+],
+"correta": 2,
+"comentario": "A definição transcrita é a da integralidade de assistência, prevista no art. 7º da Lei nº 8.080/1990. A universalidade trata do acesso de todos aos serviços, e a descentralização refere-se à distribuição de poder entre as esferas de governo. Dica: integralidade = cuidar da pessoa por inteiro, da prevenção ao tratamento."
+},
+{
+"id": "sus-102",
+"banca_estilo": "IMPARH",
+"materia": "SUS",
+"assunto": "Diretrizes do SUS – hierarquização",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A organização da rede de serviços do SUS em níveis de complexidade crescente, permitindo que o usuário seja atendido na atenção básica e, quando necessário, referenciado para serviços especializados e hospitalares, corresponde à diretriz da:",
+"alternativas": [
+"Hierarquização.",
+"Universalidade.",
+"Participação da comunidade.",
+"Equidade."
+],
+"correta": 0,
+"comentario": "Hierarquizar é organizar os serviços em níveis de complexidade crescente (atenção básica, média e alta complexidade), com fluxos de referência e contrarreferência. A universalidade garante acesso a todos, a participação da comunidade trata do controle social e a equidade relaciona-se à justiça na distribuição dos recursos. Dica: hierarquia lembra degraus, ou seja, níveis de atenção."
+},
+{
+"id": "sus-103",
+"banca_estilo": "Consulpam",
+"materia": "SUS",
+"assunto": "Lei 8.142/1990 – Conferência de Saúde",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Segundo a Lei nº 8.142/1990, a Conferência de Saúde reunir-se-á com a representação dos vários segmentos sociais para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde nos níveis correspondentes. Essa reunião ocorre:",
+"alternativas": [
+"Anualmente, convocada exclusivamente pelo Conselho de Saúde.",
+"A cada dois anos, convocada pelo Poder Legislativo.",
+"A cada cinco anos, convocada pelo Ministério Público.",
+"A cada quatro anos, convocada pelo Poder Executivo ou, extraordinariamente, por ela própria ou pelo Conselho de Saúde."
+],
+"correta": 3,
+"comentario": "A Lei nº 8.142/1990 estabelece que a Conferência de Saúde se reúne a cada quatro anos, convocada pelo Poder Executivo ou, extraordinariamente, por ela própria ou pelo Conselho de Saúde. As demais alternativas trazem periodicidade e órgão convocador incorretos. Dica: Conferência = 4 anos, como o mandato de um gestor."
+},
+{
+"id": "sus-104",
+"banca_estilo": "UECE-CEV",
+"materia": "SUS",
+"assunto": "Lei 8.142/1990 – Conselho de Saúde",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Sobre o Conselho de Saúde, conforme a Lei nº 8.142/1990, é correto afirmar que:",
+"alternativas": [
+"Possui caráter temporário e consultivo, reunindo-se apenas quando convocado pelo gestor.",
+"Tem caráter permanente e deliberativo, e a representação dos usuários é paritária em relação ao conjunto dos demais segmentos.",
+"É composto exclusivamente por profissionais de saúde e representantes do governo.",
+"Suas decisões independem de homologação e dispensam qualquer participação do chefe do poder legalmente constituído."
+],
+"correta": 1,
+"comentario": "O Conselho de Saúde é órgão colegiado de caráter permanente e deliberativo, composto por representantes do governo, prestadores de serviço, profissionais de saúde e usuários, sendo a representação dos usuários paritária em relação ao conjunto dos demais segmentos. Ele não é temporário nem apenas consultivo, e suas decisões são homologadas pelo chefe do poder legalmente constituído em cada esfera. Dica: Conselho = permanente e deliberativo; usuários = 50%."
+},
+{
+"id": "sus-105",
+"banca_estilo": "IDECAN",
+"materia": "SUS",
+"assunto": "CF/88 – diretrizes do art. 198",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Conforme o art. 198 da Constituição Federal de 1988, as ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de acordo com diretrizes. NÃO corresponde a uma dessas diretrizes:",
+"alternativas": [
+"Descentralização, com direção única em cada esfera de governo.",
+"Centralização da gestão na esfera federal, com execução direta dos serviços pela União.",
+"Atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais.",
+"Participação da comunidade."
+],
+"correta": 1,
+"comentario": "O art. 198 da CF/88 prevê três diretrizes: descentralização com direção única em cada esfera de governo, atendimento integral com prioridade para as atividades preventivas e participação da comunidade. A centralização na União contraria justamente a diretriz da descentralização. Dica: lembre do trio DIP – Descentralização, Integralidade e Participação."
+},
+{
+"id": "sus-106",
+"banca_estilo": "FCC",
+"materia": "SUS",
+"assunto": "CF/88 – iniciativa privada na saúde (art. 199)",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com o art. 199 da Constituição Federal, sobre a participação da iniciativa privada na assistência à saúde, é correto afirmar:",
+"alternativas": [
+"É vedada qualquer participação de instituições privadas no SUS.",
+"Instituições privadas com fins lucrativos podem receber recursos públicos na forma de auxílios e subvenções.",
+"É livre a participação direta de empresas e capitais estrangeiros na assistência à saúde no País, independentemente de previsão legal.",
+"As instituições privadas poderão participar de forma complementar do SUS, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos."
+],
+"correta": 3,
+"comentario": "A assistência à saúde é livre à iniciativa privada, que pode participar do SUS de forma complementar, por contrato de direito público ou convênio, com preferência para entidades filantrópicas e sem fins lucrativos. A Constituição veda auxílios e subvenções a instituições privadas com fins lucrativos e a participação de capital estrangeiro, salvo nos casos previstos em lei. Dica: o privado entra no SUS como complemento, e não como substituto."
+},
+{
+"id": "sus-107",
+"banca_estilo": "CCV-UFC",
+"materia": "SUS",
+"assunto": "Lei 8.080/1990 – vigilância sanitária",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A Lei nº 8.080/1990 define um conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde. Trata-se da:",
+"alternativas": [
+"Vigilância sanitária.",
+"Vigilância epidemiológica.",
+"Saúde do trabalhador.",
+"Assistência terapêutica integral."
+],
+"correta": 0,
+"comentario": "Essa é a definição legal de vigilância sanitária, que atua sobre riscos ligados a produtos, serviços e ambiente. A vigilância epidemiológica, por sua vez, busca conhecer, detectar ou prevenir mudanças nos fatores determinantes e condicionantes da saúde, para recomendar medidas de prevenção e controle de doenças e agravos. Dica: sanitária = produtos, serviços e ambiente; epidemiológica = doenças e agravos."
+},
+{
+"id": "sus-108",
+"banca_estilo": "Instituto Objetiva",
+"materia": "SUS",
+"assunto": "CF/88 – atribuições do SUS (art. 200)",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Nos termos do art. 200 da Constituição Federal, compete ao Sistema Único de Saúde, além de outras atribuições, nos termos da lei:",
+"alternativas": [
+"Legislar privativamente sobre seguridade social.",
+"Conceder benefícios previdenciários, como aposentadorias e pensões.",
+"Ordenar a formação de recursos humanos na área de saúde.",
+"Fixar o valor do salário mínimo nacional."
+],
+"correta": 2,
+"comentario": "Ordenar a formação de recursos humanos na área de saúde é atribuição do SUS expressa no art. 200 da CF/88, ao lado de ações como executar a vigilância sanitária e epidemiológica. Legislar sobre seguridade social é competência da União, e benefícios previdenciários pertencem à Previdência Social, não ao SUS. Dica: o SUS cuida da saúde; aposentadoria é assunto da Previdência."
+},
+{
+"id": "sus-109",
+"banca_estilo": "Consulpam",
+"materia": "SUS",
+"assunto": "Atribuições do Agente Comunitário de Saúde",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um Agente Comunitário de Saúde (ACS) recém-contratado deseja saber quais atividades fazem parte de sua rotina de trabalho na Estratégia Saúde da Família. Entre as alternativas abaixo, constitui atribuição típica do ACS:",
+"alternativas": [
+"Prescrever medicamentos às famílias acompanhadas.",
+"Realizar diagnóstico clínico de doenças durante as visitas.",
+"Solicitar exames laboratoriais e de imagem para os moradores.",
+"Cadastrar as famílias de sua microárea e realizar visitas domiciliares periódicas para acompanhamento."
+],
+"correta": 3,
+"comentario": "O ACS atua no território, cadastrando as famílias de sua microárea e realizando visitas domiciliares para orientar, acompanhar e identificar situações de risco. Prescrever medicamentos, diagnosticar doenças e solicitar exames são atividades de outros profissionais da equipe, como médico e enfermeiro. Dica: ACS = território, cadastro e visita domiciliar."
+},
+{
+"id": "sus-110",
+"banca_estilo": "IDIB",
+"materia": "SUS",
+"assunto": "Atenção Básica",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "No âmbito da Rede de Atenção à Saúde, a Atenção Básica (Atenção Primária) deve ser:",
+"alternativas": [
+"A principal porta de entrada do usuário no SUS, coordenadora do cuidado e ordenadora das ações e serviços da rede.",
+"Um serviço de urgência hospitalar destinado prioritariamente a casos de alta complexidade.",
+"Um nível de atenção acessado apenas após encaminhamento feito por hospitais especializados.",
+"Um conjunto de ações restritas ao tratamento de doenças já instaladas, sem atividades de prevenção."
+],
+"correta": 0,
+"comentario": "A Atenção Básica é a porta de entrada preferencial do SUS, coordena o cuidado e ordena o fluxo do usuário na rede de serviços. Ela não se confunde com a atenção hospitalar de alta complexidade e abrange promoção, prevenção, tratamento e reabilitação. Dica: Atenção Básica é o primeiro contato, o posto de saúde perto de casa."
+},
+{
+"id": "sus-111",
+"banca_estilo": "Consulpam",
+"materia": "SUS",
+"assunto": "Estratégia Saúde da Família – composição da equipe",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Na Estratégia Saúde da Família, a equipe de Saúde da Família é composta, no mínimo, por médico, enfermeiro, auxiliar ou técnico de enfermagem e:",
+"alternativas": [
+"Fisioterapeuta.",
+"Nutricionista.",
+"Agente Comunitário de Saúde.",
+"Farmacêutico."
+],
+"correta": 2,
+"comentario": "A equipe mínima de Saúde da Família inclui médico, enfermeiro, auxiliar ou técnico de enfermagem e Agentes Comunitários de Saúde. Fisioterapeuta, nutricionista e farmacêutico podem apoiar a Atenção Básica, mas não integram a composição mínima da equipe. Dica: o ACS é o elo entre a equipe e a comunidade, por isso não pode faltar."
+},
+{
+"id": "sus-112",
+"banca_estilo": "IMPARH",
+"materia": "SUS",
+"assunto": "Notificação compulsória",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Sobre a notificação compulsória de doenças e agravos, assinale a alternativa correta.",
+"alternativas": [
+"É facultativa e depende da autorização do paciente para ser realizada.",
+"É a comunicação obrigatória à autoridade de saúde da ocorrência de suspeita ou confirmação de doença, agravo ou evento de saúde pública constante da lista de notificação compulsória.",
+"Só pode ser feita após a confirmação laboratorial do caso.",
+"É de responsabilidade exclusiva do médico, sendo vedada aos demais profissionais de saúde."
+],
+"correta": 1,
+"comentario": "A notificação compulsória é obrigatória e deve ser feita já diante da suspeita, sem necessidade de aguardar a confirmação, para permitir ações rápidas de controle. Ela não depende de autorização do paciente e pode ser realizada por médicos, outros profissionais de saúde ou responsáveis pelos estabelecimentos. Dica: compulsória = obrigatória; suspeitou, notificou."
+},
+{
+"id": "sus-113",
+"banca_estilo": "UECE-CEV",
+"materia": "SUS",
+"assunto": "Imunização – tipos de imunidade",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "A transferência de anticorpos da mãe para o feto pela placenta e para o bebê por meio do aleitamento materno é exemplo de imunidade:",
+"alternativas": [
+"Passiva natural.",
+"Ativa natural.",
+"Ativa artificial.",
+"Passiva artificial."
+],
+"correta": 0,
+"comentario": "Na imunidade passiva, o organismo recebe anticorpos prontos; quando isso ocorre pela placenta ou pelo leite materno, ela é natural. A ativa natural ocorre após contrair a doença, a ativa artificial decorre da vacinação e a passiva artificial resulta da aplicação de soros ou imunoglobulinas. Dica: vacina = ativa (o corpo produz); soro e leite materno = passiva (anticorpos prontos)."
+},
+{
+"id": "sus-114",
+"banca_estilo": "Consulpam",
+"materia": "SUS",
+"assunto": "Lei 8.080/1990 – direção única",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com a Lei nº 8.080/1990, a direção do SUS é única, sendo exercida, no âmbito dos Municípios, pelo(a):",
+"alternativas": [
+"Conselho Municipal de Saúde.",
+"Câmara Municipal.",
+"Secretaria Estadual de Saúde.",
+"Secretaria de Saúde ou órgão equivalente."
+],
+"correta": 3,
+"comentario": "A direção do SUS é exercida pelo Ministério da Saúde na União e pela respectiva Secretaria de Saúde ou órgão equivalente nos Estados, no Distrito Federal e nos Municípios. O Conselho de Saúde atua no controle social, mas não é o gestor do sistema. Dica: quem dirige é o Executivo; o Conselho fiscaliza e delibera."
+},
+{
+"id": "adm-101",
+"banca_estilo": "Consulpam",
+"materia": "Administração Pública",
+"assunto": "Princípios do art. 37 da CF/88",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Os princípios da Administração Pública expressamente previstos no caput do art. 37 da Constituição Federal são conhecidos pela sigla LIMPE. NÃO está expresso nesse dispositivo o princípio da:",
+"alternativas": [
+"Moralidade.",
+"Eficiência.",
+"Supremacia do interesse público.",
+"Impessoalidade."
+],
+"correta": 2,
+"comentario": "O caput do art. 37 traz legalidade, impessoalidade, moralidade, publicidade e eficiência. A supremacia do interesse público é um princípio importante do Direito Administrativo, mas é implícito, não constando expressamente no caput do art. 37. Dica: LIMPE = Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência."
+},
+{
+"id": "adm-102",
+"banca_estilo": "IMPARH",
+"materia": "Administração Pública",
+"assunto": "Princípio da impessoalidade",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O prefeito de um município cearense determinou que as placas de inauguração de obras e as propagandas oficiais da prefeitura exibissem seu nome e sua fotografia, como forma de destacar sua gestão. Essa conduta afronta diretamente o princípio da:",
+"alternativas": [
+"Eficiência.",
+"Impessoalidade.",
+"Publicidade, pois toda divulgação oficial é proibida.",
+"Legalidade, pois o prefeito não pode inaugurar obras."
+],
+"correta": 1,
+"comentario": "A Constituição determina que a publicidade oficial tenha caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal, o que concretiza o princípio da impessoalidade. A divulgação oficial não é proibida, e inaugurar obras não é ilegal; o problema está na promoção pessoal. Dica: a obra é da Administração, não do gestor."
+},
+{
+"id": "adm-103",
+"banca_estilo": "Consulpam",
+"materia": "Administração Pública",
+"assunto": "Estabilidade do servidor (art. 41)",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Conforme o art. 41 da Constituição Federal, são estáveis:",
+"alternativas": [
+"Após três anos de efetivo exercício, os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.",
+"Após dois anos de efetivo exercício, os servidores nomeados para cargo em comissão.",
+"Imediatamente após a posse, todos os servidores aprovados em concurso público.",
+"Após três anos de exercício, os empregados contratados por tempo determinado para atender necessidade temporária."
+],
+"correta": 0,
+"comentario": "A estabilidade é adquirida após três anos de efetivo exercício por servidores nomeados para cargo efetivo mediante concurso público, sendo condição também a avaliação especial de desempenho. Cargos em comissão são de livre nomeação e exoneração, e contratados temporários não adquirem estabilidade. Dica: estabilidade = concurso + cargo efetivo + 3 anos + avaliação."
+},
+{
+"id": "adm-104",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Administração Pública",
+"assunto": "Concurso público – prazo de validade",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com a Constituição Federal, o prazo de validade do concurso público será de:",
+"alternativas": [
+"Até um ano, improrrogável.",
+"Até quatro anos, prorrogável uma vez por igual período.",
+"Exatamente dois anos, prorrogável sucessivas vezes.",
+"Até dois anos, prorrogável uma vez, por igual período."
+],
+"correta": 3,
+"comentario": "O art. 37, III, da CF/88 fixa a validade do concurso em até dois anos, prorrogável uma única vez por igual período. Por isso, a validade pode ser menor que dois anos, mas a prorrogação deve ter a mesma duração do prazo inicial. Dica: até 2 + 2, uma vez só."
+},
+{
+"id": "adm-105",
+"banca_estilo": "UECE-CEV",
+"materia": "Administração Pública",
+"assunto": "Acumulação de cargos públicos",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em regra, a Constituição Federal veda a acumulação remunerada de cargos públicos. Havendo compatibilidade de horários, é permitida a acumulação de:",
+"alternativas": [
+"Dois cargos técnicos de nível médio.",
+"Dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.",
+"Um cargo de professor com dois cargos técnicos ou científicos.",
+"Dois cargos administrativos, desde que no mesmo órgão."
+],
+"correta": 1,
+"comentario": "As exceções constitucionais são: dois cargos de professor; um de professor com outro técnico ou científico; e dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas, sempre com compatibilidade de horários. Dois cargos técnicos ou administrativos não são permitidos, e a combinação de professor com técnico admite apenas um cargo técnico. Dica: as exceções giram em torno de professor e saúde."
+},
+{
+"id": "adm-106",
+"banca_estilo": "IDECAN",
+"materia": "Administração Pública",
+"assunto": "Atributos do ato administrativo",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "O atributo do ato administrativo que permite à Administração Pública executar diretamente suas decisões, sem necessidade de prévia autorização do Poder Judiciário, denomina-se:",
+"alternativas": [
+"Presunção de legitimidade.",
+"Tipicidade.",
+"Autoexecutoriedade.",
+"Motivação."
+],
+"correta": 2,
+"comentario": "A autoexecutoriedade permite que a Administração ponha em prática seus atos por meios próprios, sem recorrer previamente ao Judiciário, como na apreensão de mercadorias impróprias ao consumo. A presunção de legitimidade faz o ato ser considerado válido até prova em contrário, e a tipicidade exige que o ato corresponda a figuras previstas em lei. Dica: autoexecutoriedade = a Administração executa sozinha."
+},
+{
+"id": "adm-107",
+"banca_estilo": "IDIB",
+"materia": "Administração Pública",
+"assunto": "Elementos x atributos do ato administrativo",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Segundo a doutrina majoritária, são elementos (ou requisitos) do ato administrativo: competência, finalidade, forma, motivo e objeto. Assinale a alternativa que apresenta um ATRIBUTO, e não um elemento, do ato administrativo.",
+"alternativas": [
+"Imperatividade.",
+"Forma.",
+"Motivo.",
+"Competência."
+],
+"correta": 0,
+"comentario": "A imperatividade é atributo do ato administrativo: permite à Administração impor obrigações a terceiros independentemente de sua concordância. Forma, motivo e competência são elementos, ao lado de finalidade e objeto. Dica: elementos formam a sigla COFIFOMOB (Competência, Finalidade, Forma, Motivo, Objeto); atributos lembram PATI (Presunção, Autoexecutoriedade, Tipicidade, Imperatividade)."
+},
+{
+"id": "adm-108",
+"banca_estilo": "Consulpam",
+"materia": "Administração Pública",
+"assunto": "Poderes administrativos – poder de polícia",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Fiscais da vigilância sanitária municipal interditaram um restaurante que armazenava alimentos vencidos, restringindo a atividade particular em benefício da coletividade. Essa atuação é manifestação do poder:",
+"alternativas": [
+"Hierárquico.",
+"Disciplinar.",
+"De polícia.",
+"Regulamentar."
+],
+"correta": 2,
+"comentario": "O poder de polícia permite à Administração condicionar e restringir o uso de bens, atividades e direitos individuais em benefício do interesse coletivo, como na fiscalização sanitária. O poder disciplinar alcança servidores e pessoas com vínculo especial com a Administração, o hierárquico organiza a relação de subordinação interna e o regulamentar permite editar normas para a fiel execução das leis. Dica: fiscalizar particulares sem vínculo com a Administração = poder de polícia."
+},
+{
+"id": "adm-109",
+"banca_estilo": "FCC",
+"materia": "Administração Pública",
+"assunto": "Arquivologia – teoria das três idades",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com a teoria das três idades, os documentos que, por razões de interesse administrativo, aguardam em fase de uso pouco frequente sua eliminação ou recolhimento para guarda definitiva pertencem ao arquivo:",
+"alternativas": [
+"Corrente.",
+"Permanente.",
+"Setorial.",
+"Intermediário."
+],
+"correta": 3,
+"comentario": "O arquivo intermediário guarda documentos de uso pouco frequente que aguardam a destinação final: eliminação ou recolhimento ao arquivo permanente. O arquivo corrente reúne documentos de uso frequente, e o permanente guarda definitivamente os documentos de valor histórico, probatório ou informativo. Setorial não é uma das três idades. Dica: corrente = uso diário; intermediário = sala de espera; permanente = para sempre."
+},
+{
+"id": "adm-110",
+"banca_estilo": "IDIB",
+"materia": "Administração Pública",
+"assunto": "Organização da Administração – direta e indireta",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Sobre a organização da Administração Pública, assinale a alternativa correta.",
+"alternativas": [
+"Empresa pública e sociedade de economia mista são criadas diretamente por lei específica, sem necessidade de registro de atos constitutivos.",
+"Autarquia é pessoa jurídica de direito público criada por lei específica e integra a Administração indireta.",
+"Fundação pública integra a Administração direta, por ser vinculada a um ministério ou secretaria.",
+"Sociedade de economia mista pode ter qualquer forma societária e capital integralmente privado."
+],
+"correta": 1,
+"comentario": "Pelo art. 37, XIX, da CF/88, somente por lei específica pode ser criada autarquia, que é pessoa jurídica de direito público da Administração indireta. Para empresa pública e sociedade de economia mista, a lei apenas autoriza a instituição, que se completa com o registro dos atos constitutivos; a sociedade de economia mista adota a forma de sociedade anônima, com maioria do capital votante pertencente ao poder público. Fundação pública também integra a Administração indireta. Dica: autarquia é criada pela lei; estatais são autorizadas pela lei."
+},
+{
+"id": "adm-111",
+"banca_estilo": "Consulpam",
+"materia": "Administração Pública",
+"assunto": "Lei 14.133/2021 – modalidades de licitação",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "São modalidades de licitação previstas na Lei nº 14.133/2021 (Nova Lei de Licitações e Contratos Administrativos), EXCETO:",
+"alternativas": [
+"Tomada de preços.",
+"Pregão.",
+"Diálogo competitivo.",
+"Concurso."
+],
+"correta": 0,
+"comentario": "A Lei nº 14.133/2021 prevê cinco modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo. A tomada de preços e o convite existiam na Lei nº 8.666/1993, mas não foram mantidos na nova lei, enquanto o diálogo competitivo é uma novidade. Dica: saíram tomada de preços e convite; entrou o diálogo competitivo."
+},
+{
+"id": "adm-112",
+"banca_estilo": "CCV-UFC",
+"materia": "Administração Pública",
+"assunto": "Redação oficial – pronomes de tratamento",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Em correspondência oficial, ao se dirigir diretamente a uma autoridade tratada por Vossa Senhoria, a forma correta, quanto à concordância, é:",
+"alternativas": [
+"Vossa Senhoria deveis encaminhar vosso relatório até sexta-feira.",
+"Vossa Senhoria deve encaminhar vosso relatório até sexta-feira.",
+"Vossa Senhoria deveis encaminhar seu relatório até sexta-feira.",
+"Vossa Senhoria deve encaminhar seu relatório até sexta-feira."
+],
+"correta": 3,
+"comentario": "Embora se refiram à segunda pessoa (com quem se fala), os pronomes de tratamento exigem verbos e pronomes possessivos na terceira pessoa: deve e seu. Por isso, as formas deveis e vosso estão incorretas. Dica: Vossa Senhoria combina com ele/ela, nunca com vós."
+},
+{
+"id": "adm-113",
+"banca_estilo": "IDECAN",
+"materia": "Administração Pública",
+"assunto": "Lei de Acesso à Informação",
+"nivel": "medio",
+"dificuldade": "media",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com a Lei nº 12.527/2011 (Lei de Acesso à Informação), assinale a alternativa correta.",
+"alternativas": [
+"O sigilo é a regra geral, e a publicidade, a exceção.",
+"São vedadas quaisquer exigências relativas aos motivos determinantes da solicitação de informações de interesse público.",
+"O pedido de acesso somente pode ser feito pessoalmente, mediante comparecimento ao órgão.",
+"Os órgãos públicos só devem divulgar informações de interesse coletivo quando houver solicitação formal."
+],
+"correta": 1,
+"comentario": "A LAI proíbe exigir do cidadão que explique por que deseja a informação de interesse público. Ela adota a publicidade como regra e o sigilo como exceção, admite pedidos por qualquer meio legítimo e impõe a divulgação de informações de interesse coletivo independentemente de solicitação (transparência ativa). Dica: na LAI, ninguém precisa justificar o pedido."
+},
+{
+"id": "adm-114",
+"banca_estilo": "Instituto Objetiva",
+"materia": "Administração Pública",
+"assunto": "Improbidade administrativa – sanções constitucionais",
+"nivel": "superior",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Nos termos do art. 37, § 4º, da Constituição Federal, os atos de improbidade administrativa importarão, na forma e gradação previstas em lei e sem prejuízo da ação penal cabível:",
+"alternativas": [
+"A cassação dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário.",
+"A suspensão dos direitos políticos e a prisão administrativa do agente, apenas.",
+"A suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário.",
+"A perda da nacionalidade, a perda da função pública e o confisco de todos os bens do agente."
+],
+"correta": 2,
+"comentario": "A Constituição prevê suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário. A pegadinha está na palavra cassação: a CF/88 veda a cassação de direitos políticos, admitindo apenas perda ou suspensão nos casos que enumera. Dica: improbidade gera SUSPENSÃO, nunca cassação, de direitos políticos."
+},
+{
+"id": "adm-115",
+"banca_estilo": "IMPARH",
+"materia": "Administração Pública",
+"assunto": "Ética no serviço público – Decreto 1.171/1994",
+"nivel": "medio",
+"dificuldade": "dificil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), a pena aplicável ao servidor pela Comissão de Ética é a de:",
+"alternativas": [
+"Censura.",
+"Suspensão.",
+"Demissão.",
+"Advertência verbal."
+],
+"correta": 0,
+"comentario": "O Decreto nº 1.171/1994 estabelece que a pena aplicável pela Comissão de Ética é a de censura, fundamentada em parecer assinado por todos os seus integrantes, com ciência do faltoso. Suspensão e demissão são penalidades disciplinares aplicadas em processo próprio, fora da competência da Comissão de Ética. Dica: Comissão de Ética só censura."
+},
+{
+"id": "adm-116",
+"banca_estilo": "UECE-CEV",
+"materia": "Administração Pública",
+"assunto": "Atendimento ao público",
+"nivel": "medio",
+"dificuldade": "facil",
+"origem": "criada_ia",
+"fonte": "Questão inédita – Passa CE",
+"status": "revisao_pendente",
+"enunciado": "Um servidor que atua no balcão de atendimento de uma prefeitura recebe um cidadão visivelmente irritado com a demora na resolução de seu pedido. A conduta mais adequada do servidor é:",
+"alternativas": [
+"Responder no mesmo tom, para demonstrar autoridade.",
+"Ouvir com atenção, manter a calma e a cortesia, e informar com clareza a situação do pedido e os próximos passos.",
+"Encerrar o atendimento imediatamente e pedir que o cidadão retorne outro dia.",
+"Encaminhar o cidadão a outro setor, mesmo sabendo que o assunto é de sua competência, para evitar o conflito."
+],
+"correta": 1,
+"comentario": "Um bom atendimento exige escuta ativa, cortesia, controle emocional e informação clara ao cidadão. Revidar a irritação, encerrar o atendimento ou empurrar o cidadão para outro setor agrava o conflito e desrespeita o usuário do serviço público. Dica: diante da irritação, ouça, acalme e informe."
+}
 ]

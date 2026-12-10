@@ -1,0 +1,293 @@
+[
+ {
+  "id": "ce-101",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-102",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-103",
+  "veredito": "corrigir",
+  "motivo": "Imprecisão de data: Aquiraz foi elevada a vila por carta régia de 1699 (fim do século XVII), não 'criada no início do século XVIII' nem 'criada em 1713' (1713 é a fixação definitiva da sede no sítio atual). Enunciado e comentário ajustados.",
+  "correcao": {
+   "enunciado": "Criada por carta régia de 1699, a primeira vila da então capitania do Ceará, considerada a primeira capital cearense, foi:",
+   "comentario": "Aquiraz foi a primeira vila do Ceará, criada por carta régia de 1699, e funcionou como a primeira sede administrativa da capitania. Fortaleza só foi elevada à categoria de vila em 13 de abril de 1726. Icó e Sobral tornaram-se vilas depois. Dica: Aquiraz veio antes; Fortaleza veio depois."
+  }
+ },
+ {
+  "id": "ce-104",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-105",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-106",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-107",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-108",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-109",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-110",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-111",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-112",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-113",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-114",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-115",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-116",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-117",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-118",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-119",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-120",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-121",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-122",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-123",
+  "veredito": "corrigir",
+  "motivo": "Problema de concordância: o enunciado termina em 'é a:' e as alternativas 'cajueiro' e 'juazeiro' são masculinas. Artigo retirado do enunciado e incluído nas alternativas.",
+  "correcao": {
+   "enunciado": "Conhecida como \"árvore da vida\" por ter quase todas as suas partes aproveitadas, e de cujas folhas se extrai uma cera de grande valor comercial, a árvore símbolo do Ceará é:",
+   "alternativas": [
+    "o cajueiro",
+    "a oiticica",
+    "a carnaúba",
+    "o juazeiro"
+   ]
+  }
+ },
+ {
+  "id": "ce-124",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "ce-125",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-101",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-102",
+  "veredito": "corrigir",
+  "motivo": "Português no comentário: '(básico, média e alta complexidade)' mistura gêneros; ajustado para 'atenção básica, média e alta complexidade'. Gabarito correto.",
+  "correcao": {
+   "comentario": "Hierarquizar é organizar os serviços em níveis de complexidade crescente (atenção básica, média e alta complexidade), com fluxos de referência e contrarreferência. A universalidade garante acesso a todos, a participação da comunidade trata do controle social e a equidade relaciona-se à justiça na distribuição dos recursos. Dica: hierarquia lembra degraus, ou seja, níveis de atenção."
+  }
+ },
+ {
+  "id": "sus-103",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-104",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-105",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-106",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-107",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-108",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-109",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-110",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-111",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-112",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-113",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "sus-114",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-101",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-102",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-103",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-104",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-105",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-106",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-107",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-108",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-109",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-110",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-111",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-112",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-113",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-114",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-115",
+  "veredito": "ok",
+  "motivo": ""
+ },
+ {
+  "id": "adm-116",
+  "veredito": "ok",
+  "motivo": ""
+ }
+]

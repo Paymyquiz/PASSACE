@@ -2,11 +2,12 @@
 
 Plataforma de estudos para concursos públicos do Ceará (Fortaleza e interior).
 
-**Versão 0.1** – primeira versão funcional.
+**Versão 0.2** – 175 questões revisadas, 8 bancas do Ceará, 6 matérias, alternativas embaralhadas.
 
 ## O que já funciona
 - Questões comentadas no estilo das bancas cearenses (Consulpam, IMPARH, UECE-CEV, IDECAN)
-- Matérias: Língua Portuguesa, Matemática, Informática, Conhecimentos do Ceará e SUS
+- Matérias: Língua Portuguesa, Matemática e Raciocínio Lógico, Informática, Conhecimentos do Ceará e de Fortaleza, Administração Pública e SUS
+- Bancas (estilo): Consulpam, IMPARH, UECE-CEV, IDECAN, IDIB, Instituto Objetiva, FCC e CCV-UFC
 - **Treino** por matéria e banca, sem cronômetro, com comentário após cada resposta
 - **Simulado** com tempo total, nota final e desempenho por matéria
 - **Caderno de erros**: a questão volta até o aluno acertar 2 vezes seguidas
