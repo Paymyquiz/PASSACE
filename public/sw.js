@@ -1,6 +1,6 @@
 // Passa CE – service worker: deixa o app abrir e treinar sem internet.
 // Estratégia: rede primeiro (para sempre pegar a versão nova), cache como reserva.
-const VERSION = 'passace-v0.6.0';
+const VERSION = 'passace-v0.7.0';
 const SHELL = ['/', '/manifest.webmanifest', '/icon.svg', '/icon-192.png', '/icon-512.png', '/privacidade.html'];
 
 self.addEventListener('install', (e) => {

@@ -2,7 +2,7 @@
 
 Plataforma de estudos para concursos públicos do Ceará (Fortaleza e interior).
 
-**Versão 0.6** – 898 questões revisadas, 12 bancas, 18 matérias (novas: Direito Penal, Processo Penal, Direitos Humanos), login opcional com progresso na nuvem, funciona sem internet (PWA).
+**Versão 0.7** – 898 questões revisadas, 12 bancas, 18 matérias, trilhas por concurso, revisão do dia (repetição espaçada) e meta diária com sequência, login opcional com progresso na nuvem, funciona sem internet (PWA).
 
 ## O que já funciona
 - Questões comentadas no estilo das bancas cearenses (Consulpam, IMPARH, UECE-CEV, IDECAN)

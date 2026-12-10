@@ -44,7 +44,7 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 - Todas as questões com `status: revisao_pendente` (revisadas por IA, falta revisão humana)
 
 ## Próximas tarefas (em ordem)
-- [ ] **Diferenciais (análise de concorrentes, 10/12/2026)**: 1) Trilhas por concurso (PM-CE, SEDUC-CE, Prefeitura de Fortaleza, ACS/ACE); 2) Revisão do dia com repetição espaçada (1, 3, 7 dias) do caderno de erros; 3) Meta diária + sequência de dias; 4) Simulado semanal pelos pontos fracos; 5) Provas reais do Ceará (IMPARH/UECE-CEV) com gabarito definitivo. Posicionamento: grátis sem limite diário + comentário em todas + foco no Ceará + leve/offline.
+- [ ] **Diferenciais (análise de concorrentes, 10/12/2026)**: ✅ 1–3 feitos na v0.7. 1) Trilhas por concurso (PM-CE, SEDUC-CE, Prefeitura de Fortaleza, ACS/ACE); 2) Revisão do dia com repetição espaçada (1, 3, 7 dias) do caderno de erros; 3) Meta diária + sequência de dias; 4) Simulado semanal pelos pontos fracos; 5) Provas reais do Ceará (IMPARH/UECE-CEV) com gabarito definitivo. Posicionamento: grátis sem limite diário + comentário em todas + foco no Ceará + leve/offline.
 - [ ] **Revisão humana**: um professor confere as 653 questões (prioridade: Legislação de Fortaleza e do Ceará) antes de cobrar
 - [ ] **Ligar o Supabase**: rodar `supabase/schema.sql`, configurar `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY` no Render, mover as questões para a tabela `passace_questions`
 - [x] **Login** (e-mail + senha) com sincronização – v0.5
@@ -62,6 +62,8 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 - A atualização automática do Render não dispara com push no GitHub. Até o dono reconectar o repositório no Render (Settings → Repository, via conta do GitHub), o deploy é disparado manualmente.
 
 ## Histórico
+- **v0.7** – Trilhas por concurso (8 trilhas: PM, Polícia Civil, Professor, Fortaleza, Estado, interior, ACS/ACE, Saúde), Revisão do dia (erros voltam em 1, 3 e 7 dias; campo `rev`), meta diária + sequência 🔥 (campos `dia`, `meta`), simulado da trilha. Tudo sincroniza com a conta.
+- **Provas reais (planejado)**: o dono manda PDF da prova + gabarito definitivo pelo chat; transcrição literal, anuladas marcadas, `origem: prova_oficial`. Consultar advogado sobre direitos das bancas antes de cobrar.
 - **v0.6** – +245 questões revisadas (1 removida, 6 corrigidas); matérias novas: Direito Penal, Processo Penal, Direitos Humanos; comentários de adm-105 e acs-211 atualizados pelas ECs 138/2025 e 140/2026
 - **v0.5** – Login opcional + sincronização entre aparelhos, excluir conta (LGPD), PWA instalável (ícones, offline, privacidade)
 - **v0.4** – +278 questões revisadas (Legislação do Ceará e de Fortaleza com pesquisa no texto oficial, Raciocínio Lógico, Arquivologia, SUS, Adm. Pública, Português, Informática, Ceará, Pedagogia). 2 removidas na revisão, ~20 corrigidas.

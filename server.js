@@ -99,7 +99,7 @@ const cleanEmail = (v) => String(v || '').trim().toLowerCase().slice(0, 120);
 const cleanNome = (v) => String(v || '').replace(/\s+/g, ' ').trim().slice(0, 60);
 
 function sanitizeProgress(raw) {
-  const out = { stats: {}, caderno: {}, prova: null };
+  const out = { stats: {}, caderno: {}, prova: null, rev: {}, dia: {}, meta: 20, trilha: '' };
   if (!raw || typeof raw !== 'object') return out;
   const nat = (n) => Math.max(0, Math.min(100000, Math.floor(Number(n) || 0)));
   if (raw.stats && typeof raw.stats === 'object') {
@@ -115,13 +115,27 @@ function sanitizeProgress(raw) {
     const data = String(raw.prova.data || '');
     out.prova = { nome: String(raw.prova.nome || '').slice(0, 80), data: /^\d{4}-\d{2}-\d{2}$/.test(data) ? data : '' };
   }
+  const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(String(d));
+  if (raw.rev && typeof raw.rev === 'object') {
+    for (const [id, v] of Object.entries(raw.rev)) {
+      if (questionIds.has(id) && v && typeof v === 'object' && isDate(v.d)) out.rev[id] = { n: Math.min(3, nat(v.n)), d: v.d };
+    }
+  }
+  if (raw.dia && typeof raw.dia === 'object') {
+    for (const [d, n] of Object.entries(raw.dia).sort().slice(-120)) if (isDate(d)) out.dia[d] = Math.min(5000, nat(n));
+  }
+  const meta = nat(raw.meta);
+  if (meta >= 5 && meta <= 200) out.meta = meta;
+  if (typeof raw.trilha === 'string' && /^[a-z]{0,12}$/.test(raw.trilha)) out.trilha = raw.trilha;
   return out;
 }
 
 // Junta o que veio do aparelho com o que está no servidor sem perder respostas:
-// contadores ficam com o maior valor; caderno e prova vêm do aparelho (estado mais recente).
+// contadores e questões por dia ficam com o maior valor; caderno, revisão, meta e prova vêm do aparelho (estado mais recente).
 function mergeProgress(server, client) {
-  const out = { stats: { ...(server?.stats || {}) }, caderno: client.caderno, prova: client.prova || server?.prova || null };
+  const out = { stats: { ...(server?.stats || {}) }, caderno: client.caderno, prova: client.prova || server?.prova || null,
+    rev: client.rev, dia: { ...(server?.dia || {}) }, meta: client.meta, trilha: client.trilha || server?.trilha || '' };
+  for (const [d, n] of Object.entries(client.dia)) out.dia[d] = Math.max(out.dia[d] || 0, n);
   for (const [id, s] of Object.entries(client.stats)) {
     const o = out.stats[id] || { a: 0, e: 0 };
     out.stats[id] = { a: Math.max(o.a, s.a), e: Math.max(o.e, s.e) };

@@ -100,6 +100,15 @@ nav.tabs button:focus-visible{outline:2px solid var(--brand);outline-offset:-4px
 .countdown label{font-size:.85rem;font-weight:600}
 
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hoje{display:grid;gap:12px}
+.hoje .hoje-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.hoje .big{font-family:var(--font-display);font-weight:800;font-size:2rem;line-height:1;font-variant-numeric:tabular-nums}
+.streak{display:inline-flex;align-items:center;gap:6px;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;font-variant-numeric:tabular-nums}
+.streak.on{background:var(--sun);color:var(--sun-ink);border-color:transparent}
+.hoje .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.trilha{display:grid;gap:10px}
+.trilha select{width:100%}
+.trilha .chips{flex-wrap:wrap}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
 .stat strong{display:block;font-family:var(--font-display);font-size:1.7rem;font-variant-numeric:tabular-nums}
 .stat span{font-size:.8rem;color:var(--muted)}
@@ -189,7 +198,9 @@ details+details{margin-top:8px}
   <section id="view-inicio" data-view>
     <div style="display:grid;gap:18px">
       <div class="card countdown" id="countdown"></div>
+      <div class="card hoje" id="hoje"></div>
       <div class="stats" id="stats"></div>
+      <div class="card trilha" id="trilha-box"></div>
       <div style="display:grid;gap:10px">
         <div class="row" style="justify-content:space-between">
           <h2 style="font-size:1.3rem">Matérias</h2>
@@ -265,9 +276,14 @@ details+details{margin-top:8px}
 
 /* ================= Estado salvo no aparelho ================= */
 const KEY = 'passace:v1';
-const blank = () => ({ stats: {}, caderno: {}, prova: null });
+const blank = () => ({ stats: {}, caderno: {}, prova: null, rev: {}, dia: {}, meta: 20, trilha: '' });
 let store = blank();
 try { store = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+// datas locais no formato AAAA-MM-DD
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const today = () => ymd(new Date());
+const addDays = (n, base=new Date()) => { const d=new Date(base); d.setDate(d.getDate()+n); return ymd(d); };
+const REV_DIAS = [1, 3, 7]; // repetição espaçada: volta em 1, 3 e 7 dias
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} scheduleSync(); }
 
 /* ================= Conta (opcional) ================= */
@@ -314,6 +330,10 @@ function mergeIntoStore(srv){
   }
   for (const [id,v] of Object.entries(srv.caderno||{})) if (!(id in store.caderno)) store.caderno[id] = v;
   if (!store.prova && srv.prova) store.prova = srv.prova;
+  for (const [d,n] of Object.entries(srv.dia||{})) store.dia[d] = Math.max(store.dia[d]||0, n);
+  for (const [id,v] of Object.entries(srv.rev||{})) if (!(id in store.rev)) store.rev[id] = v;
+  if (!store.trilha && srv.trilha) store.trilha = srv.trilha;
+  if (srv.meta && store.meta === 20) store.meta = srv.meta;
   try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {}
 }
 function scheduleSync(delay=1500){
@@ -411,6 +431,27 @@ function setMaterias(){
   MATERIAS = [...MATERIAS_ORDEM.filter(m=>found.includes(m)), ...found.filter(m=>!MATERIAS_ORDEM.includes(m)).sort()];
 }
 const LETTERS = ['A','B','C','D','E'];
+
+/* Trilhas: mistura de matérias que costuma cair em cada tipo de concurso do Ceará */
+const TRILHAS = [
+  { id:'pm', nome:'PM-CE e Guarda Municipal', materias:['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Direito Constitucional','Direito Administrativo','Direito Penal','Direito Processual Penal','Direitos Humanos','Conhecimentos do Ceará','Legislação do Ceará'] },
+  { id:'pc', nome:'Polícia Civil e Polícia Penal do CE', materias:['Língua Portuguesa','Raciocínio Lógico','Informática','Direito Constitucional','Direito Administrativo','Direito Penal','Direito Processual Penal','Direitos Humanos','Ética no Serviço Público','Legislação do Ceará'] },
+  { id:'prof', nome:'Professor (SEDUC-CE e prefeituras)', materias:['Língua Portuguesa','Conhecimentos Pedagógicos','Informática','Conhecimentos do Ceará','Legislação do Ceará'] },
+  { id:'for', nome:'Prefeitura de Fortaleza – administrativo', materias:['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Legislação de Fortaleza','Administração Pública','Noções de Arquivologia','Ética no Serviço Público'] },
+  { id:'est', nome:'Governo do Estado – administrativo', materias:['Língua Portuguesa','Raciocínio Lógico','Informática','Legislação do Ceará','Direito Constitucional','Direito Administrativo','Administração Pública','Noções de Arquivologia','Ética no Serviço Público','Conhecimentos do Ceará'] },
+  { id:'int', nome:'Prefeituras do interior – nível médio', materias:['Língua Portuguesa','Matemática','Informática','Conhecimentos do Ceará','Administração Pública','Ética no Serviço Público'] },
+  { id:'acs', nome:'Agente Comunitário de Saúde e de Endemias', materias:['Língua Portuguesa','Matemática','SUS','Saúde: ACS e ACE','Conhecimentos do Ceará'] },
+  { id:'sus', nome:'Saúde – técnico e nível superior', materias:['Língua Portuguesa','SUS','Informática','Ética no Serviço Público','Conhecimentos do Ceará'] },
+];
+const trilhaAtual = () => TRILHAS.find(t => t.id === store.trilha) || null;
+const naTrilha = q => { const t = trilhaAtual(); return !!t && t.materias.includes(q.materia); };
+const revHoje = () => { const t = today(); return QUESTIONS.filter(q => store.rev[q.id] && store.rev[q.id].d <= t); };
+function sequencia(){
+  // dias seguidos batendo a meta; hoje conta se já bateu, senão começa de ontem
+  let n = 0, i = (store.dia[today()]||0) >= store.meta ? 0 : 1;
+  while ((store.dia[addDays(-i)]||0) >= store.meta) { n++; i++; }
+  return n;
+}
 const $ = (s, el=document) => el.querySelector(s);
 const h = (tag, attrs={}, ...kids) => {
   const el = document.createElement(tag);
@@ -443,6 +484,18 @@ function record(q, correct){
     store.caderno[q.id]++;
     if (store.caderno[q.id] >= 2) delete store.caderno[q.id];
   }
+  // revisão espaçada: errou → volta amanhã; acertou na data → próximo intervalo
+  const t = today();
+  if (!correct) store.rev[q.id] = { n:0, d:addDays(REV_DIAS[0]) };
+  else if (store.rev[q.id] && store.rev[q.id].d <= t) {
+    const n = store.rev[q.id].n + 1;
+    if (n >= REV_DIAS.length) delete store.rev[q.id];
+    else store.rev[q.id] = { n, d:addDays(REV_DIAS[n]) };
+  }
+  // meta diária
+  store.dia[t] = (store.dia[t]||0) + 1;
+  const corte = addDays(-90);
+  for (const d of Object.keys(store.dia)) if (d < corte) delete store.dia[d];
   save();
 }
 function totals(filterFn = () => true){
@@ -488,6 +541,8 @@ function renderInicio(){
     editProva();
   }
 
+  renderHoje();
+  renderTrilha();
   const all = totals();
   $('#stats').replaceChildren(
     h('div',{class:'stat'}, h('strong',{}, String(all.t)), h('span',{},'questões respondidas')),
@@ -506,6 +561,51 @@ function renderInicio(){
       h('div',{class:'bar '+(t.t?levelClass(p):'')}, h('i',{style:`width:${t.t?p:0}%`}))
     );
   }));
+}
+function renderHoje(){
+  const box = $('#hoje'); box.replaceChildren();
+  const feitas = store.dia[today()]||0, meta = store.meta, seq = sequencia(), bateu = feitas >= meta;
+  const rev = revHoje().length;
+  const metaSel = h('select',{'aria-label':'Meta diária',style:'width:auto',onchange:e=>{ store.meta=Number(e.target.value); save(); renderHoje(); }},
+    ...[10,20,30,50,80].map(n=>h('option',{value:n,selected:n===meta},`Meta: ${n}/dia`)));
+  box.append(
+    h('div',{class:'hoje-top'},
+      h('div',{style:'display:grid;gap:4px'},
+        h('span',{class:'eyebrow'},'Hoje'),
+        h('div',{class:'big'}, `${Math.min(feitas,9999)}/${meta}`),
+        h('span',{class:'note'}, bateu ? 'Meta batida! 🎉 Continue se quiser.' : `Faltam ${meta-feitas} questões para a meta.`)),
+      h('span',{class:'streak'+(seq?' on':''),title:'Dias seguidos batendo a meta'}, `🔥 ${seq} ${seq===1?'dia':'dias'}`)
+    ),
+    h('div',{class:'bar'+(bateu?'':' mid')}, h('i',{style:`width:${Math.min(100,pct(feitas,meta))}%`})),
+    h('div',{class:'acts'},
+      rev ? h('button',{class:'btn',onclick:()=>go('treino',{revisao:true})},`Revisão do dia · ${rev}`)
+          : h('button',{class:'btn',onclick:()=>go('treino',trilhaAtual()?{trilha:true}:{materia:null})}, trilhaAtual()?'Treinar minha trilha':'Treinar agora'),
+      metaSel),
+    rev ? h('span',{class:'note'},'Questões que você errou voltam depois de 1, 3 e 7 dias para fixar de vez.') : ''
+  );
+}
+function renderTrilha(){
+  const box = $('#trilha-box'); box.replaceChildren();
+  const t = trilhaAtual();
+  const sel = h('select',{id:'trilha-sel','aria-label':'Escolha sua trilha',onchange:e=>{ store.trilha=e.target.value; save(); renderInicio(); }},
+    h('option',{value:''},'Escolha o tipo de concurso…'),
+    ...TRILHAS.map(x=>h('option',{value:x.id,selected:x.id===store.trilha},x.nome)));
+  box.append(h('span',{class:'eyebrow'},'Trilha por concurso'));
+  if (!t) {
+    box.append(h('p',{class:'muted',style:'margin:0'},'Escolha seu tipo de concurso e o app monta a mistura certa de matérias para você treinar.'), sel);
+    return;
+  }
+  const qs = QUESTIONS.filter(naTrilha), tt = totals(naTrilha), p = pct(tt.a,tt.t);
+  box.append(
+    h('h2',{style:'font-size:1.2rem'}, t.nome),
+    h('span',{class:'note'}, `${qs.length} questões · ${tt.t ? p+'% de acerto' : 'ainda não treinou'}`),
+    h('div',{class:'bar '+(tt.t?levelClass(p):'')}, h('i',{style:`width:${tt.t?p:0}%`})),
+    h('div',{class:'chips'}, ...t.materias.filter(m=>MATERIAS.includes(m)).map(m=>h('button',{class:'chip',onclick:()=>go('treino',{materia:m})},m))),
+    h('div',{class:'acts',style:'display:flex;gap:8px;flex-wrap:wrap'},
+      h('button',{class:'btn',onclick:()=>go('treino',{trilha:true})},'Treinar a trilha'),
+      h('button',{class:'btn sec',onclick:()=>{ simTrilha=true; go('simulado'); }},'Simulado da trilha')),
+    h('details',{}, h('summary',{class:'note'},'Trocar de trilha'), sel)
+  );
 }
 function renderHomeBancas(){
   const counts = {};
@@ -533,16 +633,17 @@ function editProva(){
 }
 
 /* ================= Treino ================= */
-let treino = { materia:null, banca:'', fila:[], idx:0, answered:false, mode:'normal' };
+let treino = { materia:null, banca:'', fila:[], idx:0, answered:false, mode:'normal', trilha:false };
 
 function bancas(){ return [...new Set(QUESTIONS.map(q=>q.banca_estilo))].sort(); }
 
 function startTreino(opts={}){
-  treino.mode = opts.caderno ? 'caderno' : 'normal';
-  if (opts.materia !== undefined) treino.materia = opts.materia;
-  if (treino.mode === 'caderno') { treino.materia = null; treino.banca = ''; }
-  $('#treino-title').textContent = treino.mode === 'caderno' ? 'Revisando erros' : 'Treinar';
-  $('#filter-materia').hidden = $('#filter-banca').hidden = treino.mode === 'caderno';
+  treino.mode = opts.caderno ? 'caderno' : opts.revisao ? 'revisao' : 'normal';
+  if (opts.materia !== undefined) { treino.materia = opts.materia; treino.trilha = false; }
+  if (opts.trilha) { treino.trilha = !!trilhaAtual(); treino.materia = null; }
+  if (treino.mode !== 'normal') { treino.materia = null; treino.banca = ''; treino.trilha = false; }
+  $('#treino-title').textContent = { caderno:'Revisando erros', revisao:'Revisão do dia', normal:'Treinar' }[treino.mode];
+  $('#filter-materia').hidden = $('#filter-banca').hidden = treino.mode !== 'normal';
 
   const sel = $('#filter-banca');
   sel.replaceChildren(h('option',{value:''},'Todas as bancas'), ...bancas().map(b=>h('option',{value:b},'Estilo '+b)));
@@ -550,15 +651,18 @@ function startTreino(opts={}){
   sel.onchange = () => { treino.banca = sel.value; buildFila(); };
 
   $('#filter-materia').replaceChildren(
-    ...[null, ...MATERIAS].map(m => h('button',{class:'chip','aria-pressed':String(treino.materia===m),
-      onclick:()=>{ treino.materia=m; startTreino(); }}, m || 'Todas'))
+    ...(trilhaAtual() ? [h('button',{class:'chip','aria-pressed':String(treino.trilha),
+      onclick:()=>{ treino.trilha=true; treino.materia=null; startTreino(); }}, '⭐ Minha trilha')] : []),
+    ...[null, ...MATERIAS].map(m => h('button',{class:'chip','aria-pressed':String(!treino.trilha && treino.materia===m),
+      onclick:()=>{ treino.materia=m; treino.trilha=false; startTreino(); }}, m || 'Todas'))
   );
   buildFila();
 }
 function buildFila(){
   let list;
   if (treino.mode === 'caderno') list = QUESTIONS.filter(q => q.id in store.caderno);
-  else list = QUESTIONS.filter(q => (!treino.materia || q.materia===treino.materia) && (!treino.banca || q.banca_estilo===treino.banca));
+  else if (treino.mode === 'revisao') list = revHoje();
+  else list = QUESTIONS.filter(q => (treino.trilha ? naTrilha(q) : (!treino.materia || q.materia===treino.materia)) && (!treino.banca || q.banca_estilo===treino.banca));
   // inéditas primeiro, depois as que a pessoa mais erra
   const unseen = shuffle(list.filter(q=>!store.stats[q.id]));
   const seen = shuffle(list.filter(q=>store.stats[q.id])).sort((x,y)=>{
@@ -573,10 +677,17 @@ function renderQuestao(){
   const box = $('#treino-box'); box.replaceChildren();
   if (!treino.fila.length) {
     box.append(h('div',{class:'card empty'},
-      h('h2',{style:'font-size:1.2rem'}, treino.mode==='caderno' ? 'Caderno de erros vazio' : 'Nenhuma questão com esse filtro'),
-      h('p',{class:'muted',style:'margin:0'}, treino.mode==='caderno' ? 'Cada questão que você errar aparece aqui até você acertar duas vezes seguidas.' : 'Escolha outra matéria ou banca.'),
+      h('h2',{style:'font-size:1.2rem'}, treino.mode==='caderno' ? 'Caderno de erros vazio' : treino.mode==='revisao' ? 'Revisão do dia concluída! 🎉' : 'Nenhuma questão com esse filtro'),
+      h('p',{class:'muted',style:'margin:0'}, treino.mode==='caderno' ? 'Cada questão que você errar aparece aqui até você acertar duas vezes seguidas.' : treino.mode==='revisao' ? 'Nada para revisar hoje. As questões que você errar voltam aqui nos próximos dias.' : 'Escolha outra matéria ou banca.'),
       h('button',{class:'btn sec',onclick:()=>go('treino',{materia:null})}, 'Treinar todas as matérias')
     ));
+    return;
+  }
+  if (treino.idx >= treino.fila.length && treino.mode === 'revisao') {
+    box.append(h('div',{class:'card empty'},
+      h('h2',{style:'font-size:1.2rem'},'Revisão do dia concluída! 🎉'),
+      h('p',{class:'muted',style:'margin:0'},'As que você acertou voltam mais tarde para fixar; as que errou voltam amanhã.'),
+      h('button',{class:'btn',onclick:()=>go('inicio')},'Voltar ao início')));
     return;
   }
   if (treino.idx >= treino.fila.length) {
@@ -620,7 +731,8 @@ function answer(q,i,alts,card,order){
     h('div',{class:'feedback '+(correct?'ok':'bad'),role:'status'},
       h('strong',{}, correct ? 'Você acertou!' : `Resposta correta: letra ${LETTERS[order.indexOf(q.correta)]}`),
       h('span',{}, q.comentario),
-      !correct && treino.mode==='normal' ? h('span',{class:'note'},'Essa questão foi para o seu caderno de erros.') : null
+      !correct && treino.mode==='normal' ? h('span',{class:'note'},'Essa questão foi para o seu caderno de erros e volta amanhã na revisão do dia.') : null,
+      treino.mode==='revisao' ? h('span',{class:'note'}, !correct ? 'Ela volta amanhã.' : store.rev[q.id] ? `Ela volta em ${REV_DIAS[store.rev[q.id].n]} dias.` : 'Fixada! Ela saiu da revisão. 💪') : null
     ),
     h('div',{class:'q-actions'},
       h('button',{class:'btn ghost',onclick:()=>openReport(q)},'⚠ Reportar erro'),
@@ -630,14 +742,18 @@ function answer(q,i,alts,card,order){
 }
 
 /* ================= Simulado ================= */
-let sim = null, simTimer = null;
+let sim = null, simTimer = null, simTrilha = false;
 function renderSimSetup(){
   clearInterval(simTimer);
   if (sim && !sim.finished) return renderSimQuestion();
   const box = $('#sim-box'); box.replaceChildren();
   const max = QUESTIONS.length;
   const qtd = h('select',{id:'sim-qtd'}, ...[10,20,30,40].filter(n=>n<=max).concat(max>40?[]:[max]).filter((v,i,a)=>a.indexOf(v)===i).map(n=>h('option',{value:n},`${n} questões`)));
-  const mat = h('select',{id:'sim-mat'}, h('option',{value:''},'Todas as matérias'), ...MATERIAS.map(m=>h('option',{value:m},m)));
+  const tr = trilhaAtual();
+  const mat = h('select',{id:'sim-mat'}, h('option',{value:''},'Todas as matérias'),
+    ...(tr ? [h('option',{value:'__trilha',selected:simTrilha},'⭐ Minha trilha: '+tr.nome)] : []),
+    ...MATERIAS.map(m=>h('option',{value:m},m)));
+  simTrilha = false;
   const tempo = h('select',{id:'sim-tempo'},
     h('option',{value:'3'},'3 minutos por questão (como na prova)'),
     h('option',{value:'2'},'2 minutos por questão (desafio)'),
@@ -651,7 +767,7 @@ function renderSimSetup(){
       h('label',{for:'sim-mat',class:'eyebrow'},'Matéria'), mat,
       h('label',{for:'sim-tempo',class:'eyebrow'},'Tempo'), tempo),
     h('button',{class:'btn',style:'justify-self:start',onclick:()=>{
-      let pool = QUESTIONS.filter(q=>!mat.value || q.materia===mat.value);
+      let pool = QUESTIONS.filter(q=>!mat.value || (mat.value==='__trilha' ? naTrilha(q) : q.materia===mat.value));
       const n = Math.min(Number(qtd.value), pool.length);
       if (!n) { toast('Não há questões para essa matéria ainda.'); return; }
       const qs = shuffle(pool).slice(0,n);
@@ -719,7 +835,7 @@ function finishSim(){
   if (sim.finished) return;
   sim.finished = true;
   sim.elapsed = Date.now()-sim.start;
-  sim.qs.forEach((q,i)=>{ if (sim.answers[i]!==null) record(q, sim.answers[i]===q.correta); else { store.caderno[q.id]=0; save(); } });
+  sim.qs.forEach((q,i)=>{ if (sim.answers[i]!==null) record(q, sim.answers[i]===q.correta); else { store.caderno[q.id]=0; store.rev[q.id]={ n:0, d:addDays(REV_DIAS[0]) }; save(); } });
   renderSimResult();
 }
 function renderSimResult(){
