@@ -1,0 +1,502 @@
+[
+  {
+    "id": "mt-101",
+    "banca_estilo": "Consulpam",
+    "materia": "Matemática",
+    "assunto": "Operações com decimais",
+    "nivel": "medio",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Um agente administrativo da prefeitura comprou 3 resmas de papel a R$ 24,90 cada e 2 caixas de canetas a R$ 18,75 cada. Se ele pagou com uma nota de R$ 150,00, quanto recebeu de troco?",
+    "alternativas": [
+      "R$ 47,80",
+      "R$ 38,20",
+      "R$ 37,80",
+      "R$ 36,80"
+    ],
+    "correta": 2,
+    "comentario": "As resmas custaram 3 × 24,90 = R$ 74,70 e as canetas, 2 × 18,75 = R$ 37,50, totalizando R$ 112,20. O troco é 150,00 − 112,20 = R$ 37,80. Ao subtrair decimais, alinhe as vírgulas para não errar na casa dos centavos."
+  },
+  {
+    "id": "mt-102",
+    "banca_estilo": "IMPARH",
+    "materia": "Matemática",
+    "assunto": "MMC",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Em um posto de saúde, a equipe A realiza uma ação de vacinação a cada 12 dias, e a equipe B, a cada 18 dias. Em 1º de março, as duas equipes realizaram a ação no mesmo dia. A próxima data em que as duas ações voltarão a coincidir será:",
+    "alternativas": [
+      "6 de abril",
+      "5 de abril",
+      "19 de março",
+      "7 de abril"
+    ],
+    "correta": 0,
+    "comentario": "Eventos que se repetem e voltam a coincidir pedem o MMC: MMC(12, 18) = 36 dias. Contando 36 dias a partir de 1º de março (que tem 31 dias), chega-se a 6 de abril. A alternativa \"19 de março\" usa apenas o ciclo da equipe B, e as datas 5 e 7 de abril resultam de erros na contagem dos dias de março."
+  },
+  {
+    "id": "mt-103",
+    "banca_estilo": "Consulpam",
+    "materia": "Matemática",
+    "assunto": "MDC",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Na feira de um município cearense, um produtor quer montar kits iguais com 84 cajus, 126 mangas e 210 bananas, usando todas as frutas e formando o maior número possível de kits. Quantas frutas haverá em cada kit?",
+    "alternativas": [
+      "42",
+      "14",
+      "20",
+      "10"
+    ],
+    "correta": 3,
+    "comentario": "O maior número de kits iguais, sem sobras, é o MDC(84, 126, 210) = 42. Assim, cada kit terá 84 ÷ 42 = 2 cajus, 126 ÷ 42 = 3 mangas e 210 ÷ 42 = 5 bananas, ou seja, 10 frutas. A alternativa 42 é o número de kits, não de frutas por kit. Dica: \"dividir em partes iguais, o maior possível\" lembra MDC."
+  },
+  {
+    "id": "mt-104",
+    "banca_estilo": "UECE-CEV",
+    "materia": "Matemática",
+    "assunto": "Frações",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Uma prefeitura destinou 1/3 de uma verba para a saúde e 1/4 do restante para a educação, sobrando ainda R$ 90.000,00. O valor total da verba era de:",
+    "alternativas": [
+      "R$ 120.000,00",
+      "R$ 180.000,00",
+      "R$ 216.000,00",
+      "R$ 150.000,00"
+    ],
+    "correta": 1,
+    "comentario": "Após a saúde, restam 2/3 da verba; a educação recebe 1/4 desses 2/3, isto é, 1/6 do total. Sobram 2/3 − 1/6 = 1/2 da verba, logo metade vale R$ 90.000,00 e o total é R$ 180.000,00. O erro comum é calcular 1/4 da verba inteira, e não do restante; leia sempre \"do restante\" com atenção."
+  },
+  {
+    "id": "mt-105",
+    "banca_estilo": "Consulpam",
+    "materia": "Matemática",
+    "assunto": "Razão e proporção",
+    "nivel": "medio",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Em uma secretaria municipal trabalham 48 servidores. A razão entre o número de homens e o número de mulheres é de 3 para 5. Quantas mulheres trabalham nessa secretaria?",
+    "alternativas": [
+      "18",
+      "30",
+      "32",
+      "16"
+    ],
+    "correta": 1,
+    "comentario": "Razão 3 para 5 significa 3 + 5 = 8 partes; cada parte vale 48 ÷ 8 = 6. As mulheres correspondem a 5 × 6 = 30, e os homens a 3 × 6 = 18. A alternativa 18 é o número de homens, pegadinha clássica de quem inverte a razão."
+  },
+  {
+    "id": "mt-106",
+    "banca_estilo": "IDECAN",
+    "materia": "Matemática",
+    "assunto": "Divisão proporcional",
+    "nivel": "medio",
+    "dificuldade": "dificil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Uma gratificação de R$ 7.800,00 será dividida entre três agentes de forma inversamente proporcional ao número de faltas de cada um no ano: 2, 3 e 4 faltas. O agente que teve 4 faltas receberá:",
+    "alternativas": [
+      "R$ 1.800,00",
+      "R$ 3.600,00",
+      "R$ 2.400,00",
+      "R$ 2.600,00"
+    ],
+    "correta": 0,
+    "comentario": "Inversamente proporcional a 2, 3 e 4 equivale a diretamente proporcional a 1/2, 1/3 e 1/4, ou, multiplicando por 12, a 6, 4 e 3. A soma é 13 e cada parte vale 7.800 ÷ 13 = 600, então quem faltou 4 vezes recebe 3 × 600 = R$ 1.800,00. R$ 3.600,00 é a parte de quem faltou 2 vezes e R$ 2.600,00 seria a divisão igualitária. Lembre: no inverso, quem tem mais faltas recebe menos."
+  },
+  {
+    "id": "mt-107",
+    "banca_estilo": "Consulpam",
+    "materia": "Matemática",
+    "assunto": "Regra de três composta",
+    "nivel": "superior",
+    "dificuldade": "dificil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Quatro agentes comunitários de saúde, trabalhando 6 horas por dia, visitam 240 domicílios em 5 dias. Mantido o mesmo ritmo, em quantos dias 6 agentes, trabalhando 8 horas por dia, visitarão 480 domicílios?",
+    "alternativas": [
+      "10 dias",
+      "7,5 dias",
+      "4 dias",
+      "5 dias"
+    ],
+    "correta": 3,
+    "comentario": "Os dias são diretamente proporcionais aos domicílios e inversamente proporcionais aos agentes e às horas diárias: 5 × (480/240) × (4/6) × (6/8) = 5 dias. A alternativa 10 dias considera só o dobro de domicílios, e 7,5 dias esquece o aumento das horas diárias. Dica: pergunte para cada grandeza \"se ela aumenta, preciso de mais ou de menos dias?\"."
+  },
+  {
+    "id": "mt-108",
+    "banca_estilo": "IDIB",
+    "materia": "Matemática",
+    "assunto": "Porcentagem",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "O preço de uma cesta básica em uma feira subiu 20% em um mês e, no mês seguinte, teve redução de 10%. Em relação ao preço inicial, o preço final:",
+    "alternativas": [
+      "aumentou 8%",
+      "aumentou 10%",
+      "aumentou 2%",
+      "diminuiu 2%"
+    ],
+    "correta": 0,
+    "comentario": "Variações sucessivas se multiplicam: 1,20 × 0,90 = 1,08, ou seja, aumento de 8%. Somar e subtrair percentuais (20% − 10% = 10%) é o erro mais comum. Dica: transforme cada variação em fator (aumento de 20% = 1,20; redução de 10% = 0,90) e multiplique."
+  },
+  {
+    "id": "mt-109",
+    "banca_estilo": "Instituto Objetiva",
+    "materia": "Matemática",
+    "assunto": "Juros simples",
+    "nivel": "medio",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Um capital de R$ 2.400,00, aplicado a juros simples à taxa de 1,5% ao mês, rendeu R$ 288,00 de juros. O prazo dessa aplicação foi de:",
+    "alternativas": [
+      "8 meses",
+      "6 meses",
+      "10 meses",
+      "12 meses"
+    ],
+    "correta": 0,
+    "comentario": "Nos juros simples, J = C × i × t. Os juros mensais são 2.400 × 0,015 = R$ 36,00, então t = 288 ÷ 36 = 8 meses. Confira substituindo: 2.400 × 0,015 × 8 = 288."
+  },
+  {
+    "id": "mt-110",
+    "banca_estilo": "FCC",
+    "materia": "Matemática",
+    "assunto": "Juros compostos",
+    "nivel": "medio",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Um servidor aplicou R$ 5.000,00 a juros compostos de 10% ao ano. Ao final de 2 anos, sem retiradas, os juros obtidos foram de:",
+    "alternativas": [
+      "R$ 1.000,00",
+      "R$ 6.050,00",
+      "R$ 1.050,00",
+      "R$ 1.100,00"
+    ],
+    "correta": 2,
+    "comentario": "Nos juros compostos, M = C × (1 + i)^t = 5.000 × 1,1² = 5.000 × 1,21 = R$ 6.050,00; os juros são 6.050 − 5.000 = R$ 1.050,00. R$ 1.000,00 seria o resultado com juros simples, e R$ 6.050,00 é o montante, não os juros. Lembre: no composto, os juros incidem também sobre os juros anteriores."
+  },
+  {
+    "id": "mt-111",
+    "banca_estilo": "Consulpam",
+    "materia": "Matemática",
+    "assunto": "Equação do 1º grau",
+    "nivel": "fundamental",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Em um dia, um posto de saúde fez 112 atendimentos. O número de atendimentos pela manhã foi igual ao triplo dos atendimentos da tarde, menos 8. Quantos atendimentos foram feitos pela manhã?",
+    "alternativas": [
+      "30",
+      "90",
+      "74",
+      "82"
+    ],
+    "correta": 3,
+    "comentario": "Sendo x os atendimentos da tarde, a manhã teve 3x − 8. Assim, x + 3x − 8 = 112, logo 4x = 120 e x = 30. A manhã teve 3 × 30 − 8 = 82 atendimentos. A alternativa 30 corresponde à tarde; confira sempre qual incógnita a questão pede."
+  },
+  {
+    "id": "mt-112",
+    "banca_estilo": "IMPARH",
+    "materia": "Matemática",
+    "assunto": "Equação do 2º grau",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Um terreno retangular destinado a uma praça tem comprimento 4 m maior que a largura e área de 96 m². O perímetro desse terreno é:",
+    "alternativas": [
+      "40 m",
+      "20 m",
+      "44 m",
+      "48 m"
+    ],
+    "correta": 0,
+    "comentario": "Sendo x a largura, x(x + 4) = 96, ou x² + 4x − 96 = 0, cujas raízes são 8 e −12; como medida não é negativa, a largura é 8 m e o comprimento, 12 m. O perímetro é 2 × (8 + 12) = 40 m. A alternativa 20 m é apenas a soma de dois lados (semiperímetro)."
+  },
+  {
+    "id": "mt-113",
+    "banca_estilo": "UECE-CEV",
+    "materia": "Matemática",
+    "assunto": "Sistema de equações",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Em uma feira, 3 kg de feijão e 2 kg de arroz custam R$ 34,00, enquanto 2 kg de feijão e 5 kg de arroz custam R$ 41,00. O preço do quilo do feijão é:",
+    "alternativas": [
+      "R$ 5,00",
+      "R$ 7,00",
+      "R$ 9,00",
+      "R$ 8,00"
+    ],
+    "correta": 3,
+    "comentario": "Montando o sistema 3f + 2a = 34 e 2f + 5a = 41 e multiplicando a primeira por 2 e a segunda por 3, obtém-se 11a = 55, então a = 5 e f = 8. Conferindo: 3 × 8 + 2 × 5 = 34 e 2 × 8 + 5 × 5 = 41. R$ 5,00 é o preço do arroz, não do feijão."
+  },
+  {
+    "id": "mt-114",
+    "banca_estilo": "Consulpam",
+    "materia": "Matemática",
+    "assunto": "Média ponderada",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Em um concurso municipal, a nota final é a média ponderada da prova objetiva (peso 3), da prova discursiva (peso 2) e da avaliação de títulos (peso 1). Um candidato obteve 7,0 na objetiva, 8,5 na discursiva e 4,0 nos títulos. Sua nota final foi:",
+    "alternativas": [
+      "6,5",
+      "7,0",
+      "7,6",
+      "6,8"
+    ],
+    "correta": 1,
+    "comentario": "Média ponderada = (3 × 7,0 + 2 × 8,5 + 1 × 4,0) ÷ (3 + 2 + 1) = (21 + 17 + 4) ÷ 6 = 42 ÷ 6 = 7,0. A alternativa 6,5 é a média simples, que ignora os pesos. Dica: multiplique cada nota pelo seu peso e divida pela soma dos pesos."
+  },
+  {
+    "id": "mt-115",
+    "banca_estilo": "IDECAN",
+    "materia": "Matemática",
+    "assunto": "Área",
+    "nivel": "fundamental",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Uma praça circular tem 20 m de diâmetro. Considerando π = 3,14, a área dessa praça é de:",
+    "alternativas": [
+      "62,8 m²",
+      "1.256 m²",
+      "314 m²",
+      "31,4 m²"
+    ],
+    "correta": 2,
+    "comentario": "A área do círculo é A = π × r², e o raio é metade do diâmetro: r = 10 m. Logo, A = 3,14 × 100 = 314 m². 62,8 m é o comprimento da circunferência, e 1.256 m² resulta de usar o diâmetro no lugar do raio."
+  },
+  {
+    "id": "mt-116",
+    "banca_estilo": "CCV-UFC",
+    "materia": "Matemática",
+    "assunto": "Volume e conversão de unidades",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Um reservatório de uma escola municipal tem formato de paralelepípedo com 2 m de comprimento, 1,5 m de largura e 1,2 m de altura. Estando vazio, ele é abastecido por uma torneira com vazão de 20 litros por minuto. O tempo necessário para enchê-lo completamente é de:",
+    "alternativas": [
+      "1 hora e 48 minutos",
+      "3 horas",
+      "30 minutos",
+      "18 horas"
+    ],
+    "correta": 1,
+    "comentario": "O volume é 2 × 1,5 × 1,2 = 3,6 m³, e como 1 m³ = 1.000 L, o reservatório comporta 3.600 L. O tempo é 3.600 ÷ 20 = 180 minutos, que equivalem a 3 horas. Lembre: 1 dm³ = 1 L e 1 m³ = 1.000 L."
+  },
+  {
+    "id": "mt-117",
+    "banca_estilo": "Consulpam",
+    "materia": "Matemática",
+    "assunto": "Probabilidade",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Em um sorteio entre servidores, há 30 fichas numeradas de 1 a 30. Sorteando-se uma ficha ao acaso, a probabilidade de que seu número seja múltiplo de 3 ou de 5 é:",
+    "alternativas": [
+      "8/15",
+      "1/2",
+      "7/15",
+      "1/3"
+    ],
+    "correta": 2,
+    "comentario": "Há 10 múltiplos de 3 e 6 múltiplos de 5, mas 15 e 30 são contados duas vezes; logo, há 10 + 6 − 2 = 14 casos favoráveis, e a probabilidade é 14/30 = 7/15. A alternativa 8/15 (16/30) esquece de descontar os múltiplos comuns. Dica: no \"ou\", some e retire a interseção."
+  },
+  {
+    "id": "mt-118",
+    "banca_estilo": "FCC",
+    "materia": "Matemática",
+    "assunto": "Análise combinatória",
+    "nivel": "superior",
+    "dificuldade": "dificil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Desconsiderando o acento, quantos anagramas da palavra CEARA começam por consoante?",
+    "alternativas": [
+      "48",
+      "24",
+      "60",
+      "12"
+    ],
+    "correta": 1,
+    "comentario": "A primeira letra pode ser C ou R (2 opções). Para cada uma, sobram 4 letras com o A repetido duas vezes, gerando 4!/2! = 12 arranjos; pelo princípio fundamental da contagem, 2 × 12 = 24. A alternativa 48 esquece a letra repetida, e 60 é o total de anagramas da palavra (5!/2!). Lembre: letras repetidas dividem pelo fatorial das repetições."
+  },
+  {
+    "id": "mt-119",
+    "banca_estilo": "IDIB",
+    "materia": "Matemática",
+    "assunto": "Conjuntos",
+    "nivel": "medio",
+    "dificuldade": "dificil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Em uma prefeitura com 120 servidores, foram oferecidos três cursos: A, B e C. Sabe-se que 60 fizeram o curso A, 50 fizeram o B, 40 fizeram o C, 20 fizeram A e B, 15 fizeram A e C, 10 fizeram B e C e 5 fizeram os três cursos. Quantos servidores fizeram apenas um dos cursos?",
+    "alternativas": [
+      "110",
+      "65",
+      "10",
+      "75"
+    ],
+    "correta": 3,
+    "comentario": "Pelo diagrama de Venn, começando pela interseção tripla (5): apenas A = 60 − 20 − 15 + 5 = 30; apenas B = 50 − 20 − 10 + 5 = 25; apenas C = 40 − 15 − 10 + 5 = 20. Logo, 30 + 25 + 20 = 75 fizeram só um curso. A alternativa 110 é o total de quem fez pelo menos um curso, e 10 é quem não fez nenhum. Dica: preencha o diagrama sempre de dentro para fora."
+  },
+  {
+    "id": "mt-120",
+    "banca_estilo": "IMPARH",
+    "materia": "Matemática",
+    "assunto": "Raciocínio lógico",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "A negação da proposição \"Se chove, então a feira é cancelada\" é:",
+    "alternativas": [
+      "Chove e a feira não é cancelada.",
+      "Se não chove, então a feira não é cancelada.",
+      "Não chove e a feira é cancelada.",
+      "Não chove ou a feira não é cancelada."
+    ],
+    "correta": 0,
+    "comentario": "A condicional p → q só é falsa quando p é verdadeira e q é falsa; por isso, sua negação é \"p e não q\": \"Chove e a feira não é cancelada\". A alternativa com \"Se não chove, então...\" não nega a condicional, apenas troca os termos. Dica: \"Mantém a primeira E nega a segunda\" (regra do MANé)."
+  },
+  {
+    "id": "mt-121",
+    "banca_estilo": "UECE-CEV",
+    "materia": "Matemática",
+    "assunto": "Raciocínio lógico",
+    "nivel": "medio",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Considere a proposição: \"Maria é técnica e João é agente\". Sua negação é:",
+    "alternativas": [
+      "Maria não é técnica ou João não é agente.",
+      "Maria não é técnica e João não é agente.",
+      "Maria não é técnica e João é agente.",
+      "Maria é técnica ou João não é agente."
+    ],
+    "correta": 0,
+    "comentario": "Pela Lei de De Morgan, ¬(p ∧ q) ≡ ¬p ∨ ¬q: negam-se as duas partes e troca-se o \"e\" pelo \"ou\". A alternativa que mantém o \"e\" com as duas negações é a pegadinha mais comum. Dica: na negação, \"e\" vira \"ou\" e \"ou\" vira \"e\"."
+  },
+  {
+    "id": "mt-122",
+    "banca_estilo": "Consulpam",
+    "materia": "Matemática",
+    "assunto": "Raciocínio lógico",
+    "nivel": "medio",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Uma proposição logicamente equivalente a \"Se Pedro é guarda municipal, então ele usa uniforme\" é:",
+    "alternativas": [
+      "Se Pedro usa uniforme, então ele é guarda municipal.",
+      "Se Pedro não é guarda municipal, então ele não usa uniforme.",
+      "Se Pedro não usa uniforme, então ele não é guarda municipal.",
+      "Pedro é guarda municipal e não usa uniforme."
+    ],
+    "correta": 2,
+    "comentario": "A contrapositiva de p → q é ¬q → ¬p, sempre equivalente à original: \"Se não usa uniforme, então não é guarda\". A primeira errada é a recíproca (q → p), a segunda é a inversa (¬p → ¬q), e nenhuma delas é equivalente; a última é a negação. Dica: para a contrapositiva, \"inverte e nega\"."
+  },
+  {
+    "id": "mt-123",
+    "banca_estilo": "IDECAN",
+    "materia": "Matemática",
+    "assunto": "Raciocínio lógico",
+    "nivel": "medio",
+    "dificuldade": "media",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Considere as proposições p, q e r, com valores lógicos: p verdadeira, q falsa e r verdadeira. Assinale a alternativa que apresenta uma proposição composta VERDADEIRA.",
+    "alternativas": [
+      "p ∧ q",
+      "p → q",
+      "¬p ∨ q",
+      "q → r"
+    ],
+    "correta": 3,
+    "comentario": "A condicional q → r é verdadeira, pois uma condicional com antecedente falso é sempre verdadeira. Já p ∧ q é falsa (a conjunção exige as duas verdadeiras), p → q é falsa (V → F) e ¬p ∨ q é falsa (F ∨ F). Dica: a condicional só é falsa no caso \"Vera Fischer\" (V → F)."
+  },
+  {
+    "id": "mt-124",
+    "banca_estilo": "Instituto Objetiva",
+    "materia": "Matemática",
+    "assunto": "Raciocínio lógico",
+    "nivel": "fundamental",
+    "dificuldade": "facil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Observe a sequência numérica: 3, 7, 15, 31, 63, ... O próximo termo é:",
+    "alternativas": [
+      "95",
+      "127",
+      "126",
+      "125"
+    ],
+    "correta": 1,
+    "comentario": "Cada termo é o dobro do anterior mais 1: 3 × 2 + 1 = 7, 7 × 2 + 1 = 15, e assim por diante; logo, 63 × 2 + 1 = 127. Também se observa que as diferenças (4, 8, 16, 32) dobram, e a próxima é 64. A alternativa 126 esquece o \"+1\"."
+  },
+  {
+    "id": "mt-125",
+    "banca_estilo": "CCV-UFC",
+    "materia": "Matemática",
+    "assunto": "Raciocínio lógico",
+    "nivel": "superior",
+    "dificuldade": "dificil",
+    "origem": "criada_ia",
+    "fonte": "Questão inédita – Passa CE",
+    "status": "revisao_pendente",
+    "enunciado": "Uma impressora do setor foi danificada, e sabe-se que apenas um entre Ana, Bruno e Carla foi o responsável. Questionados, eles disseram: Ana: \"Foi o Bruno.\"; Bruno: \"Não fui eu.\"; Carla: \"Não fui eu.\". Sabendo que apenas um deles disse a verdade, o responsável foi:",
+    "alternativas": [
+      "Ana",
+      "Bruno",
+      "Carla",
+      "Não é possível determinar"
+    ],
+    "correta": 2,
+    "comentario": "Testando cada hipótese: se fosse Ana, Bruno e Carla diriam a verdade (duas verdades); se fosse Bruno, Ana e Carla diriam a verdade (duas verdades); se fosse Carla, só Bruno diria a verdade. Como apenas um fala a verdade, a responsável é Carla. Dica: em questões de verdade e mentira, teste cada suspeito e conte quantas falas ficam verdadeiras."
+  }
+]

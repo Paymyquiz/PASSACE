@@ -175,6 +175,13 @@ details+details{margin-top:8px}
         </div>
         <div class="subjects" id="subjects"></div>
       </div>
+      <div style="display:grid;gap:10px">
+        <div class="row" style="justify-content:space-between">
+          <h2 style="font-size:1.3rem">Treinar por banca</h2>
+          <span class="note">Bancas do Ceará</span>
+        </div>
+        <div class="chips" id="home-bancas" style="flex-wrap:wrap"></div>
+      </div>
       <div class="card" style="display:grid;gap:10px">
         <span class="eyebrow">Prova de verdade</span>
         <h2 style="font-size:1.25rem">Faça um simulado no formato da banca</h2>
@@ -237,7 +244,12 @@ try { store = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY) || '{}
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
 
 let QUESTIONS = [];
-const MATERIAS = ['Língua Portuguesa','Matemática','Informática','Conhecimentos do Ceará','SUS'];
+const MATERIAS_ORDEM = ['Língua Portuguesa','Matemática','Informática','Conhecimentos do Ceará','Administração Pública','SUS'];
+let MATERIAS = [...MATERIAS_ORDEM];
+function setMaterias(){
+  const found = [...new Set(QUESTIONS.map(q=>q.materia))];
+  MATERIAS = [...MATERIAS_ORDEM.filter(m=>found.includes(m)), ...found.filter(m=>!MATERIAS_ORDEM.includes(m)).sort()];
+}
 const LETTERS = ['A','B','C','D','E'];
 const $ = (s, el=document) => el.querySelector(s);
 const h = (tag, attrs={}, ...kids) => {
@@ -322,6 +334,7 @@ function renderInicio(){
     h('div',{class:'stat'}, h('strong',{}, String(Object.keys(store.caderno).length)), h('span',{},'no caderno de erros'))
   );
 
+  renderHomeBancas();
   $('#subjects').replaceChildren(...MATERIAS.map(m => {
     const n = QUESTIONS.filter(q => q.materia === m).length;
     const t = totals(q => q.materia === m);
@@ -332,6 +345,12 @@ function renderInicio(){
       h('div',{class:'bar '+(t.t?levelClass(p):'')}, h('i',{style:`width:${t.t?p:0}%`}))
     );
   }));
+}
+function renderHomeBancas(){
+  const counts = {};
+  QUESTIONS.forEach(q=>{ counts[q.banca_estilo]=(counts[q.banca_estilo]||0)+1; });
+  $('#home-bancas').replaceChildren(...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([b,n])=>
+    h('button',{class:'chip',onclick:()=>{ treino.banca=b; go('treino',{materia:null}); }}, `${b} · ${n}`)));
 }
 function editProva(){
   const cd = $('#countdown'); cd.replaceChildren();
@@ -412,8 +431,9 @@ function renderQuestao(){
   const card = h('article',{class:'card'});
   card.append(metaLine(q), h('p',{class:'q-text'}, q.enunciado));
   const alts = h('div',{class:'alts'});
-  q.alternativas.forEach((txt,i) => {
-    alts.append(h('button',{class:'alt',onclick:()=>answer(q,i,alts,card)}, h('span',{class:'letter'},LETTERS[i]), h('span',{},txt)));
+  const order = shuffle(q.alternativas.map((_,i)=>i)); // embaralha a posição das alternativas
+  order.forEach((orig,pos) => {
+    alts.append(h('button',{class:'alt',onclick:()=>answer(q,orig,alts,card,order)}, h('span',{class:'letter'},LETTERS[pos]), h('span',{},q.alternativas[orig])));
   });
   card.append(alts, h('div',{class:'source'}, `${treino.idx+1} de ${treino.fila.length} · ${q.fonte}`));
   box.append(card);
@@ -425,19 +445,19 @@ function metaLine(q){
     h('span',{class:'tag'}, difLabel[q.dificuldade] || q.dificuldade)
   );
 }
-function answer(q,i,alts,card){
+function answer(q,i,alts,card,order){
   if (treino.answered) return;
   treino.answered = true;
   const correct = i === q.correta;
   record(q, correct);
-  [...alts.children].forEach((b,j)=>{
+  [...alts.children].forEach((b,pos)=>{
     b.disabled = true;
-    if (j === q.correta) b.classList.add('right');
-    else if (j === i) b.classList.add('wrong');
+    if (order[pos] === q.correta) b.classList.add('right');
+    else if (order[pos] === i) b.classList.add('wrong');
   });
   card.append(
     h('div',{class:'feedback '+(correct?'ok':'bad'),role:'status'},
-      h('strong',{}, correct ? 'Você acertou!' : `Resposta correta: letra ${LETTERS[q.correta]}`),
+      h('strong',{}, correct ? 'Você acertou!' : `Resposta correta: letra ${LETTERS[order.indexOf(q.correta)]}`),
       h('span',{}, q.comentario),
       !correct && treino.mode==='normal' ? h('span',{class:'note'},'Essa questão foi para o seu caderno de erros.') : null
     ),
@@ -474,7 +494,7 @@ function renderSimSetup(){
       const n = Math.min(Number(qtd.value), pool.length);
       if (!n) { toast('Não há questões para essa matéria ainda.'); return; }
       const qs = shuffle(pool).slice(0,n);
-      sim = { qs, answers:Array(n).fill(null), idx:0, start:Date.now(), limit:Number(tempo.value)*60*n*1000, finished:false, confirm:false };
+      sim = { qs, orders: qs.map(q=>shuffle(q.alternativas.map((_,i)=>i))), answers:Array(n).fill(null), idx:0, start:Date.now(), limit:Number(tempo.value)*60*n*1000, finished:false, confirm:false };
       renderSimQuestion();
     }},'Iniciar simulado'),
     h('p',{class:'note',style:'margin:0'},`Banco atual: ${max} questões. Novas questões entram a cada atualização.`)
@@ -504,9 +524,9 @@ function renderSimQuestion(){
     onclick:()=>{sim.idx=i; renderSimQuestion();}},String(i+1))));
 
   const alts = h('div',{class:'alts'});
-  q.alternativas.forEach((txt,i)=>{
-    alts.append(h('button',{class:'alt'+(sim.answers[sim.idx]===i?' chosen':''),onclick:()=>{sim.answers[sim.idx]=i; renderSimQuestion();}},
-      h('span',{class:'letter'},LETTERS[i]), h('span',{},txt)));
+  sim.orders[sim.idx].forEach((orig,pos)=>{
+    alts.append(h('button',{class:'alt'+(sim.answers[sim.idx]===orig?' chosen':''),onclick:()=>{sim.answers[sim.idx]=orig; renderSimQuestion();}},
+      h('span',{class:'letter'},LETTERS[pos]), h('span',{},q.alternativas[orig])));
   });
   const answered = sim.answers.filter(a=>a!==null).length;
   const last = sim.idx === sim.qs.length-1;
@@ -561,12 +581,12 @@ function renderSimResult(){
       ))),
     h('h2',{style:'font-size:1.1rem'},'Correção comentada'),
     h('div',{}, ...sim.qs.map((q,i)=>{
-      const a = sim.answers[i], ok = a===q.correta;
+      const a = sim.answers[i], ok = a===q.correta, L = orig => LETTERS[sim.orders[i].indexOf(orig)];
       return h('details',{},
         h('summary',{}, `${ok?'✅':a===null?'⚪':'❌'} Questão ${i+1} · ${q.materia}${a===null?' (em branco)':''}`),
         h('p',{}, q.enunciado),
-        h('p',{}, h('strong',{},'Sua resposta: '), a===null?'em branco':`${LETTERS[a]}) ${q.alternativas[a]}`),
-        h('p',{}, h('strong',{},'Correta: '), `${LETTERS[q.correta]}) ${q.alternativas[q.correta]}`),
+        h('p',{}, h('strong',{},'Sua resposta: '), a===null?'em branco':`${L(a)}) ${q.alternativas[a]}`),
+        h('p',{}, h('strong',{},'Correta: '), `${L(q.correta)}) ${q.alternativas[q.correta]}`),
         h('p',{class:'muted'}, q.comentario),
         h('button',{class:'btn ghost',onclick:()=>openReport(q)},'⚠ Reportar erro'));
     })),
@@ -597,7 +617,7 @@ function renderErros(){
     box.append(h('div',{}, ...list.map(q=>h('details',{},
       h('summary',{}, `${q.materia} › ${q.assunto} · acertos seguidos: ${store.caderno[q.id]}/2`),
       h('p',{}, q.enunciado),
-      h('p',{}, h('strong',{},'Correta: '), `${LETTERS[q.correta]}) ${q.alternativas[q.correta]}`),
+      h('p',{}, h('strong',{},'Resposta correta: '), q.alternativas[q.correta]),
       h('p',{class:'muted'}, q.comentario)))));
   }
 }
@@ -661,6 +681,7 @@ document.addEventListener('keydown', e => { if (e.key==='Escape') $('#modal-root
 /* ================= Início do app ================= */
 fetch('/api/questions').then(r=>r.json()).then(list=>{
   QUESTIONS = Array.isArray(list) ? list : [];
+  setMaterias();
   go('inicio');
 }).catch(()=>{
   $('#app').replaceChildren(h('div',{class:'card empty'},
