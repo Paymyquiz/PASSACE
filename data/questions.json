@@ -1,0 +1,216 @@
+[
+{"id":"ce-001","banca_estilo":"IMPARH","materia":"Conhecimentos do Ceará","assunto":"História","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O dia 25 de março é feriado estadual no Ceará, chamado de Data Magna, porque nessa data, em 1884:",
+"alternativas":["foi fundada a cidade de Fortaleza","o Ceará aboliu a escravidão em seu território","foi inaugurado o Porto do Mucuripe","o Ceará foi elevado à condição de província"],"correta":1,
+"comentario":"O Ceará aboliu a escravidão em 25 de março de 1884, quatro anos antes da Lei Áurea (1888). Por isso José do Patrocínio o chamou de \"Terra da Luz\"."},
+
+{"id":"ce-002","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"História","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O jangadeiro que, em 1881, liderou a recusa dos jangadeiros em transportar escravizados no porto de Fortaleza, ficando conhecido como \"Dragão do Mar\", foi:",
+"alternativas":["José do Patrocínio","Francisco José do Nascimento","Padre Cícero Romão Batista","Antônio Conselheiro"],"correta":1,
+"comentario":"Francisco José do Nascimento, o Dragão do Mar, tornou-se símbolo do abolicionismo cearense. Hoje dá nome ao Centro Dragão do Mar de Arte e Cultura, em Fortaleza."},
+
+{"id":"ce-003","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"História","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Em 1º de janeiro de 1883, um município cearense libertou todos os seus escravizados, sendo o primeiro do Brasil a fazê-lo. Esse município, que mais tarde recebeu um nome ligado a esse fato, é:",
+"alternativas":["Redenção","Sobral","Aracati","Baturité"],"correta":0,
+"comentario":"A antiga vila de Acarape libertou seus escravizados em 1º de janeiro de 1883 e passou a se chamar Redenção, em homenagem ao fato."},
+
+{"id":"ce-004","banca_estilo":"UECE-CEV","materia":"Conhecimentos do Ceará","assunto":"Literatura e cultura","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O romance \"O Quinze\", publicado em 1930, retrata a grande seca que atingiu o Ceará em 1915. Sua autora, que mais tarde se tornou a primeira mulher eleita para a Academia Brasileira de Letras, é:",
+"alternativas":["Cecília Meireles","Clarice Lispector","Rachel de Queiroz","Cora Coralina"],"correta":2,
+"comentario":"Rachel de Queiroz, cearense de Fortaleza, publicou \"O Quinze\" aos 20 anos. Em 1977 tornou-se a primeira mulher a ingressar na Academia Brasileira de Letras."},
+
+{"id":"ce-005","banca_estilo":"IMPARH","materia":"Conhecimentos do Ceará","assunto":"Literatura e cultura","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"\"Iracema, a virgem dos lábios de mel\" é personagem do romance indianista \"Iracema\" (1865), escrito por um autor nascido em Messejana, hoje bairro de Fortaleza. Esse autor é:",
+"alternativas":["Machado de Assis","José de Alencar","Gonçalves Dias","Castro Alves"],"correta":1,
+"comentario":"José de Alencar nasceu em Messejana em 1829. \"Iracema\" é um dos principais romances indianistas do Romantismo brasileiro e símbolo do Ceará."},
+
+{"id":"ce-006","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Entre os estados abaixo, aquele que NÃO faz divisa com o Ceará é:",
+"alternativas":["Piauí","Rio Grande do Norte","Bahia","Pernambuco"],"correta":2,
+"comentario":"O Ceará faz divisa com o Piauí (oeste), Rio Grande do Norte e Paraíba (leste) e Pernambuco (sul). A Bahia não faz divisa com o Ceará."},
+
+{"id":"ce-007","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O maior açude do Ceará, construído no vale do principal rio do estado, é o:",
+"alternativas":["Açude Orós, no rio Acaraú","Açude Castanhão, no rio Jaguaribe","Açude Banabuiú, no rio Curu","Açude Cedro, no rio Jaguaribe"],"correta":1,
+"comentario":"O Castanhão, no rio Jaguaribe, é o maior açude do Ceará. O Jaguaribe é o principal rio do estado."},
+
+{"id":"ce-008","banca_estilo":"UECE-CEV","materia":"Conhecimentos do Ceará","assunto":"História","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Em 29 de maio de 1919, a observação de um eclipse solar em um município cearense ajudou a comprovar a Teoria da Relatividade Geral, de Albert Einstein. Esse município é:",
+"alternativas":["Crato","Quixadá","Sobral","Iguatu"],"correta":2,
+"comentario":"Cientistas observaram o eclipse em Sobral. As medições do desvio da luz das estrelas confirmaram a previsão de Einstein."},
+
+{"id":"ce-009","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O bioma predominante no território cearense, adaptado ao clima semiárido, é:",
+"alternativas":["Cerrado","Mata Atlântica","Pantanal","Caatinga"],"correta":3,
+"comentario":"A Caatinga cobre a maior parte do Ceará. É um bioma exclusivamente brasileiro, típico do semiárido nordestino."},
+
+{"id":"ce-010","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O estado do Ceará é dividido atualmente em quantos municípios?",
+"alternativas":["167","184","217","223"],"correta":1,
+"comentario":"O Ceará tem 184 municípios. Os outros números lembram estados vizinhos: o Rio Grande do Norte tem 167, a Paraíba 223 e o Piauí 224."},
+
+{"id":"ce-011","banca_estilo":"IDECAN","materia":"Conhecimentos do Ceará","assunto":"Economia","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O Porto do Pecém, parte do Complexo Industrial e Portuário do Pecém, está localizado no município de:",
+"alternativas":["Fortaleza","Aquiraz","São Gonçalo do Amarante","Paracuru"],"correta":2,
+"comentario":"O Pecém é distrito de São Gonçalo do Amarante, na Região Metropolitana de Fortaleza. O complexo também se estende por Caucaia."},
+
+{"id":"ce-012","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"A vila de Jericoacoara, um dos destinos turísticos mais procurados do Ceará, pertence ao município de:",
+"alternativas":["Camocim","Jijoca de Jericoacoara","Acaraú","Cruz"],"correta":1,
+"comentario":"Jericoacoara fica no município de Jijoca de Jericoacoara, no litoral oeste, e integra a Rota das Emoções."},
+
+{"id":"ce-013","banca_estilo":"Consulpam","materia":"Conhecimentos do Ceará","assunto":"Cultura e religiosidade","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O município cearense que é um dos maiores centros de romaria do Nordeste, ligado à figura do Padre Cícero, é:",
+"alternativas":["Juazeiro do Norte","Canindé","Quixeramobim","Barbalha"],"correta":0,
+"comentario":"Juazeiro do Norte, no Cariri, recebe romeiros de todo o Nordeste por causa do Padre Cícero. Atenção: Canindé também é centro de romaria, mas ligado a São Francisco das Chagas."},
+
+{"id":"ce-014","banca_estilo":"UECE-CEV","materia":"Conhecimentos do Ceará","assunto":"Geografia","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Localizado na região do Cariri, o Geopark Araripe se destaca por ter sido:",
+"alternativas":["o primeiro parque nacional criado no Brasil","o primeiro geoparque das Américas reconhecido pela UNESCO","a primeira reserva indígena demarcada no Nordeste","o primeiro sítio de energia eólica do país"],"correta":1,
+"comentario":"Em 2006, o Geopark Araripe foi o primeiro geoparque das Américas reconhecido pela UNESCO, famoso por seus fósseis da Chapada do Araripe."},
+
+{"id":"ce-015","banca_estilo":"IMPARH","materia":"Conhecimentos do Ceará","assunto":"Fortaleza","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"A padroeira de Fortaleza, homenageada em feriado municipal no dia 15 de agosto, é:",
+"alternativas":["Nossa Senhora Aparecida","Nossa Senhora da Assunção","Nossa Senhora de Fátima","Nossa Senhora das Dores"],"correta":1,
+"comentario":"Nossa Senhora da Assunção é a padroeira de Fortaleza. O nome remete à antiga Fortaleza de Nossa Senhora da Assunção, que deu origem à cidade."},
+
+{"id":"pt-001","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Crase","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Assinale a frase em que o uso do acento grave está correto:",
+"alternativas":["Fui à Fortaleza na semana passada.","Ele voltou à Bahia depois das férias.","Começou à chover no fim da tarde.","Entreguei o documento à ele."],"correta":1,
+"comentario":"Dica: troque \"ir a\" por \"voltar de\". Volto DA Bahia, então vou À Bahia. Volto DE Fortaleza, então vou A Fortaleza, sem crase. Nunca há crase antes de verbo (chover) nem de pronome pessoal (ele)."},
+
+{"id":"pt-002","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Concordância verbal","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Está de acordo com a norma-padrão a frase:",
+"alternativas":["Fazem dois anos que me mudei para Sobral.","Haviam muitas pessoas na fila do posto.","Faz dois anos que me mudei para Sobral.","Houveram problemas na reunião."],"correta":2,
+"comentario":"\"Fazer\" indicando tempo decorrido e \"haver\" no sentido de existir são impessoais: ficam sempre no singular. Certo: faz dois anos, havia muitas pessoas, houve problemas."},
+
+{"id":"pt-003","banca_estilo":"IMPARH","materia":"Língua Portuguesa","assunto":"Ortografia","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"A palavra escrita corretamente é:",
+"alternativas":["excessão","exceção","previlégio","beneficiente"],"correta":1,
+"comentario":"Formas corretas: exceção, privilégio, beneficente. \"Excesso\" (com ss) é outra palavra, que significa exagero."},
+
+{"id":"pt-004","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Acentuação","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"A palavra acentuada pela mesma regra de \"café\" é:",
+"alternativas":["lápis","árvore","você","saída"],"correta":2,
+"comentario":"\"Café\" e \"você\" são oxítonas terminadas em E. \"Lápis\" é paroxítona terminada em IS, \"árvore\" é proparoxítona e \"saída\" leva acento pela regra do hiato."},
+
+{"id":"pt-005","banca_estilo":"IMPARH","materia":"Língua Portuguesa","assunto":"Semântica","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Na frase \"O secretário ratificou a decisão tomada na reunião\", o verbo destacado significa:",
+"alternativas":["corrigiu","confirmou","cancelou","adiou"],"correta":1,
+"comentario":"Ratificar = confirmar. Retificar = corrigir. Pegadinha clássica de prova: as duas palavras têm sentidos diferentes."},
+
+{"id":"pt-006","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Pontuação","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"A frase corretamente pontuada é:",
+"alternativas":["Os candidatos aprovados, serão convocados amanhã.","Maria, traga os documentos do concurso.","O prefeito anunciou, o novo concurso.","Eu, gosto de estudar à noite."],"correta":1,
+"comentario":"Em \"Maria, traga...\" a vírgula isola o vocativo. Nas outras, a vírgula separa sujeito do verbo ou verbo do complemento, o que é erro."},
+
+{"id":"pt-007","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Mal x mau","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Complete corretamente: \"Ele se comportou ___ na reunião, pois é um ___ ouvinte.\"",
+"alternativas":["mau / mal","mal / mau","mal / mal","mau / mau"],"correta":1,
+"comentario":"Mal é o oposto de bem (comportou-se mal x bem). Mau é o oposto de bom (mau ouvinte x bom ouvinte)."},
+
+{"id":"pt-008","banca_estilo":"IMPARH","materia":"Língua Portuguesa","assunto":"Uso dos porquês","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Complete corretamente: \"Não sei ___ ele faltou à prova.\"",
+"alternativas":["porque","por que","porquê","por quê"],"correta":1,
+"comentario":"Usa-se \"por que\" separado e sem acento quando equivale a \"por qual motivo\" ou \"pelo qual\": \"Não sei por qual motivo ele faltou\". \"Por quê\" com acento só no fim da frase."},
+
+{"id":"pt-009","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Classes de palavras","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Na frase \"Os servidores resolveram rapidamente o problema\", a palavra \"rapidamente\" é classificada como:",
+"alternativas":["adjetivo","substantivo","advérbio","preposição"],"correta":2,
+"comentario":"\"Rapidamente\" é advérbio de modo: indica como a ação foi feita. Palavras terminadas em -mente costumam ser advérbios."},
+
+{"id":"pt-010","banca_estilo":"Consulpam","materia":"Língua Portuguesa","assunto":"Plural","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O plural correto de \"cidadão\" é:",
+"alternativas":["cidadões","cidadãos","cidadães","cidadans"],"correta":1,
+"comentario":"Cidadão faz o plural cidadãos. Compare: pão → pães, leão → leões, cidadão → cidadãos. Não existe regra única para palavras em -ão: é preciso memorizar."},
+
+{"id":"mt-001","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Porcentagem","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Um produto custava R$ 80,00, teve aumento de 15% e, no mês seguinte, desconto de 15% sobre o novo preço. O preço final é:",
+"alternativas":["R$ 80,00","R$ 81,80","R$ 78,20","R$ 76,00"],"correta":2,
+"comentario":"80 × 1,15 = 92,00. Depois, 92 × 0,85 = 78,20. Aumento e desconto do mesmo percentual não se anulam, pois o desconto incide sobre um valor maior."},
+
+{"id":"mt-002","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Regra de três","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Três servidores, trabalhando no mesmo ritmo, organizam um arquivo em 12 dias. Quatro servidores, no mesmo ritmo, organizariam o mesmo arquivo em:",
+"alternativas":["16 dias","10 dias","9 dias","8 dias"],"correta":2,
+"comentario":"Mais servidores, menos dias: grandezas inversamente proporcionais. 3 × 12 = 4 × d, logo d = 36 ÷ 4 = 9 dias."},
+
+{"id":"mt-003","banca_estilo":"IMPARH","materia":"Matemática","assunto":"Porcentagem","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Em um concurso com 360 inscritos, 25% faltaram à prova. Quantos candidatos faltaram?",
+"alternativas":["72","80","90","100"],"correta":2,
+"comentario":"25% é a quarta parte: 360 ÷ 4 = 90 candidatos."},
+
+{"id":"mt-004","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Média aritmética","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Um candidato obteve as notas 6, 7, 8 e 9 em quatro simulados. Sua média aritmética foi:",
+"alternativas":["7,0","7,5","8,0","8,5"],"correta":1,
+"comentario":"Soma: 6 + 7 + 8 + 9 = 30. Média: 30 ÷ 4 = 7,5."},
+
+{"id":"mt-005","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Frações","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Uma prefeitura tem 150 servidores, e 2/5 deles trabalham na área da saúde. Quantos servidores trabalham na saúde?",
+"alternativas":["30","50","60","75"],"correta":2,
+"comentario":"Divida pelo denominador e multiplique pelo numerador: 150 ÷ 5 = 30; 30 × 2 = 60."},
+
+{"id":"mt-006","banca_estilo":"IDECAN","materia":"Matemática","assunto":"Juros simples","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Um capital de R$ 1.000,00 foi aplicado a juros simples de 2% ao mês durante 6 meses. O valor dos juros obtidos é:",
+"alternativas":["R$ 12,00","R$ 120,00","R$ 126,16","R$ 200,00"],"correta":1,
+"comentario":"J = C × i × t = 1.000 × 0,02 × 6 = 120. O valor R$ 126,16 seria o de juros compostos, que não é o caso."},
+
+{"id":"mt-007","banca_estilo":"IDECAN","materia":"Matemática","assunto":"Raciocínio lógico","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"A negação lógica da proposição \"Todos os candidatos estudaram\" é:",
+"alternativas":["Nenhum candidato estudou.","Algum candidato não estudou.","Todos os candidatos não estudaram.","Algum candidato estudou."],"correta":1,
+"comentario":"Para negar \"todos\", basta um contraexemplo: \"pelo menos um (algum) não\". \"Nenhum estudou\" é afirmação mais forte e não é a negação."},
+
+{"id":"mt-008","banca_estilo":"Consulpam","materia":"Matemática","assunto":"Sequências","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Na sequência 2, 6, 18, 54, ..., o próximo termo é:",
+"alternativas":["108","148","162","216"],"correta":2,
+"comentario":"Cada termo é o anterior multiplicado por 3 (progressão geométrica de razão 3): 54 × 3 = 162."},
+
+{"id":"in-001","banca_estilo":"Consulpam","materia":"Informática","assunto":"Atalhos","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"No Windows, em sua configuração padrão, o atalho de teclado Ctrl + C é usado para:",
+"alternativas":["colar","recortar","copiar","desfazer"],"correta":2,
+"comentario":"Ctrl + C copia, Ctrl + X recorta, Ctrl + V cola e Ctrl + Z desfaz."},
+
+{"id":"in-002","banca_estilo":"Consulpam","materia":"Informática","assunto":"Planilhas","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Em uma planilha do Excel, as células A1, A2 e A3 contêm 5, 10 e 15. O resultado da fórmula =SOMA(A1:A3) é:",
+"alternativas":["15","25","30","50"],"correta":2,
+"comentario":"Os dois-pontos indicam intervalo: soma de A1 até A3, ou seja, 5 + 10 + 15 = 30."},
+
+{"id":"in-003","banca_estilo":"IMPARH","materia":"Informática","assunto":"Planilhas","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"No Excel, as células B1 a B4 contêm 4, 6, 8 e 10. O resultado de =MÉDIA(B1:B4) é:",
+"alternativas":["6","7","8","28"],"correta":1,
+"comentario":"MÉDIA soma os valores e divide pela quantidade: (4 + 6 + 8 + 10) ÷ 4 = 28 ÷ 4 = 7."},
+
+{"id":"in-004","banca_estilo":"IDECAN","materia":"Informática","assunto":"Segurança da informação","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O golpe em que o criminoso envia mensagem fingindo ser um banco ou órgão público para induzir a vítima a informar senhas ou dados pessoais é conhecido como:",
+"alternativas":["phishing","backup","firewall","spam legítimo"],"correta":0,
+"comentario":"Phishing (de \"fishing\", pescar) é a \"pescaria\" de dados por mensagens falsas. Firewall é um mecanismo de proteção e backup é cópia de segurança."},
+
+{"id":"in-005","banca_estilo":"Consulpam","materia":"Informática","assunto":"Navegadores","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Entre os programas abaixo, aquele que é um navegador de internet é:",
+"alternativas":["Microsoft Word","Mozilla Firefox","Microsoft Excel","Microsoft PowerPoint"],"correta":1,
+"comentario":"Firefox, Chrome, Edge e Safari são navegadores. Word (textos), Excel (planilhas) e PowerPoint (apresentações) são aplicativos de escritório."},
+
+{"id":"in-006","banca_estilo":"IMPARH","materia":"Informática","assunto":"Correio eletrônico","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"Ao enviar um e-mail, o campo usado para incluir destinatários cujos endereços NÃO serão vistos pelos demais destinatários é:",
+"alternativas":["Para","Cc","Cco","Assunto"],"correta":2,
+"comentario":"Cco significa \"com cópia oculta\" (em inglês, Bcc). Quem está em Para e Cc fica visível para todos."},
+
+{"id":"sus-001","banca_estilo":"Consulpam","materia":"SUS","assunto":"Legislação","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"A lei que trata da participação da comunidade na gestão do SUS, instituindo as Conferências e os Conselhos de Saúde, é a:",
+"alternativas":["Lei nº 8.080/1990","Lei nº 8.142/1990","Lei nº 8.666/1993","Lei nº 14.133/2021"],"correta":1,
+"comentario":"A Lei 8.142/1990 trata da participação da comunidade e das transferências de recursos. A 8.080/1990 é a Lei Orgânica da Saúde. As outras são leis de licitações."},
+
+{"id":"sus-002","banca_estilo":"Consulpam","materia":"SUS","assunto":"Legislação","nivel":"medio","dificuldade":"facil","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"A Lei nº 8.080/1990, que dispõe sobre as condições para a promoção, proteção e recuperação da saúde e a organização dos serviços, é conhecida como:",
+"alternativas":["Lei Orgânica da Saúde","Lei de Responsabilidade Fiscal","Estatuto do Idoso","Lei da Participação Popular"],"correta":0,
+"comentario":"A 8.080/1990 é a Lei Orgânica da Saúde, que organiza o SUS. Ela é complementada pela 8.142/1990."},
+
+{"id":"sus-003","banca_estilo":"IMPARH","materia":"SUS","assunto":"Princípios","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O princípio do SUS que orienta a tratar desigualmente os desiguais, investindo mais onde a necessidade é maior, é o da:",
+"alternativas":["universalidade","integralidade","equidade","descentralização"],"correta":2,
+"comentario":"Equidade = dar mais a quem precisa mais. Universalidade = acesso para todos. Integralidade = atenção completa (prevenção, tratamento e reabilitação). Descentralização é diretriz organizativa."},
+
+{"id":"sus-004","banca_estilo":"Consulpam","materia":"SUS","assunto":"Constituição Federal","nivel":"medio","dificuldade":"media","origem":"criada_ia","fonte":"Questão inédita – Passa CE","status":"revisao_pendente",
+"enunciado":"O artigo da Constituição Federal de 1988 que afirma que \"a saúde é direito de todos e dever do Estado\" é o:",
+"alternativas":["art. 5º","art. 37","art. 196","art. 205"],"correta":2,
+"comentario":"Art. 196 trata da saúde. Fique atento: o art. 205 traz frase parecida sobre a educação, o art. 5º trata dos direitos fundamentais e o art. 37 dos princípios da administração pública."}
+]

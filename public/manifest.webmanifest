@@ -1,0 +1,13 @@
+{
+  "name": "Passa CE – Concursos do Ceará",
+  "short_name": "Passa CE",
+  "description": "Questões comentadas, simulados e caderno de erros para concursos do Ceará.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b5d3b",
+  "theme_color": "#0b5d3b",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

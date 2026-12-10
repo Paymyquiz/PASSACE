@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Passa CE</title>
+<meta name="description" content="Estude para concursos do Ceará: questões comentadas no estilo Consulpam, IMPARH, UECE-CEV e IDECAN, simulados e caderno de erros.">
+<meta name="theme-color" content="#0b5d3b">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: app de uma coluna (máx. 720px), navegação inferior no celular. Cores da bandeira do Ceará. */
+:root{
+  --bg:#f5f7f2; --surface:#ffffff; --surface-2:#eef2ea; --line:#d9e0d3;
+  --fg:#17211b; --muted:#5b6a60;
+  --brand:#0b5d3b; --brand-ink:#ffffff; --sun:#f2b705; --sun-ink:#2a2100;
+  --ok:#1d7a46; --ok-bg:#e3f4e9; --bad:#b3261e; --bad-bg:#fbe7e5; --warn-bg:#fff5d6;
+  --font-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body:"Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --radius:14px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1512; --surface:#18201b; --surface-2:#1f2a23; --line:#2c3a31;
+    --fg:#e8efe9; --muted:#9db0a3;
+    --brand:#3fbf7f; --brand-ink:#06140c; --sun:#f5c43a; --sun-ink:#2a2100;
+    --ok:#56d08c; --ok-bg:#14301f; --bad:#ff8a80; --bad-bg:#3a1a18; --warn-bg:#3a3214;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--font-body);-webkit-font-smoothing:antialiased;
+  padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+[hidden]{display:none!important}
+button,select,input,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;text-wrap:balance;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+
+/* Topo */
+.top{background:var(--brand);color:var(--brand-ink);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-block:14px}
+.logo{font-family:var(--font-display);font-weight:800;font-size:1.45rem;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo b{background:var(--sun);color:var(--sun-ink);padding:0 8px;border-radius:8px}
+.top small{margin-left:auto;opacity:.85;font-size:.8rem;text-align:right}
+
+main.wrap{padding-block:20px;display:grid;gap:18px}
+
+/* Navegação inferior */
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);z-index:20;
+  padding-bottom:env(safe-area-inset-bottom,0px)}
+nav.tabs .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+nav.tabs button{background:none;border:0;padding:10px 2px 12px;display:grid;justify-items:center;gap:2px;font-size:.72rem;font-weight:600;color:var(--muted);cursor:pointer}
+nav.tabs button svg{width:22px;height:22px}
+nav.tabs button[aria-current="page"]{color:var(--brand)}
+nav.tabs button:focus-visible{outline:2px solid var(--brand);outline-offset:-4px;border-radius:10px}
+
+/* Blocos */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.muted{color:var(--muted)}
+.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:700;cursor:pointer;background:var(--brand);color:var(--brand-ink)}
+.btn.sec{background:var(--surface-2);color:var(--fg);border:1px solid var(--line)}
+.btn.ghost{background:none;color:var(--muted);padding:8px 10px;font-weight:600}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,.alt:focus-visible,.chip:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* Contagem regressiva */
+.countdown{background:var(--brand);color:var(--brand-ink);border:0;display:grid;gap:6px}
+.countdown .days{font-family:var(--font-display);font-weight:800;font-size:3.2rem;line-height:1;font-variant-numeric:tabular-nums}
+.countdown .btn{background:var(--sun);color:var(--sun-ink);justify-self:start;padding:8px 14px;font-size:.9rem}
+.countdown form{display:grid;gap:10px}
+.countdown input{width:100%;border-radius:10px;border:0;padding:10px 12px;background:var(--surface);color:var(--fg)}
+.countdown label{font-size:.85rem;font-weight:600}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.stat strong{display:block;font-family:var(--font-display);font-size:1.7rem;font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+.subjects{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.subject{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;cursor:pointer;display:grid;gap:8px}
+.subject:hover{border-color:var(--brand)}
+.subject h3{font-size:1.05rem}
+.bar{height:8px;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--brand);border-radius:99px}
+.bar.low i{background:var(--bad)}
+.bar.mid i{background:var(--sun)}
+
+/* Filtros */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:7px 14px;font-size:.88rem;font-weight:600;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+select{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 12px}
+
+/* Questão */
+.q-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:.78rem}
+.tag{background:var(--surface-2);border-radius:6px;padding:3px 8px;font-weight:600;color:var(--muted)}
+.tag.banca{background:var(--warn-bg);color:var(--fg)}
+.q-text{font-size:1.08rem;font-weight:500;margin:14px 0 16px;max-width:65ch}
+.alts{display:grid;gap:10px}
+.alt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer}
+.alt:hover:not(:disabled){border-color:var(--brand)}
+.alt .letter{flex:none;width:28px;height:28px;border-radius:8px;background:var(--surface-2);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.alt.chosen{border-color:var(--brand);background:var(--surface-2)}
+.alt.chosen .letter{background:var(--brand);color:var(--brand-ink)}
+.alt.right{border-color:var(--ok);background:var(--ok-bg)}
+.alt.right .letter{background:var(--ok);color:var(--surface)}
+.alt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.alt.wrong .letter{background:var(--bad);color:var(--surface)}
+.alt:disabled{cursor:default}
+.feedback{margin-top:16px;border-radius:12px;padding:14px 16px;display:grid;gap:6px}
+.feedback.ok{background:var(--ok-bg)}
+.feedback.bad{background:var(--bad-bg)}
+.feedback strong{font-size:1rem}
+.q-actions{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:16px}
+.source{font-size:.78rem;color:var(--muted);margin-top:12px}
+
+/* Simulado */
+.sim-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.clock{font-family:var(--font-display);font-weight:800;font-size:1.3rem;font-variant-numeric:tabular-nums}
+.grid-nums{display:flex;flex-wrap:wrap;gap:6px}
+.grid-nums button{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--surface);font-weight:700;font-size:.8rem;cursor:pointer;font-variant-numeric:tabular-nums}
+.grid-nums button.done{background:var(--surface-2);border-color:var(--brand)}
+.grid-nums button.here{outline:2px solid var(--sun)}
+.score{font-family:var(--font-display);font-weight:800;font-size:3rem;line-height:1;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--surface)}
+details summary{cursor:pointer;font-weight:600}
+details+details{margin-top:8px}
+.confirm{background:var(--warn-bg);border-radius:12px;padding:14px;display:grid;gap:10px}
+
+/* Modal de reporte */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:end center;z-index:40;padding:16px}
+.sheet{background:var(--surface);border-radius:18px;padding:20px;width:100%;max-width:520px;display:grid;gap:12px;margin-bottom:env(safe-area-inset-bottom,0px)}
+.sheet label{display:flex;gap:10px;align-items:center;padding:6px 0}
+.sheet textarea{width:100%;min-height:80px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600;z-index:50;max-width:calc(100% - 32px)}
+
+.empty{text-align:center;padding:28px 18px;display:grid;gap:10px;justify-items:center}
+.note{font-size:.82rem;color:var(--muted)}
+@media (prefers-reduced-motion: no-preference){
+  .alt,.subject,.chip{transition:border-color .15s,background-color .15s}
+}
+@media (min-width:760px){ .q-text{font-size:1.15rem} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">Passa <b>CE</b></div>
+    <small>Concursos do Ceará<br>Fortaleza e interior</small>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+
+  <!-- INÍCIO -->
+  <section id="view-inicio" data-view>
+    <div style="display:grid;gap:18px">
+      <div class="card countdown" id="countdown"></div>
+      <div class="stats" id="stats"></div>
+      <div style="display:grid;gap:10px">
+        <div class="row" style="justify-content:space-between">
+          <h2 style="font-size:1.3rem">Matérias</h2>
+          <span class="note">Toque para treinar</span>
+        </div>
+        <div class="subjects" id="subjects"></div>
+      </div>
+      <div class="card" style="display:grid;gap:10px">
+        <span class="eyebrow">Prova de verdade</span>
+        <h2 style="font-size:1.25rem">Faça um simulado no formato da banca</h2>
+        <p class="muted" style="margin:0">Sem correção durante a prova, com tempo total e nota por matéria no final.</p>
+        <button class="btn" style="justify-self:start" data-go="simulado">Começar simulado</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TREINO -->
+  <section id="view-treino" data-view hidden>
+    <div style="display:grid;gap:14px">
+      <div class="row" style="justify-content:space-between">
+        <h1 style="font-size:1.5rem" id="treino-title">Treinar</h1>
+        <select id="filter-banca" aria-label="Filtrar por banca"></select>
+      </div>
+      <div class="chips" id="filter-materia" role="group" aria-label="Filtrar por matéria"></div>
+      <div id="treino-box"></div>
+    </div>
+  </section>
+
+  <!-- SIMULADO -->
+  <section id="view-simulado" data-view hidden>
+    <div id="sim-box" style="display:grid;gap:14px"></div>
+  </section>
+
+  <!-- CADERNO DE ERROS -->
+  <section id="view-erros" data-view hidden>
+    <div id="erros-box" style="display:grid;gap:14px"></div>
+  </section>
+
+  <!-- DESEMPENHO -->
+  <section id="view-desempenho" data-view hidden>
+    <div id="desemp-box" style="display:grid;gap:14px"></div>
+  </section>
+
+</main>
+
+<nav class="tabs" aria-label="Navegação principal">
+  <div class="wrap">
+    <button data-go="inicio" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Início</button>
+    <button data-go="treino"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Treinar</button>
+    <button data-go="simulado"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>Simulado</button>
+    <button data-go="erros"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>Erros</button>
+    <button data-go="desempenho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Desempenho</button>
+  </div>
+</nav>
+
+<div id="modal-root"></div>
+
+<script>
+(() => {
+'use strict';
+
+/* ================= Estado salvo no aparelho ================= */
+const KEY = 'passace:v1';
+const blank = () => ({ stats: {}, caderno: {}, prova: null });
+let store = blank();
+try { store = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+let QUESTIONS = [];
+const MATERIAS = ['Língua Portuguesa','Matemática','Informática','Conhecimentos do Ceará','SUS'];
+const LETTERS = ['A','B','C','D','E'];
+const $ = (s, el=document) => el.querySelector(s);
+const h = (tag, attrs={}, ...kids) => {
+  const el = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs)) {
+    if (k === 'class') el.className = v;
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else if (v === true) el.setAttribute(k,'');
+    else if (v !== false && v != null) el.setAttribute(k, v);
+  }
+  for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid.nodeType ? kid : document.createTextNode(kid));
+  return el;
+};
+const shuffle = a => { const b=[...a]; for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];} return b; };
+const pct = (a,t) => t ? Math.round(a*100/t) : 0;
+const levelClass = p => p < 50 ? 'low' : p < 70 ? 'mid' : '';
+const difLabel = { facil:'Fácil', media:'Média', dificil:'Difícil' };
+
+function toast(msg){
+  const t = h('div',{class:'toast',role:'status'},msg);
+  document.body.append(t); setTimeout(()=>t.remove(), 2600);
+}
+
+/* ================= Registro de respostas ================= */
+function record(q, correct){
+  const s = store.stats[q.id] || { a:0, e:0 };
+  correct ? s.a++ : s.e++;
+  store.stats[q.id] = s;
+  if (!correct) store.caderno[q.id] = 0;
+  else if (q.id in store.caderno) {
+    store.caderno[q.id]++;
+    if (store.caderno[q.id] >= 2) delete store.caderno[q.id];
+  }
+  save();
+}
+function totals(filterFn = () => true){
+  let a=0,e=0;
+  for (const q of QUESTIONS) if (filterFn(q)) { const s=store.stats[q.id]; if (s){a+=s.a;e+=s.e;} }
+  return { a, e, t:a+e };
+}
+
+/* ================= Navegação ================= */
+let current = 'inicio';
+function go(view, opts={}){
+  current = view;
+  document.querySelectorAll('[data-view]').forEach(s => s.hidden = s.id !== 'view-'+view);
+  document.querySelectorAll('nav.tabs button').forEach(b => {
+    if (b.dataset.go === view) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');
+  });
+  if (view === 'inicio') renderInicio();
+  if (view === 'treino') startTreino(opts);
+  if (view === 'simulado') renderSimSetup();
+  if (view === 'erros') renderErros();
+  if (view === 'desempenho') renderDesempenho();
+  window.scrollTo({ top:0 });
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-go]');
+  if (b) go(b.dataset.go);
+});
+
+/* ================= Início ================= */
+function renderInicio(){
+  const cd = $('#countdown'); cd.replaceChildren();
+  const p = store.prova;
+  if (p && p.data) {
+    const days = Math.ceil((new Date(p.data+'T08:00:00') - new Date()) / 86400000);
+    cd.append(
+      h('span',{class:'eyebrow',style:'color:inherit;opacity:.85'},'Contagem regressiva'),
+      h('div',{class:'days'}, days > 0 ? String(days) : days === 0 ? 'Hoje!' : '—'),
+      h('div',{style:'font-weight:600'}, days > 0 ? `dias para ${p.nome}` : days === 0 ? `É hoje a prova de ${p.nome}. Boa prova!` : `A prova de ${p.nome} já passou. Cadastre o próximo concurso.`),
+      h('button',{class:'btn',onclick:editProva},'Alterar concurso')
+    );
+  } else {
+    editProva();
+  }
+
+  const all = totals();
+  $('#stats').replaceChildren(
+    h('div',{class:'stat'}, h('strong',{}, String(all.t)), h('span',{},'questões respondidas')),
+    h('div',{class:'stat'}, h('strong',{}, all.t ? pct(all.a,all.t)+'%' : '—'), h('span',{},'de acerto')),
+    h('div',{class:'stat'}, h('strong',{}, String(Object.keys(store.caderno).length)), h('span',{},'no caderno de erros'))
+  );
+
+  $('#subjects').replaceChildren(...MATERIAS.map(m => {
+    const n = QUESTIONS.filter(q => q.materia === m).length;
+    const t = totals(q => q.materia === m);
+    const p = pct(t.a,t.t);
+    return h('button',{class:'subject',onclick:()=>go('treino',{materia:m})},
+      h('h3',{},m),
+      h('span',{class:'note'}, `${n} questões · ${t.t ? p+'% de acerto' : 'ainda não treinou'}`),
+      h('div',{class:'bar '+(t.t?levelClass(p):'')}, h('i',{style:`width:${t.t?p:0}%`}))
+    );
+  }));
+}
+function editProva(){
+  const cd = $('#countdown'); cd.replaceChildren();
+  const p = store.prova || {};
+  const nome = h('input',{id:'prova-nome',placeholder:'Ex.: Prefeitura de Jaguaribe – Agente Administrativo',value:p.nome||''});
+  const data = h('input',{id:'prova-data',type:'date',value:p.data||''});
+  cd.append(
+    h('span',{class:'eyebrow',style:'color:inherit;opacity:.85'},'Qual é o seu concurso?'),
+    h('form',{onsubmit:e=>{
+        e.preventDefault();
+        if (!nome.value.trim() || !data.value) { toast('Preencha o nome do concurso e a data da prova.'); return; }
+        store.prova = { nome:nome.value.trim(), data:data.value }; save(); renderInicio();
+      }},
+      h('label',{for:'prova-nome'},'Concurso e cargo'), nome,
+      h('label',{for:'prova-data'},'Data da prova'), data,
+      h('button',{class:'btn',type:'submit'},'Salvar e ver contagem')
+    )
+  );
+}
+
+/* ================= Treino ================= */
+let treino = { materia:null, banca:'', fila:[], idx:0, answered:false, mode:'normal' };
+
+function bancas(){ return [...new Set(QUESTIONS.map(q=>q.banca_estilo))].sort(); }
+
+function startTreino(opts={}){
+  treino.mode = opts.caderno ? 'caderno' : 'normal';
+  if (opts.materia !== undefined) treino.materia = opts.materia;
+  if (treino.mode === 'caderno') { treino.materia = null; treino.banca = ''; }
+  $('#treino-title').textContent = treino.mode === 'caderno' ? 'Revisando erros' : 'Treinar';
+  $('#filter-materia').hidden = $('#filter-banca').hidden = treino.mode === 'caderno';
+
+  const sel = $('#filter-banca');
+  sel.replaceChildren(h('option',{value:''},'Todas as bancas'), ...bancas().map(b=>h('option',{value:b},'Estilo '+b)));
+  sel.value = treino.banca;
+  sel.onchange = () => { treino.banca = sel.value; buildFila(); };
+
+  $('#filter-materia').replaceChildren(
+    ...[null, ...MATERIAS].map(m => h('button',{class:'chip','aria-pressed':String(treino.materia===m),
+      onclick:()=>{ treino.materia=m; startTreino(); }}, m || 'Todas'))
+  );
+  buildFila();
+}
+function buildFila(){
+  let list;
+  if (treino.mode === 'caderno') list = QUESTIONS.filter(q => q.id in store.caderno);
+  else list = QUESTIONS.filter(q => (!treino.materia || q.materia===treino.materia) && (!treino.banca || q.banca_estilo===treino.banca));
+  // inéditas primeiro, depois as que a pessoa mais erra
+  const unseen = shuffle(list.filter(q=>!store.stats[q.id]));
+  const seen = shuffle(list.filter(q=>store.stats[q.id])).sort((x,y)=>{
+    const sx=store.stats[x.id], sy=store.stats[y.id];
+    return (sy.e/(sy.a+sy.e)) - (sx.e/(sx.a+sx.e));
+  });
+  treino.fila = [...unseen, ...seen];
+  treino.idx = 0;
+  renderQuestao();
+}
+function renderQuestao(){
+  const box = $('#treino-box'); box.replaceChildren();
+  if (!treino.fila.length) {
+    box.append(h('div',{class:'card empty'},
+      h('h2',{style:'font-size:1.2rem'}, treino.mode==='caderno' ? 'Caderno de erros vazio' : 'Nenhuma questão com esse filtro'),
+      h('p',{class:'muted',style:'margin:0'}, treino.mode==='caderno' ? 'Cada questão que você errar aparece aqui até você acertar duas vezes seguidas.' : 'Escolha outra matéria ou banca.'),
+      h('button',{class:'btn sec',onclick:()=>go('treino',{materia:null})}, 'Treinar todas as matérias')
+    ));
+    return;
+  }
+  if (treino.idx >= treino.fila.length) {
+    box.append(h('div',{class:'card empty'},
+      h('h2',{style:'font-size:1.2rem'},'Você passou por todas as questões deste filtro'),
+      h('p',{class:'muted',style:'margin:0'},'Recomeçar coloca primeiro as que você mais erra.'),
+      h('button',{class:'btn',onclick:buildFila},'Recomeçar')
+    ));
+    return;
+  }
+  const q = treino.fila[treino.idx];
+  treino.answered = false;
+  const card = h('article',{class:'card'});
+  card.append(metaLine(q), h('p',{class:'q-text'}, q.enunciado));
+  const alts = h('div',{class:'alts'});
+  q.alternativas.forEach((txt,i) => {
+    alts.append(h('button',{class:'alt',onclick:()=>answer(q,i,alts,card)}, h('span',{class:'letter'},LETTERS[i]), h('span',{},txt)));
+  });
+  card.append(alts, h('div',{class:'source'}, `${treino.idx+1} de ${treino.fila.length} · ${q.fonte}`));
+  box.append(card);
+}
+function metaLine(q){
+  return h('div',{class:'q-meta'},
+    h('span',{class:'tag banca'},'Estilo '+q.banca_estilo),
+    h('span',{class:'tag'}, q.materia+' › '+q.assunto),
+    h('span',{class:'tag'}, difLabel[q.dificuldade] || q.dificuldade)
+  );
+}
+function answer(q,i,alts,card){
+  if (treino.answered) return;
+  treino.answered = true;
+  const correct = i === q.correta;
+  record(q, correct);
+  [...alts.children].forEach((b,j)=>{
+    b.disabled = true;
+    if (j === q.correta) b.classList.add('right');
+    else if (j === i) b.classList.add('wrong');
+  });
+  card.append(
+    h('div',{class:'feedback '+(correct?'ok':'bad'),role:'status'},
+      h('strong',{}, correct ? 'Você acertou!' : `Resposta correta: letra ${LETTERS[q.correta]}`),
+      h('span',{}, q.comentario),
+      !correct && treino.mode==='normal' ? h('span',{class:'note'},'Essa questão foi para o seu caderno de erros.') : null
+    ),
+    h('div',{class:'q-actions'},
+      h('button',{class:'btn ghost',onclick:()=>openReport(q)},'⚠ Reportar erro'),
+      h('button',{class:'btn',onclick:()=>{treino.idx++; renderQuestao(); window.scrollTo({top:0});}},'Próxima questão')
+    )
+  );
+}
+
+/* ================= Simulado ================= */
+let sim = null, simTimer = null;
+function renderSimSetup(){
+  clearInterval(simTimer);
+  if (sim && !sim.finished) return renderSimQuestion();
+  const box = $('#sim-box'); box.replaceChildren();
+  const max = QUESTIONS.length;
+  const qtd = h('select',{id:'sim-qtd'}, ...[10,20,30,40].filter(n=>n<=max).concat(max>40?[]:[max]).filter((v,i,a)=>a.indexOf(v)===i).map(n=>h('option',{value:n},`${n} questões`)));
+  const mat = h('select',{id:'sim-mat'}, h('option',{value:''},'Todas as matérias'), ...MATERIAS.map(m=>h('option',{value:m},m)));
+  const tempo = h('select',{id:'sim-tempo'},
+    h('option',{value:'3'},'3 minutos por questão (como na prova)'),
+    h('option',{value:'2'},'2 minutos por questão (desafio)'),
+    h('option',{value:'0'},'Sem limite de tempo'));
+  box.append(h('div',{class:'card',style:'display:grid;gap:14px'},
+    h('span',{class:'eyebrow'},'Simulado'),
+    h('h1',{style:'font-size:1.5rem'},'Monte sua prova'),
+    h('p',{class:'muted',style:'margin:0'},'Durante o simulado não aparece a correção. No final você vê a nota, o desempenho por matéria e o comentário de cada questão.'),
+    h('div',{style:'display:grid;gap:10px'},
+      h('label',{for:'sim-qtd',class:'eyebrow'},'Quantidade'), qtd,
+      h('label',{for:'sim-mat',class:'eyebrow'},'Matéria'), mat,
+      h('label',{for:'sim-tempo',class:'eyebrow'},'Tempo'), tempo),
+    h('button',{class:'btn',style:'justify-self:start',onclick:()=>{
+      let pool = QUESTIONS.filter(q=>!mat.value || q.materia===mat.value);
+      const n = Math.min(Number(qtd.value), pool.length);
+      if (!n) { toast('Não há questões para essa matéria ainda.'); return; }
+      const qs = shuffle(pool).slice(0,n);
+      sim = { qs, answers:Array(n).fill(null), idx:0, start:Date.now(), limit:Number(tempo.value)*60*n*1000, finished:false, confirm:false };
+      renderSimQuestion();
+    }},'Iniciar simulado'),
+    h('p',{class:'note',style:'margin:0'},`Banco atual: ${max} questões. Novas questões entram a cada atualização.`)
+  ));
+}
+function fmt(ms){
+  const s = Math.max(0,Math.floor(ms/1000));
+  const hh = Math.floor(s/3600), mm = Math.floor(s%3600/60), ss = s%60;
+  return (hh?hh+':':'') + String(mm).padStart(2,'0') + ':' + String(ss).padStart(2,'0');
+}
+function renderSimQuestion(){
+  const box = $('#sim-box'); box.replaceChildren();
+  const q = sim.qs[sim.idx];
+  const clock = h('span',{class:'clock','aria-live':'off'});
+  const tick = () => {
+    const el = Date.now()-sim.start;
+    if (sim.limit) {
+      clock.textContent = fmt(sim.limit-el);
+      if (el >= sim.limit) { toast('Tempo esgotado! Corrigindo sua prova.'); finishSim(); }
+    } else clock.textContent = fmt(el);
+  };
+  clearInterval(simTimer); simTimer = setInterval(tick, 1000); tick();
+
+  const nums = h('div',{class:'grid-nums'}, ...sim.qs.map((_,i)=>h('button',{
+    class:(sim.answers[i]!==null?'done ':'')+(i===sim.idx?'here':''),
+    'aria-label':`Ir para a questão ${i+1}`,
+    onclick:()=>{sim.idx=i; renderSimQuestion();}},String(i+1))));
+
+  const alts = h('div',{class:'alts'});
+  q.alternativas.forEach((txt,i)=>{
+    alts.append(h('button',{class:'alt'+(sim.answers[sim.idx]===i?' chosen':''),onclick:()=>{sim.answers[sim.idx]=i; renderSimQuestion();}},
+      h('span',{class:'letter'},LETTERS[i]), h('span',{},txt)));
+  });
+  const answered = sim.answers.filter(a=>a!==null).length;
+  const last = sim.idx === sim.qs.length-1;
+
+  box.append(
+    h('div',{class:'sim-head'},
+      h('div',{}, h('span',{class:'eyebrow'},sim.limit?'Tempo restante':'Tempo de prova'), h('div',{},clock)),
+      h('span',{class:'note'},`${answered} de ${sim.qs.length} respondidas`)),
+    nums,
+    h('article',{class:'card'},
+      h('div',{class:'q-meta'}, h('span',{class:'tag banca'},'Estilo '+q.banca_estilo), h('span',{class:'tag'},q.materia)),
+      h('p',{class:'q-text'}, `${sim.idx+1}. ${q.enunciado}`),
+      alts,
+      h('div',{class:'q-actions'},
+        h('button',{class:'btn sec',disabled:sim.idx===0,onclick:()=>{sim.idx--; renderSimQuestion();}},'Anterior'),
+        last ? h('button',{class:'btn',onclick:()=>{sim.confirm=true; renderSimQuestion();}},'Finalizar prova')
+             : h('button',{class:'btn',onclick:()=>{sim.idx++; renderSimQuestion();}},'Próxima'))
+    ),
+    sim.confirm ? h('div',{class:'confirm'},
+      h('strong',{}, answered < sim.qs.length ? `Você deixou ${sim.qs.length-answered} questão(ões) em branco. Finalizar mesmo assim?` : 'Finalizar e ver sua nota?'),
+      h('div',{class:'row'},
+        h('button',{class:'btn',onclick:finishSim},'Sim, finalizar'),
+        h('button',{class:'btn sec',onclick:()=>{sim.confirm=false; renderSimQuestion();}},'Continuar a prova'))
+    ) : h('button',{class:'btn ghost',style:'justify-self:start',onclick:()=>{sim.confirm=true; renderSimQuestion();}},'Finalizar agora')
+  );
+}
+function finishSim(){
+  clearInterval(simTimer);
+  if (sim.finished) return;
+  sim.finished = true;
+  sim.elapsed = Date.now()-sim.start;
+  sim.qs.forEach((q,i)=>{ if (sim.answers[i]!==null) record(q, sim.answers[i]===q.correta); else { store.caderno[q.id]=0; save(); } });
+  renderSimResult();
+}
+function renderSimResult(){
+  const box = $('#sim-box'); box.replaceChildren();
+  const n = sim.qs.length;
+  const right = sim.qs.filter((q,i)=>sim.answers[i]===q.correta).length;
+  const porMat = {};
+  sim.qs.forEach((q,i)=>{ const m=porMat[q.materia]||(porMat[q.materia]={a:0,t:0}); m.t++; if(sim.answers[i]===q.correta)m.a++; });
+  box.append(
+    h('div',{class:'card',style:'display:grid;gap:8px'},
+      h('span',{class:'eyebrow'},'Resultado do simulado'),
+      h('div',{class:'score'}, `${right}/${n}`),
+      h('div',{style:'font-weight:600'}, `${pct(right,n)}% de acerto · tempo ${fmt(sim.elapsed)}`),
+      h('p',{class:'note',style:'margin:0'},'As questões que você errou ou deixou em branco foram para o caderno de erros.')),
+    h('div',{class:'card'},
+      h('h2',{style:'font-size:1.1rem;margin-bottom:8px'},'Por matéria'),
+      h('div',{style:'overflow-x:auto'}, h('table',{},
+        h('thead',{}, h('tr',{}, h('th',{},'Matéria'), h('th',{class:'num'},'Acertos'), h('th',{class:'num'},'%'))),
+        h('tbody',{}, ...Object.entries(porMat).map(([m,v])=>h('tr',{}, h('td',{},m), h('td',{class:'num'},`${v.a}/${v.t}`), h('td',{class:'num'},pct(v.a,v.t)+'%'))))
+      ))),
+    h('h2',{style:'font-size:1.1rem'},'Correção comentada'),
+    h('div',{}, ...sim.qs.map((q,i)=>{
+      const a = sim.answers[i], ok = a===q.correta;
+      return h('details',{},
+        h('summary',{}, `${ok?'✅':a===null?'⚪':'❌'} Questão ${i+1} · ${q.materia}${a===null?' (em branco)':''}`),
+        h('p',{}, q.enunciado),
+        h('p',{}, h('strong',{},'Sua resposta: '), a===null?'em branco':`${LETTERS[a]}) ${q.alternativas[a]}`),
+        h('p',{}, h('strong',{},'Correta: '), `${LETTERS[q.correta]}) ${q.alternativas[q.correta]}`),
+        h('p',{class:'muted'}, q.comentario),
+        h('button',{class:'btn ghost',onclick:()=>openReport(q)},'⚠ Reportar erro'));
+    })),
+    h('div',{class:'row'},
+      h('button',{class:'btn',onclick:()=>{sim=null; renderSimSetup();}},'Novo simulado'),
+      h('button',{class:'btn sec',onclick:()=>go('erros')},'Ver caderno de erros'))
+  );
+}
+
+/* ================= Caderno de erros ================= */
+function renderErros(){
+  const box = $('#erros-box'); box.replaceChildren();
+  const ids = Object.keys(store.caderno);
+  const list = QUESTIONS.filter(q=>ids.includes(q.id));
+  box.append(h('div',{class:'card',style:'display:grid;gap:10px'},
+    h('span',{class:'eyebrow'},'Caderno de erros'),
+    h('h1',{style:'font-size:1.5rem'}, list.length ? `${list.length} questão(ões) para revisar` : 'Nada para revisar'),
+    h('p',{class:'muted',style:'margin:0'},'Toda questão que você erra vem para cá. Ela sai quando você acertar duas vezes seguidas.'),
+    list.length ? h('button',{class:'btn',style:'justify-self:start',onclick:()=>go('treino',{caderno:true})},'Revisar agora') : h('button',{class:'btn sec',style:'justify-self:start',onclick:()=>go('treino')},'Ir treinar')
+  ));
+  if (list.length) {
+    const porMat = {};
+    list.forEach(q=>{ porMat[q.materia]=(porMat[q.materia]||0)+1; });
+    box.append(h('div',{class:'card'},
+      h('h2',{style:'font-size:1.1rem;margin-bottom:6px'},'Onde estão seus erros'),
+      h('table',{}, h('tbody',{}, ...Object.entries(porMat).sort((a,b)=>b[1]-a[1]).map(([m,c])=>h('tr',{},h('td',{},m),h('td',{class:'num'},String(c))))))
+    ));
+    box.append(h('div',{}, ...list.map(q=>h('details',{},
+      h('summary',{}, `${q.materia} › ${q.assunto} · acertos seguidos: ${store.caderno[q.id]}/2`),
+      h('p',{}, q.enunciado),
+      h('p',{}, h('strong',{},'Correta: '), `${LETTERS[q.correta]}) ${q.alternativas[q.correta]}`),
+      h('p',{class:'muted'}, q.comentario)))));
+  }
+}
+
+/* ================= Desempenho ================= */
+function renderDesempenho(){
+  const box = $('#desemp-box'); box.replaceChildren();
+  const all = totals();
+  box.append(h('div',{class:'card',style:'display:grid;gap:6px'},
+    h('span',{class:'eyebrow'},'Desempenho geral'),
+    h('div',{class:'score'}, all.t ? pct(all.a,all.t)+'%' : '—'),
+    h('div',{class:'muted'}, all.t ? `${all.a} acertos em ${all.t} respostas` : 'Responda algumas questões para ver seu desempenho.')));
+  box.append(h('div',{class:'card',style:'display:grid;gap:14px'},
+    h('h2',{style:'font-size:1.1rem'},'Por matéria'),
+    ...MATERIAS.map(m=>{
+      const t = totals(q=>q.materia===m), p = pct(t.a,t.t);
+      return h('div',{style:'display:grid;gap:6px'},
+        h('div',{class:'row',style:'justify-content:space-between'}, h('strong',{},m), h('span',{class:'note'}, t.t?`${p}% · ${t.t} respostas`:'sem respostas')),
+        h('div',{class:'bar '+(t.t?levelClass(p):'')}, h('i',{style:`width:${t.t?p:0}%`})));
+    })));
+  // assuntos mais fracos
+  const porAssunto = {};
+  for (const q of QUESTIONS) { const s=store.stats[q.id]; if(!s) continue;
+    const k=q.materia+' › '+q.assunto; const v=porAssunto[k]||(porAssunto[k]={a:0,t:0}); v.a+=s.a; v.t+=s.a+s.e; }
+  const fracos = Object.entries(porAssunto).filter(([,v])=>v.t).sort((x,y)=>pct(x[1].a,x[1].t)-pct(y[1].a,y[1].t)).slice(0,6);
+  if (fracos.length) box.append(h('div',{class:'card'},
+    h('h2',{style:'font-size:1.1rem;margin-bottom:6px'},'Assuntos para reforçar'),
+    h('table',{}, h('tbody',{}, ...fracos.map(([k,v])=>h('tr',{}, h('td',{},k), h('td',{class:'num'},pct(v.a,v.t)+'%')))))));
+  box.append(h('p',{class:'note'},'Seu progresso fica salvo neste aparelho. Em breve: conta para sincronizar entre celular e computador.'));
+}
+
+/* ================= Reportar erro ================= */
+function openReport(q){
+  const root = $('#modal-root');
+  const reasons = [['gabarito_errado','Gabarito errado'],['enunciado_confuso','Enunciado confuso ou com erro'],['desatualizada','Informação desatualizada'],['outro','Outro problema']];
+  const note = h('textarea',{id:'report-note',placeholder:'Conte o que está errado (opcional)',maxlength:'500'});
+  const close = () => root.replaceChildren();
+  const form = h('form',{class:'sheet',onsubmit:async e=>{
+      e.preventDefault();
+      const reason = (form.querySelector('input[name=reason]:checked')||{}).value;
+      if (!reason) { toast('Escolha o motivo.'); return; }
+      try {
+        const r = await fetch('/api/report',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question_id:q.id,reason,note:note.value})});
+        const data = await r.json().catch(()=>({}));
+        if (!r.ok) throw new Error(data.erro || 'Não foi possível enviar.');
+        close(); toast('Obrigado! Vamos revisar essa questão.');
+      } catch(err) { toast(err.message || 'Sem conexão. Tente de novo.'); }
+    }},
+    h('h2',{style:'font-size:1.2rem'},'Reportar erro na questão'),
+    h('p',{class:'note',style:'margin:0'}, q.materia+' › '+q.assunto),
+    ...reasons.map(([v,l],i)=>h('label',{}, h('input',{type:'radio',name:'reason',value:v,id:'reason-'+i}), l)),
+    note,
+    h('div',{class:'row',style:'justify-content:flex-end'},
+      h('button',{type:'button',class:'btn sec',onclick:close},'Cancelar'),
+      h('button',{type:'submit',class:'btn'},'Enviar'))
+  );
+  root.replaceChildren(h('div',{class:'overlay',onclick:e=>{ if(e.target.classList.contains('overlay')) close(); }}, form));
+}
+document.addEventListener('keydown', e => { if (e.key==='Escape') $('#modal-root').replaceChildren(); });
+
+/* ================= Início do app ================= */
+fetch('/api/questions').then(r=>r.json()).then(list=>{
+  QUESTIONS = Array.isArray(list) ? list : [];
+  go('inicio');
+}).catch(()=>{
+  $('#app').replaceChildren(h('div',{class:'card empty'},
+    h('h2',{},'Não foi possível carregar as questões'),
+    h('p',{class:'muted'},'Verifique sua internet e toque em tentar de novo. Se o servidor estava parado, ele pode levar até 1 minuto para acordar.'),
+    h('button',{class:'btn',onclick:()=>location.reload()},'Tentar de novo')));
+});
+})();
+</script>
+</body>
+</html>
