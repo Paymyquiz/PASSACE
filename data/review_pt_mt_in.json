@@ -1,0 +1,399 @@
+[
+  {
+    "id": "pt-101",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-102",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-103",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-104",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-105",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-106",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-107",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-108",
+    "veredito": "corrigir",
+    "motivo": "Dica final não corresponde ao erro da alternativa A, que usa \"do que\" (sem \"mais\"); ajustada.",
+    "correcao": {
+      "comentario": "No sentido de \"ver\", o verbo assistir é transitivo indireto e exige a preposição \"a\": \"assistiram ao filme\". Nas outras: preferir pede \"a\" e não \"do que\" (\"Prefiro estudar a trabalhar\"); obedecer exige \"a\" (\"obedecer ao regulamento\"); aspirar, no sentido de desejar, também pede \"a\" (\"aspirava ao cargo\"). Dica: prefere-se uma coisa A outra; nunca use \"do que\" nem \"mais... do que\" com o verbo preferir."
+    }
+  },
+  {
+    "id": "pt-109",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-110",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-111",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-112",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-113",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-114",
+    "veredito": "corrigir",
+    "motivo": "Comentário só corrige \"entregarei-lhe\" e deixa passar \"Quando encontrá-lo\", também incorreto: a conjunção \"quando\" atrai o pronome (próclise: \"Quando o encontrar\").",
+    "correcao": {
+      "comentario": "Com verbos no futuro do presente ou no futuro do pretérito, sem palavra atrativa, usa-se a mesóclise: \"Realizar-se-á\". Nunca se coloca pronome depois de verbo no futuro (ênclise); as formas corretas seriam \"Convidá-lo-ei\" e \"Dar-lhe-ia\". Em D há dois erros: a conjunção subordinativa \"quando\" atrai o pronome (\"Quando o encontrar\"), e na oração principal deve-se usar a mesóclise (\"entregar-lhe-ei\"). Dica: futuro não aceita ênclise; sem palavra atrativa, o pronome vai \"no meio\" do verbo."
+    }
+  },
+  {
+    "id": "pt-115",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-116",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-117",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-118",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-119",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-120",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-121",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-122",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-123",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-124",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-125",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-126",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-127",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-128",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-129",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "pt-130",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-101",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-102",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-103",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-104",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-105",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-106",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-107",
+    "veredito": "corrigir",
+    "motivo": "Comentário explica errado o distrator: 7,5 dias resulta de esquecer o aumento do número de agentes (5 × 2 × 6/8 = 7,5), e não das horas diárias (que daria 5 × 2 × 4/6 ≈ 6,67).",
+    "correcao": {
+      "comentario": "Os dias são diretamente proporcionais aos domicílios e inversamente proporcionais aos agentes e às horas diárias: 5 × (480/240) × (4/6) × (6/8) = 5 dias. A alternativa 10 dias considera só o dobro de domicílios, e 7,5 dias esquece o aumento do número de agentes (5 × 2 × 6/8 = 7,5). Dica: pergunte para cada grandeza \"se ela aumenta, preciso de mais ou de menos dias?\"."
+    }
+  },
+  {
+    "id": "mt-108",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-109",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-110",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-111",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-112",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-113",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-114",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-115",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-116",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-117",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-118",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-119",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-120",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-121",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-122",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-123",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-124",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "mt-125",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-101",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-102",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-103",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-104",
+    "veredito": "corrigir",
+    "motivo": "Comentário afirma que Ctrl + B é negrito \"só no Word em inglês\", mas no LibreOffice Writer em português Ctrl + B também aplica negrito; frase ajustada.",
+    "correcao": {
+      "comentario": "No Word em português, Ctrl + N aplica negrito (N de Negrito). Ctrl + B salva o documento, Ctrl + S aplica sublinhado e Ctrl + I aplica itálico. Pegadinha clássica: Ctrl + B é negrito no Word em inglês (Bold) e também no LibreOffice Writer, mesmo em português; no Word em português, Ctrl + B salva."
+    }
+  },
+  {
+    "id": "in-105",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-106",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-107",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-108",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-109",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-110",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-111",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-112",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-113",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-114",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-115",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-116",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-117",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-118",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-119",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-120",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-121",
+    "veredito": "ok",
+    "motivo": ""
+  },
+  {
+    "id": "in-122",
+    "veredito": "ok",
+    "motivo": ""
+  }
+]
