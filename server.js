@@ -44,6 +44,7 @@ loadQuestions();
 const buckets = new Map();
 function rateLimited(key, max, windowMs) {
   const now = Date.now();
+  if (buckets.size > 20000) buckets.clear(); // teto de memória contra IPs inventados
   const hits = (buckets.get(key) || []).filter((t) => now - t < windowMs);
   hits.push(now);
   buckets.set(key, hits);
@@ -55,14 +56,32 @@ setInterval(() => {
 }, 600000).unref();
 
 // ---------- Senhas (scrypt, embutido no Node) ----------
-function hashPassword(senha) {
+// No máximo 4 cálculos de senha ao mesmo tempo (cada um usa ~16 MB e dezenas de ms)
+let scryptRunning = 0;
+const scryptQueue = [];
+function withScryptSlot(fn) {
   return new Promise((resolve, reject) => {
-    const salt = crypto.randomBytes(16);
-    crypto.scrypt(senha, salt, 64, (err, key) => (err ? reject(err) : resolve(`scrypt$${salt.toString('hex')}$${key.toString('hex')}`)));
+    const run = () => {
+      scryptRunning++;
+      fn().then(resolve, reject).finally(() => {
+        scryptRunning--;
+        const next = scryptQueue.shift();
+        if (next) next();
+      });
+    };
+    if (scryptRunning < 4) run();
+    else if (scryptQueue.length < 100) scryptQueue.push(run);
+    else reject(Object.assign(new Error('ocupado'), { status: 503 }));
   });
 }
+function hashPassword(senha) {
+  return withScryptSlot(() => new Promise((resolve, reject) => {
+    const salt = crypto.randomBytes(16);
+    crypto.scrypt(senha, salt, 64, (err, key) => (err ? reject(err) : resolve(`scrypt$${salt.toString('hex')}$${key.toString('hex')}`)));
+  }));
+}
 function verifyPassword(senha, stored) {
-  return new Promise((resolve) => {
+  return withScryptSlot(() => new Promise((resolve) => {
     const [alg, saltHex, hashHex] = String(stored || '').split('$');
     if (alg !== 'scrypt' || !saltHex || !hashHex) return resolve(false);
     crypto.scrypt(senha, Buffer.from(saltHex, 'hex'), 64, (err, key) => {
@@ -70,7 +89,7 @@ function verifyPassword(senha, stored) {
       const expected = Buffer.from(hashHex, 'hex');
       resolve(expected.length === key.length && crypto.timingSafeEqual(expected, key));
     });
-  });
+  }));
 }
 const DUMMY_HASH = 'scrypt$' + '00'.repeat(16) + '$' + '00'.repeat(64);
 
@@ -140,8 +159,13 @@ async function readJson(req, limit) {
 }
 
 function clientIp(req) {
+  // O proxy do Render acrescenta o IP real no FIM do X-Forwarded-For; o começo pode ser inventado pelo cliente.
   const fwd = req.headers['x-forwarded-for'];
-  return (fwd ? String(fwd).split(',')[0] : req.socket.remoteAddress || '').trim();
+  if (fwd) {
+    const parts = String(fwd).split(',').map((x) => x.trim()).filter(Boolean);
+    if (parts.length) return parts[parts.length - 1];
+  }
+  return (req.socket.remoteAddress || '').trim();
 }
 function bearer(req) {
   const m = /^Bearer\s+(.+)$/i.exec(req.headers.authorization || '');
@@ -149,9 +173,15 @@ function bearer(req) {
 }
 
 function serveStatic(req, res, pathname) {
-  const rel = pathname === '/' ? 'index.html' : decodeURIComponent(pathname).replace(/^\/+/, '');
+  let rel;
+  try {
+    rel = pathname === '/' ? 'index.html' : decodeURIComponent(pathname).replace(/^\/+/, '');
+  } catch {
+    res.writeHead(400).end('Endereço inválido');
+    return;
+  }
   const file = path.normalize(path.join(PUBLIC_DIR, rel));
-  if (!file.startsWith(PUBLIC_DIR)) {
+  if (!file.startsWith(PUBLIC_DIR + path.sep)) {
     res.writeHead(403).end('Proibido');
     return;
   }
@@ -214,7 +244,7 @@ async function handleApi(req, res, url) {
   }
 
   if (pathname === '/api/auth/register' && req.method === 'POST') {
-    if (rateLimited('reg:' + ip, 10, 3600000)) return sendJson(res, 429, { erro: 'Muitas contas criadas daqui. Tente mais tarde.' });
+    if (rateLimited('reg:' + ip, 10, 3600000) || rateLimited('reg:global', 300, 3600000)) return sendJson(res, 429, { erro: 'Muitas contas criadas agora. Tente mais tarde.' });
     const data = await readJson(req);
     const nome = cleanNome(data.nome);
     const email = cleanEmail(data.email);
@@ -238,9 +268,16 @@ async function handleApi(req, res, url) {
     const data = await readJson(req);
     const email = cleanEmail(data.email);
     const senha = String(data.senha || '').slice(0, 128);
+    // Limite por e-mail, independente do IP: no máximo 10 senhas erradas a cada 15 minutos
+    const failKey = 'fail:' + email;
+    const fails = (buckets.get(failKey) || []).filter((t) => Date.now() - t < 15 * 60000);
+    if (fails.length >= 10) return sendJson(res, 429, { erro: 'Muitas tentativas nesta conta. Espere 15 minutos.' });
     const user = EMAIL_RE.test(email) ? await db.findUserByEmail(email) : null;
     const ok = await verifyPassword(senha, user ? user.senha_hash : DUMMY_HASH);
-    if (!user || !ok) return sendJson(res, 401, { erro: 'E-mail ou senha incorretos.' });
+    if (!user || !ok) {
+      rateLimited(failKey, 10, 15 * 60000);
+      return sendJson(res, 401, { erro: 'E-mail ou senha incorretos.' });
+    }
     const token = await db.createSession(user.id);
     return sendJson(res, 200, { token, user: publicUser(user), progresso: await db.getProgress(user.id) });
   }
@@ -272,7 +309,7 @@ async function handleApi(req, res, url) {
     if (rateLimited('del:' + ip, 10, 3600000)) return sendJson(res, 429, { erro: 'Muitas tentativas. Tente mais tarde.' });
     const data = await readJson(req);
     const full = await db.findUserByEmail(user.email);
-    if (!full || !(await verifyPassword(String(data.senha || ''), full.senha_hash))) return sendJson(res, 401, { erro: 'Senha incorreta.' });
+    if (!full || !(await verifyPassword(String(data.senha || ''), full.senha_hash))) return sendJson(res, 403, { erro: 'Senha incorreta.' });
     await db.deleteUser(user.id);
     return sendJson(res, 200, { ok: true });
   }
@@ -281,7 +318,14 @@ async function handleApi(req, res, url) {
 }
 
 const server = http.createServer(async (req, res) => {
-  const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+  let url;
+  try {
+    url = new URL(req.url, 'http://localhost'); // o Host do cliente não é usado (e pode vir inválido)
+  } catch {
+    res.writeHead(400).end('Endereço inválido');
+    return;
+  }
+  res.setHeader('Strict-Transport-Security', 'max-age=15552000');
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.setHeader('X-Frame-Options', 'DENY');
@@ -291,10 +335,14 @@ const server = http.createServer(async (req, res) => {
   } catch (err) {
     if (err.status === 400) return sendJson(res, 400, { erro: 'Dados inválidos.' });
     if (err.status === 413) return sendJson(res, 413, { erro: 'Dados grandes demais.' });
+    if (err.status === 503) return sendJson(res, 503, { erro: 'Servidor ocupado. Tente de novo em instantes.' });
     console.error('[passa-ce] erro:', err);
     return sendJson(res, 500, { erro: 'Erro interno. Tente novamente.' });
   }
 });
+
+// Segunda proteção: nenhum erro solto derruba o servidor
+process.on('unhandledRejection', (err) => console.error('[passa-ce] promessa sem tratamento:', err && err.message));
 
 db.init()
   .catch((err) => console.error('[passa-ce] banco indisponível, login desligado:', err.message))

@@ -300,7 +300,8 @@ async function api(path, opts={}){
   if (auth.token) headers.Authorization = 'Bearer '+auth.token;
   const r = await fetch(path, { ...opts, headers });
   const data = await r.json().catch(()=>({}));
-  if (r.status === 401 && auth.token && path !== '/api/auth/login') { setAuth(null,null); }
+  // Só sessão expirada desloga (senha errada ao excluir conta não)
+  if (r.status === 401 && auth.token && (path === '/api/me' || path === '/api/progress')) { setAuth(null,null); }
   if (!r.ok) throw Object.assign(new Error(data.erro || 'Sem conexão. Tente de novo.'), { status:r.status });
   return data;
 }
