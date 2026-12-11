@@ -1,0 +1,59 @@
+{
+ "revisadas": 45,
+ "aprovadas_sem_mudanca": 39,
+ "corrigir": [
+  {
+   "id": "trn-516",
+   "motivo": "Alternativa correta era bem mais longa que as demais (regra 7); tamanhos equilibrados. Conteúdo conferido no art. 148, §§ 2º e 3º, do CTB compilado.",
+   "campos": {
+    "alternativas": [
+     "Joana receberá a CNH, pois só a infração grave ou gravíssima, ou a reincidência em infração média, impede a concessão.",
+     "Joana deverá reiniciar o processo de habilitação, pois qualquer infração cometida no período impede a concessão da CNH.",
+     "Joana terá a Permissão para Dirigir prorrogada automaticamente por mais um ano, para ser submetida a nova avaliação.",
+     "Joana só receberá a CNH após frequentar curso de reciclagem, obrigatório para quem comete infração média no período."
+    ]
+   }
+  },
+  {
+   "id": "trn-518",
+   "motivo": "Alternativa correta era a mais longa e detalhada (regra 7); distratores reescritos com estrutura e tamanho equivalentes. Art. 165 conferido no texto compilado.",
+   "campos": {
+    "alternativas": [
+     "grave, com multa (cinco vezes) e suspensão do direito de dirigir por 6 meses; medidas: recolhimento da habilitação e remoção do veículo.",
+     "gravíssima, com multa (dez vezes) e suspensão do direito de dirigir por 12 meses; medidas: recolhimento da habilitação e retenção do veículo.",
+     "gravíssima, com multa (dez vezes) e cassação imediata da CNH; medidas administrativas: apreensão definitiva do veículo e remoção.",
+     "média, com advertência por escrito se o condutor não tiver outra infração em 12 meses; medida administrativa: retenção do veículo."
+    ],
+    "comentario": "O art. 165 da Lei 9.503/1997 classifica a conduta como gravíssima, com multa (dez vezes) e suspensão do direito de dirigir por 12 meses, além das medidas administrativas de recolhimento do documento de habilitação e retenção do veículo. A cassação, prevista no art. 263, depende de outras hipóteses, como a reincidência no prazo de 12 meses."
+   }
+  },
+  {
+   "id": "trn-512",
+   "motivo": "Comentário descrevia imprecisamente o inciso III do art. 89 (o texto legal é 'as indicações dos sinais sobre as demais normas de trânsito').",
+   "campos": {
+    "comentario": "O art. 89 da Lei 9.503/1997 fixa a ordem de prevalência: as ordens do agente de trânsito sobre as normas de circulação e outros sinais; as indicações do semáforo sobre os demais sinais; e as indicações dos sinais sobre as demais normas de trânsito. Os gestos do agente são uma das espécies de sinais (art. 87, VI)."
+   }
+  },
+  {
+   "id": "trn-502",
+   "motivo": "Comentário dizia 'editar' as normas; o art. 12, I, do CTB diz 'estabelecer as normas regulamentares'. Ajuste de precisão.",
+   "campos": {
+    "comentario": "Conforme o art. 7º, I, da Lei 9.503/1997, o CONTRAN é o coordenador do Sistema e órgão máximo normativo e consultivo; compete-lhe, entre outras atribuições, estabelecer as normas regulamentares do Código e as diretrizes da Política Nacional de Trânsito (art. 12, I). O CETRAN atua no âmbito estadual."
+   }
+  },
+  {
+   "id": "lce-t603",
+   "motivo": "As afirmativas I (instâncias independentes e cominações cumuláveis) e II (legítima defesa e estado de necessidade) reproduziam o mesmo par de itens da questão 29 da prova DETRAN-CE 2017 (UECE-CEV), que também é a prova_ref. Substituídas por outros dispositivos dos arts. 178 e 179, § 6º (conferidos no texto da CGE-CE); gabarito mantido (Apenas I e II).",
+   "campos": {
+    "enunciado": "Acerca da responsabilidade do funcionário na Lei Estadual nº 9.826/1974, analise as afirmativas.\nI. A responsabilidade penal abrange os crimes e contravenções imputados, por lei, ao funcionário, nesta qualidade.\nII. A alienação mental, comprovada através de perícia médica oficial, exclui a responsabilidade administrativa.\nIII. A responsabilidade civil decorre apenas de conduta dolosa que cause prejuízo ao patrimônio do Estado, não alcançando condutas culposas.\nEstá correto o que se afirma em:",
+    "comentario": "A afirmativa I reproduz o art. 178, e a II, o art. 179, § 6º, da Lei 9.826/1974. A III está errada: segundo o art. 177, a responsabilidade civil decorre de conduta comissiva ou omissiva, dolosa ou culposa, que acarrete prejuízo ao patrimônio do Estado, de suas entidades ou de terceiros."
+   }
+  }
+ ],
+ "remover": [
+  {
+   "id": "dcon-t604",
+   "motivo": "A Emenda Constitucional nº 142, de 3/12/2026 (PEC da Segurança Pública), reorganizou o art. 144: criou as polícias municipais com policiamento ostensivo e comunitário (§ 8º-A, formadas pela transformação de cargos das guardas), sujeitou guardas ao controle do MP (§ 8º-B) e mudou o § 2º (PRF). O § 8º não mudou na letra, mas o tema está em plena transição e o distrator sobre policiamento ostensivo municipal ficou confuso e contestável; o comentário também ficou desatualizado. Na dúvida, remover."
+  }
+ ]
+}

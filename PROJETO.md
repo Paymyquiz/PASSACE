@@ -31,8 +31,10 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 5. Estudo solo **sem cronômetro por questão**. Simulado com tempo total (3 min/questão).
 6. Explicar tudo ao dono em português simples.
 
-## Estado atual – v0.6 (10/12/2026)
-- 898 questões: Português 108, Pedagogia 82, Ceará 78, Informática 77, Matemática 71, Direito Constitucional 61, SUS 58, Direito Administrativo 44, ACS/ACE 40, Legislação do Ceará 40, Raciocínio Lógico 40, Legislação de Fortaleza 39, Administração Pública 38, Arquivologia 30, Direitos Humanos 28, Direito Penal 26, Ética 24, Processo Penal 14
+## Estado atual – v0.8 (10/12/2026)
+- **1.068 questões** (v0.8 somou 170 "no molde" de provas oficiais, com `prova_ref` e `cobrado_em`; matérias novas Legislação de Trânsito e Assistência Social (SUAS)).
+- **Catálogo de provas** em `public/provas.json` (34 provas oficiais: 26 UECE-CEV, 7 IMPARH, 1 URCA), só links para sites oficiais + raio-x de assuntos. Aba "Provas anteriores" com busca, filtro por banca, raio-x e "Treinar no molde". **Decisão: não transcrevemos provas reais (direitos das bancas e textos de autores); só link oficial + questões inéditas sobre o que caiu.**
+- Contagem v0.6 –> 898 questões: Português 108, Pedagogia 82, Ceará 78, Informática 77, Matemática 71, Direito Constitucional 61, SUS 58, Direito Administrativo 44, ACS/ACE 40, Legislação do Ceará 40, Raciocínio Lógico 40, Legislação de Fortaleza 39, Administração Pública 38, Arquivologia 30, Direitos Humanos 28, Direito Penal 26, Ética 24, Processo Penal 14
 - 12 bancas (estilo): Consulpam 176, IMPARH 124, FGV 94, UECE-CEV 88, IDECAN 79, FCC 59, IDIB 57, Cebraspe 55, Instituto AOCP 53, IBFC 44, CCV-UFC 35, Instituto Objetiva 34
 - ⚠️ Emendas recentes já consideradas: EC 138/2025 (acumulação de professor), EC 139/2026, EC 140/2026 (ACS/ACE), EC 141/2026 (jornada 40h, em transição – não fazer questão sobre isso até a transição acabar), EC 142/2026. CP/CPP: Leis 15.397/2026, 15.438/2026, 15.358/2026, 15.272/2025 – questões de penal não cobram penas de furto/roubo/estelionato nem arts. 28, 38, 310, 312 do CPP.
 - ⚠️ Legislação de Fortaleza conferida em cópias oficiais atualizadas até 2021 (Estatuto 6.794/1990 e Lei Orgânica); LC 382/2023 (licença-paternidade) não foi lida. Professor precisa conferir antes de vender.
@@ -62,6 +64,7 @@ Uma IA constrói, outra revisa. **Nunca duas IAs editando o mesmo app ao mesmo t
 - A atualização automática do Render não dispara com push no GitHub. Até o dono reconectar o repositório no Render (Settings → Repository, via conta do GitHub), o deploy é disparado manualmente.
 
 ## Histórico
+- **v0.8** – Provas anteriores (34 provas oficiais com raio-x), +170 questões no molde (5 removidas, 11 corrigidas na revisão), Legislação de Trânsito, Assistência Social (SUAS), trilhas Trânsito e Assistência Social. EC 142/2026 mudou o art. 144 (polícias municipais): não fazer questão de guarda municipal × art. 144 sem conferir.
 - **v0.7** – Trilhas por concurso (8 trilhas: PM, Polícia Civil, Professor, Fortaleza, Estado, interior, ACS/ACE, Saúde), Revisão do dia (erros voltam em 1, 3 e 7 dias; campo `rev`), meta diária + sequência 🔥 (campos `dia`, `meta`), simulado da trilha. Tudo sincroniza com a conta.
 - **Provas reais (planejado)**: o dono manda PDF da prova + gabarito definitivo pelo chat; transcrição literal, anuladas marcadas, `origem: prova_oficial`. Consultar advogado sobre direitos das bancas antes de cobrar.
 - **v0.6** – +245 questões revisadas (1 removida, 6 corrigidas); matérias novas: Direito Penal, Processo Penal, Direitos Humanos; comentários de adm-105 e acs-211 atualizados pelas ECs 138/2025 e 140/2026

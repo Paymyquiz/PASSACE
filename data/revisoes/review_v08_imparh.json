@@ -1,0 +1,21 @@
+{
+ "revisadas": 45,
+ "aprovadas_sem_mudanca": 43,
+ "corrigir": [
+  {
+   "id": "imp-505",
+   "motivo": "Comentário diz 'As demais vírgulas', mas no período só há mais uma vírgula (entre 'captada' e 'tratada').",
+   "campos": {
+    "comentario": "\"Antes de ser distribuída\" é oração subordinada adverbial temporal reduzida de infinitivo, anteposta à principal, e por isso vem separada por vírgula. A outra vírgula do período separa os termos coordenados \"captada, tratada e analisada\"."
+   }
+  },
+  {
+   "id": "imp-541",
+   "motivo": "Segunda frase do comentário ('para usos mais duradouros, a lei prevê a concessão e a permissão') não foi confirmada no texto do art. 109 e é imprecisa quanto à permissão (também precária). Comentário reescrito só com o que o § 3º diz.",
+   "campos": {
+    "comentario": "O art. 109, § 3º, da Lei Orgânica de Fortaleza estabelece que a autorização de uso, formalizada por termo administrativo para atividades ou usos específicos e transitórios, terá o prazo máximo de 90 dias."
+   }
+  }
+ ],
+ "remover": []
+}

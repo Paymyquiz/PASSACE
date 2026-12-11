@@ -1,0 +1,2325 @@
+[
+ {
+  "orgao": "Secretaria Municipal dos Direitos Humanos e Desenvolvimento Social (SDHDS) – Fortaleza",
+  "concurso": "Seleção Pública SDHDS Nível Médio – Edital 98/2026",
+  "cargo": "Profissional de Nível Médio (Educador Social)",
+  "ano": 2026,
+  "banca": "IMPARH",
+  "nivel": "medio",
+  "questoes": 30,
+  "prova_url": "https://concursos.fortaleza.ce.gov.br/images/Ed_98_2026_SDHDS%20Médio%20Prova.pdf",
+  "gabarito_url": "https://concursos.fortaleza.ce.gov.br/images/Edital_112_2026_Gabarito_Definitivo_Prova_Objetiva_Selecao_Publica_SDHDS_Medio_Final.pdf",
+  "gabarito_tipo": "definitivo",
+  "pagina_oficial": "https://concursos.fortaleza.ce.gov.br/selecoes/realizados/edital-98-2026-selecao-publica-de-profissionais-de-nivel-medio-para-sdhds.html",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 5,
+     "Figuras de linguagem": 1,
+     "Sintaxe (orações subordinadas, funções sintáticas)": 2,
+     "Coesão/referenciação": 1,
+     "Tempos verbais": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos – Assistência Social",
+    "assuntos": {
+     "SUAS (organização, proteção, unidades, território)": 5,
+     "SCFV": 2,
+     "Atuação do Educador Social": 2,
+     "Rede socioassistencial e intersetorialidade": 3,
+     "Busca ativa e abordagem social": 2,
+     "Direitos humanos e proteção de direitos": 4,
+     "Lei Maria da Penha": 1,
+     "Cadastro Único": 1
+    }
+   }
+  ],
+  "id": "secretaria-municipal-dos-direitos-humanos-e-desenvolvimento-"
+ },
+ {
+  "orgao": "Controladoria e Ouvidoria Geral do Município de Fortaleza (CGM)",
+  "concurso": "Concurso CGM Fortaleza – Edital 168/2024",
+  "cargo": "Auditor de Controle Interno – Área 3 (Direito)",
+  "ano": 2025,
+  "banca": "IMPARH",
+  "nivel": "superior",
+  "questoes": 70,
+  "prova_url": "https://concursos.fortaleza.ce.gov.br/images/Conc%20CGM_Auditor%20ÁREA%203_Direito_Formatada.pdf",
+  "gabarito_url": "https://concursos.fortaleza.ce.gov.br/images/Edital_12_2025_GAB_definitivo_Concurso_CGM_Ed_168_2024.pdf",
+  "gabarito_tipo": "definitivo",
+  "pagina_oficial": "https://concursos.fortaleza.ce.gov.br/selecoes/realizados/edital-n-168-2024-concurso-publico-para-a-controladoria-e-ouvidoria-geral-do-municipio-cgm.html",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 1,
+     "Ortografia e acentuação": 1,
+     "Fonética/ortoepia": 1,
+     "Morfossintaxe": 1,
+     "Pontuação": 1
+    }
+   },
+   {
+    "materia": "Raciocínio Lógico",
+    "assuntos": {
+     "Lógica proposicional": 2,
+     "Conjuntos e contagem": 1,
+     "Sequências numéricas": 1,
+     "Associação lógica": 1
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Internet e navegação": 1,
+     "Segurança da informação": 3,
+     "Computação em nuvem": 1
+    }
+   },
+   {
+    "materia": "Legislação de Fortaleza",
+    "assuntos": {
+     "Plano Diretor": 1,
+     "Código de Ética": 1,
+     "CGM e Ouvidoria": 2,
+     "Estatuto dos Servidores": 1
+    }
+   },
+   {
+    "materia": "Direito Administrativo",
+    "assuntos": {
+     "Agentes públicos e servidores": 4,
+     "Poderes administrativos": 1
+    }
+   },
+   {
+    "materia": "Direito Constitucional",
+    "assuntos": {
+     "Direitos fundamentais e sociais": 3,
+     "Organização do Estado": 2
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Governança e planejamento": 4,
+     "Inovação em políticas públicas": 1
+    }
+   },
+   {
+    "materia": "Auditoria Governamental",
+    "assuntos": {
+     "Normas e procedimentos de auditoria": 2,
+     "Gestão de riscos": 1,
+     "Papéis de trabalho": 1,
+     "Achados de auditoria": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos – Direito",
+    "assuntos": {
+     "Direito Constitucional": 10,
+     "Direito Administrativo": 8,
+     "Processo Civil": 4,
+     "Processo Constitucional": 2,
+     "Direito do Consumidor": 2,
+     "Direito Empresarial": 2,
+     "Direito Civil (obrigações)": 1,
+     "LINDB/Direito Internacional Privado": 1
+    }
+   }
+  ],
+  "id": "controladoria-e-ouvidoria-geral-do-municipio-de-fortaleza-cg"
+ },
+ {
+  "orgao": "Prefeitura Municipal de Brejo Santo",
+  "concurso": "Concurso Prefeitura de Brejo Santo – Edital 01/2025-PMBS",
+  "cargo": "Nível Superior – prova comum com SUS (cargos da saúde, turno tarde)",
+  "ano": 2025,
+  "banca": "URCA-CEV",
+  "nivel": "superior",
+  "questoes": 30,
+  "prova_url": "https://www.urca.br/cev/wp-content/uploads/sites/39/2025/03/NIVEL-SUPERIOR-COMUM-SUS-TARDE-BREJO-SANTO.pdf",
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://www.urca.br/cev/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação e argumentação": 1,
+     "Gênero textual": 1,
+     "Crase": 1,
+     "Regência": 1,
+     "Concordância": 1,
+     "Análise sintática": 1,
+     "Semântica": 1,
+     "Pontuação (vírgula)": 1,
+     "Ortografia e acentuação": 1,
+     "Classes de palavras": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Gerais",
+    "assuntos": {
+     "Política, Estado e cidadania": 6,
+     "Geografia local (clima de Brejo Santo)": 1,
+     "Ética": 1,
+     "Formação socioeconômica do Brasil": 1,
+     "Comunicação e educação": 1
+    }
+   },
+   {
+    "materia": "SUS",
+    "assuntos": {
+     "História da saúde pública": 1,
+     "Lei 8.080/1990": 1,
+     "Lei 8.142/1990 e Conselhos de Saúde": 3,
+     "Atenção Primária/PNAB/e-SUS": 3,
+     "Decreto 7.508/2011": 1,
+     "Política Nacional de Promoção da Saúde": 1
+    }
+   }
+  ],
+  "id": "prefeitura-municipal-de-brejo-santo-2025-nivel-superior-prov"
+ },
+ {
+  "orgao": "Agência de Regulação de Fortaleza (ACFor)",
+  "concurso": "Concurso ACFor – Edital 166/2024",
+  "cargo": "Analista de Regulação – Área 1 (Administração)",
+  "ano": 2024,
+  "banca": "IMPARH",
+  "nivel": "superior",
+  "questoes": 80,
+  "prova_url": "https://concursos.fortaleza.ce.gov.br/images/AcFor_Analista%20de%20Regulação%20Administração.pdf",
+  "gabarito_url": "https://concursos.fortaleza.ce.gov.br/images/Edital_15_2025_gab_def_Concurso_ACFor_Ed_166_2024_Atualizado.pdf",
+  "gabarito_tipo": "definitivo",
+  "pagina_oficial": "https://concursos.fortaleza.ce.gov.br/selecoes/realizados/edital-n-166-2024-concurso-publico-para-a-agencia-de-regulacao-fiscalizacao-e-controle-dos-servicos-publicos-de-saneamento-ambiental-de-fortaleza-acfor.html",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Sintaxe, regência, vozes/tempos verbais, morfologia, fonética e interpretação de texto": 10
+    }
+   },
+   {
+    "materia": "Raciocínio Lógico",
+    "assuntos": {
+     "Lógica proposicional, dedução/ordenação, progressões e falácias": 5
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Protocolos e DNS, buscadores, IoT, phishing, nuvem": 5
+    }
+   },
+   {
+    "materia": "Legislação de Fortaleza",
+    "assuntos": {
+     "Ética na Administração": 2,
+     "Lei da ACFor": 1,
+     "Plano Diretor e participação": 3,
+     "Lei Orgânica": 2,
+     "Estatuto dos Servidores": 2
+    }
+   },
+   {
+    "materia": "Direito Administrativo",
+    "assuntos": {
+     "Poderes administrativos": 4,
+     "Responsabilidade civil do Estado": 1,
+     "Regime e direitos do servidor": 4,
+     "Atos e princípios": 1
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Modelos de gestão": 2,
+     "Indicadores e avaliação": 3,
+     "Responsabilidade do Estado": 1,
+     "Competências": 1,
+     "Parcerias": 1,
+     "Controle": 1,
+     "Finanças públicas/LRF": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos – Administração",
+    "assuntos": {
+     "Teoria geral dos sistemas": 1,
+     "Planejamento e estratégia": 4,
+     "Organização e estrutura": 4,
+     "Desempenho e controle": 3,
+     "Decisão, cultura, motivação e comunicação": 4,
+     "Seleção de pessoal": 1,
+     "Qualidade, projetos e reengenharia": 3,
+     "Estado e reforma da gestão": 3,
+     "Governo eletrônico e accountability": 3,
+     "Orçamento": 2,
+     "Organização da administração pública": 2
+    }
+   }
+  ],
+  "id": "agencia-de-regulacao-de-fortaleza-acfor-2024-analista-de-reg"
+ },
+ {
+  "orgao": "Procuradoria-Geral do Município de Fortaleza (PGM)",
+  "concurso": "Concurso PGM Fortaleza – Edital 165/2024",
+  "cargo": "Analista da Procuradoria-Geral do Município",
+  "ano": 2024,
+  "banca": "IMPARH",
+  "nivel": "superior",
+  "questoes": 100,
+  "prova_url": "https://concursos.fortaleza.ce.gov.br/images/Prova%20Conc%20PGM_Formatada.pdf",
+  "gabarito_url": "https://concursos.fortaleza.ce.gov.br/images/Edital_201_2024_gab_def_Concurso_PGM_Ed_165_2024_Final.pdf",
+  "gabarito_tipo": "definitivo",
+  "pagina_oficial": "https://concursos.fortaleza.ce.gov.br/selecoes/realizados/edital-n-165-2024-concurso-publico-para-a-procuradoria-geral-do-municipio-pgm.html",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto e tipologia": 2,
+     "Acentuação/ortografia (AOLP 1990)": 1,
+     "Referenciação/coesão": 1,
+     "Formação de palavras": 1,
+     "Sintaxe e orações reduzidas": 2,
+     "Concordância": 1,
+     "Regência": 1,
+     "Pontuação": 1
+    }
+   },
+   {
+    "materia": "Raciocínio Lógico",
+    "assuntos": {
+     "Lógica proposicional": 1,
+     "Sequências/progressões": 1,
+     "Raciocínio por eliminação": 1,
+     "Argumentação e falácias": 2
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Navegadores/Internet": 1,
+     "Word (listas, pincel de formatação)": 2,
+     "Windows (compactação, Gerenciador de Tarefas)": 2
+    }
+   },
+   {
+    "materia": "Legislação de Fortaleza",
+    "assuntos": {
+     "Lei Orgânica, Estatuto dos Servidores, Código de Ética, PCCS e Lei Orgânica da PGM": 10
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Noções de Gestão Pública (modelos, políticas públicas, liderança, controle)": 8
+    }
+   },
+   {
+    "materia": "Direito Civil",
+    "assuntos": {
+     "Bens, responsabilidade civil, pessoas jurídicas, prescrição, LINDB, posse": 8
+    }
+   },
+   {
+    "materia": "Direito Processual Civil",
+    "assuntos": {
+     "Princípios, competência, tutelas, partes, litisconsórcio, prazos": 8
+    }
+   },
+   {
+    "materia": "Direito Tributário",
+    "assuntos": {
+     "Reforma tributária/IBS, impostos municipais (IPTU, ITBI), taxas e princípios": 8
+    }
+   },
+   {
+    "materia": "Direito Ambiental e Urbanístico",
+    "assuntos": {
+     "Princípios ambientais, Estatuto da Cidade, plano diretor, parcelamento do solo": 8
+    }
+   },
+   {
+    "materia": "Direito Constitucional",
+    "assuntos": {
+     "Direitos e garantias fundamentais e sociais, competências, organização dos Poderes, funções essenciais à justiça, servidores": 15
+    }
+   },
+   {
+    "materia": "Direito Administrativo",
+    "assuntos": {
+     "Atos, responsabilidade civil do Estado, Lei 14.133/2021, princípios, improbidade, bens públicos, PAD": 15
+    }
+   }
+  ],
+  "id": "procuradoria-geral-do-municipio-de-fortaleza-pgm-2024-analis"
+ },
+ {
+  "orgao": "Autarquia Municipal de Trânsito e Cidadania (AMC) – Fortaleza",
+  "concurso": "Concurso AMC – Edital 172/2023",
+  "cargo": "Agente Municipal de Operação e Fiscalização de Trânsito",
+  "ano": 2023,
+  "banca": "IMPARH",
+  "nivel": "medio",
+  "questoes": 80,
+  "prova_url": "https://concursos.Fortaleza.ce.gov.br/images/4%20AMC_PROVA%20ROSA_Form.pdf",
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://concursos.fortaleza.ce.gov.br/selecoes/realizados/edital-172-2023-concurso-para-a-autarquia-municipal-de-transito-e-cidadania-amc.html",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 2,
+     "Tipologia textual": 1,
+     "Fonologia": 1,
+     "Ortografia (AOLP 1990)": 1,
+     "Pontuação": 1,
+     "Concordância nominal/verbal": 2,
+     "Regência": 2
+    }
+   },
+   {
+    "materia": "Raciocínio Lógico",
+    "assuntos": {
+     "Lógica proposicional e tabela-verdade": 4,
+     "Raciocínio dedutivo/associação lógica": 3,
+     "Raciocínio matemático": 1,
+     "Contagem e conjuntos": 2
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Segurança da informação": 4,
+     "Internet e protocolos": 2,
+     "Redes sociais": 1,
+     "Dispositivos móveis e redes sem fio": 2,
+     "Computação em nuvem": 1
+    }
+   },
+   {
+    "materia": "Direito Administrativo",
+    "assuntos": {
+     "Organização da administração": 2,
+     "Agentes públicos e cargos": 2,
+     "Controle e abuso de poder": 2,
+     "Poderes administrativos": 1,
+     "Responsabilização do servidor": 1
+    }
+   },
+   {
+    "materia": "Direito Constitucional",
+    "assuntos": {
+     "Direitos e garantias fundamentais": 5,
+     "Organização político-administrativa": 1,
+     "Administração pública e jurisprudência do STF": 2
+    }
+   },
+   {
+    "materia": "Direito Penal",
+    "assuntos": {
+     "Crimes contra a administração pública": 3,
+     "Teoria do crime": 2
+    }
+   },
+   {
+    "materia": "Direito Processual Penal",
+    "assuntos": {
+     "Ação penal e extinção da punibilidade": 1,
+     "Prova e cadeia de custódia": 2
+    }
+   },
+   {
+    "materia": "Ética no Serviço Público",
+    "assuntos": {
+     "Código de Ética, Conduta e Integridade de Fortaleza": 5,
+     "Deveres, vedações e infrações éticas": 2,
+     "Ética profissional": 1
+    }
+   },
+   {
+    "materia": "Legislação de Trânsito",
+    "assuntos": {
+     "Veículos e equipamentos": 5,
+     "Circulação, sinalização e preferências": 3,
+     "Infrações, penalidades e fiscalização": 5,
+     "Transporte de passageiros e bicicletas": 3,
+     "Habilitação": 1,
+     "Licenciamento": 1
+    }
+   }
+  ],
+  "id": "autarquia-municipal-de-transito-e-cidadania-amc-fortaleza-20"
+ },
+ {
+  "orgao": "Secretaria Municipal da Educação de Fortaleza (SME)",
+  "concurso": "Concurso Professor de Áreas Específicas – Edital 108/2022",
+  "cargo": "Professor de Áreas Específicas – Matemática",
+  "ano": 2022,
+  "banca": "IMPARH",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://concursos.fortaleza.ce.gov.br/images/Edital_108_2022_-_Matemática_1.pdf",
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://concursos.fortaleza.ce.gov.br/selecoes/realizados/edital-n-108-2022-concurso-publico-para-cargo-efetivo-de-professor-de-areas-especificas-da-rede-municipal-de-ensino-de-fortaleza.html",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação, coesão, reescrita, crase, acentuação/ortografia, tipologia": 10
+    }
+   },
+   {
+    "materia": "Legislação Básica da Educação",
+    "assuntos": {
+     "CF, LDB, ECA, BNCC, FUNDEB, Plano Municipal de Educação": 10
+    }
+   },
+   {
+    "materia": "Conhecimentos Pedagógicos",
+    "assuntos": {
+     "Didática, teorias pedagógicas e curriculares, avaliação, Novo Ensino Médio": 10
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos – Matemática",
+    "assuntos": {
+     "Aritmética e teoria dos números": 6,
+     "Frações, dízimas e números reais": 5,
+     "Sequências e progressões": 4,
+     "Estatística, probabilidade e contagem": 4,
+     "Geometria plana e espacial": 8,
+     "Álgebra, funções e polinômios": 3
+    }
+   }
+  ],
+  "id": "secretaria-municipal-da-educacao-de-fortaleza-sme-2022-profe"
+ },
+ {
+  "orgao": "SEAS-CE",
+  "concurso": "Seleção SEAS 2021",
+  "cargo": "Assistente Social, Psicólogo e Pedagogo",
+  "ano": 2021,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 50,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seas2021asppg1-1-1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seas2021gabofpre-1-1.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/selecao-seas-2021/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 2,
+     "Morfologia (classes de palavras, grau, plural)": 3,
+     "Morfossintaxe e sintaxe": 2,
+     "Semântica e vocabulário": 1,
+     "Formação de palavras": 1,
+     "Acentuação e tonicidade": 1
+    }
+   },
+   {
+    "materia": "Direitos Humanos",
+    "assuntos": {
+     "Declaração Universal dos Direitos Humanos": 4,
+     "Sistema Interamericano de Direitos Humanos": 3,
+     "Conceitos e fundamentos de direitos humanos": 3,
+     "Declaração Americana de Direitos e Deveres do Homem": 2,
+     "Criança e adolescente em tratados internacionais": 2,
+     "Tratados internacionais no ordenamento brasileiro": 1
+    }
+   },
+   {
+    "materia": "Legislação Especial",
+    "assuntos": {
+     "Medidas socioeducativas (ECA/SINASE)": 4,
+     "Direitos da criança e do adolescente (ECA)": 3,
+     "Convivência familiar e família substituta": 2,
+     "Poder familiar": 1,
+     "Conselho Tutelar": 1,
+     "Assistência social (LOAS/BPC)": 2,
+     "SUS": 2
+    }
+   },
+   {
+    "materia": "Regimento Interno das Unidades da SEAS",
+    "assuntos": {
+     "Plano Individual de Atendimento (PIA)": 3,
+     "Disciplina e sanções": 2,
+     "Visitas e convivência familiar": 1,
+     "Medida de convivência protetora": 1,
+     "Medidas socioeducativas": 1,
+     "Atribuições dos servidores": 1,
+     "Segurança e força policial": 1
+    }
+   }
+  ],
+  "id": "seas-ce-2021-assistente-social-psicologo-e-pedagogo"
+ },
+ {
+  "orgao": "SEAS-CE",
+  "concurso": "Seleção SEAS 2021",
+  "cargo": "Socioeducador",
+  "ano": 2021,
+  "banca": "UECE-CEV",
+  "nivel": "medio",
+  "questoes": 50,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads//2022/01/seas2021socioeducadorg1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seas2021gabofpre-1-1.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/selecao-seas-2021/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Gêneros textuais": 1,
+     "Interpretação de texto": 1,
+     "Conectivos e relações de sentido": 1,
+     "Formação de palavras": 1,
+     "Acentuação e tonicidade": 1,
+     "Classes de palavras": 1,
+     "Concordância verbal": 1,
+     "Termos da oração": 2,
+     "Orações subordinadas adverbiais": 1
+    }
+   },
+   {
+    "materia": "Direitos Humanos",
+    "assuntos": {
+     "Fundamentos e características dos direitos humanos": 2,
+     "Contexto histórico e documentos": 1,
+     "Dimensões dos direitos humanos": 1,
+     "Sistema Interamericano de Direitos Humanos": 4,
+     "Direitos em declarações internacionais": 3,
+     "Direitos fundamentais e positivação": 1,
+     "Criança e adolescente em normas internacionais": 3
+    }
+   },
+   {
+    "materia": "Legislação Especial",
+    "assuntos": {
+     "Conceito de criança e adolescente (ECA)": 1,
+     "Direito de filiação": 1,
+     "Família substituta (guarda, tutela, adoção)": 3,
+     "Conselho Tutelar e órgãos de proteção": 2,
+     "Proteção contra violência e medidas de proteção": 2,
+     "Medidas socioeducativas (ECA/SINASE)": 2,
+     "Assistência social": 2,
+     "Saúde": 2
+    }
+   },
+   {
+    "materia": "Regimento Interno das Unidades da SEAS",
+    "assuntos": {
+     "Natureza das medidas e das unidades": 1,
+     "Gestão das unidades": 1,
+     "Equipe operacional": 1,
+     "Visitas e convivência familiar": 1,
+     "Disciplina e sanções": 3,
+     "Atribuições do socioeducador": 1,
+     "Plano Individual de Atendimento (PIA)": 1,
+     "Medida de convivência protetora": 1
+    }
+   }
+  ],
+  "id": "seas-ce-2021-socioeducador"
+ },
+ {
+  "orgao": "Secretaria Municipal da Saúde de Fortaleza (SMS) – SAMU",
+  "concurso": "Seleção Pública SAMU Fortaleza – Edital 28/2021",
+  "cargo": "Motorista Socorrista",
+  "ano": 2021,
+  "banca": "IMPARH",
+  "nivel": "medio",
+  "questoes": 20,
+  "prova_url": "https://concursos.fortaleza.ce.gov.br/images/Ed._28_2021_-_Prova_NM_-_Motorista_Socorrista.pdf",
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://concursos.fortaleza.ce.gov.br/selecoes/realizados.html",
+  "raiox": [
+   {
+    "materia": "Conhecimentos Específicos – Motorista Socorrista",
+    "assuntos": {
+     "Atendimento pré-hospitalar e suporte básico de vida": 4,
+     "Biossegurança e COVID-19": 5,
+     "Urgências psiquiátricas e segurança na abordagem": 3,
+     "Obstetrícia e neonatologia": 3,
+     "Múltiplas vítimas": 1,
+     "Toxicologia": 1,
+     "Condução de ambulância": 1
+    }
+   },
+   {
+    "materia": "SUS",
+    "assuntos": {
+     "Princípios do SUS e Política Nacional de Atenção às Urgências": 2
+    }
+   }
+  ],
+  "id": "secretaria-municipal-da-saude-de-fortaleza-sms-samu-2021-mot"
+ },
+ {
+  "orgao": "Prefeitura de Quixeramobim",
+  "concurso": "Seleção Pública Quixeramobim 2019",
+  "cargo": "Pedagogo (função temporária, códigos 13/14)",
+  "ano": 2019,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/13pedagogog1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/gabofpresupquix.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/selecao-publica-quixeramobim-2019/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 4,
+     "Coesão e relações de sentido": 4,
+     "Morfologia e classes de palavras": 3,
+     "Formação de palavras": 2,
+     "Pontuação e crase": 2
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Hardware": 2,
+     "Planilhas eletrônicas": 2,
+     "Navegadores": 2,
+     "Mídias e extensões de arquivos": 1,
+     "Segurança e Internet": 1,
+     "Sistemas operacionais": 1,
+     "Protocolos de e-mail": 1
+    }
+   },
+   {
+    "materia": "História de Quixeramobim",
+    "assuntos": {
+     "Geografia e dados do município": 5,
+     "Organização administrativa e legislativa municipal": 2,
+     "História regional (Confederação do Equador, Canudos)": 2,
+     "Personalidades": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Gerais",
+    "assuntos": {
+     "Política, Estado e direitos": 3,
+     "Meio ambiente e sustentabilidade": 3,
+     "Geografia do Brasil e do Ceará": 2,
+     "História do Brasil e arte": 2,
+     "Patrimônio cultural": 1,
+     "Tecnologia": 1,
+     "Economia": 1,
+     "Ciência": 1,
+     "Constituição e educação": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Pedagógicos",
+    "assuntos": {
+     "LDB": 2,
+     "Objetivos da Educação Infantil e Ensino Fundamental": 1,
+     "Avaliações externas": 1,
+     "Projeto político-pedagógico": 1,
+     "Manifesto dos Pioneiros (1932)": 1,
+     "BNCC": 1,
+     "Estrutura da educação escolar": 1,
+     "Atribuições do pedagogo": 1,
+     "Financiamento (Fundef/Fundeb)": 1
+    }
+   }
+  ],
+  "id": "prefeitura-de-quixeramobim-2019-pedagogo-funcao-temporaria-c"
+ },
+ {
+  "orgao": "Prefeitura de Quixeramobim",
+  "concurso": "Seleção Pública Quixeramobim 2019",
+  "cargo": "Enfermeiro (função temporária, código 5)",
+  "ano": 2019,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/5enfermeirog1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/gabofpresupquix.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/selecao-publica-quixeramobim-2019/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 4,
+     "Coesão e sentido": 4,
+     "Classes e funções gramaticais": 2,
+     "Pontuação": 1,
+     "Morfologia e formação de palavras": 3,
+     "Crase": 1
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Hardware": 2,
+     "Planilhas eletrônicas": 2,
+     "Mídias e extensões de arquivos": 1,
+     "Navegadores": 2,
+     "Sistemas operacionais": 1,
+     "Segurança e Internet": 1,
+     "Protocolos de e-mail": 1
+    }
+   },
+   {
+    "materia": "História de Quixeramobim",
+    "assuntos": {
+     "Organização administrativa e legislativa municipal": 3,
+     "Distritos e aspectos do município": 2,
+     "Aspectos gerais e personalidades": 3,
+     "História regional (Confederação do Equador, Canudos)": 2
+    }
+   },
+   {
+    "materia": "Conhecimentos Gerais",
+    "assuntos": {
+     "Cultura e artes": 2,
+     "Geografia do Brasil e do Ceará": 2,
+     "Meio ambiente e sustentabilidade": 3,
+     "História do Ceará": 1,
+     "Tecnologia": 1,
+     "Economia": 1,
+     "Política, Estado e direitos": 4,
+     "Ciência": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Enfermagem",
+    "assuntos": {
+     "Processo de enfermagem": 1,
+     "Cardiologia": 1,
+     "Obstetrícia": 2,
+     "Ética profissional (COFEN)": 1,
+     "Diabetes e insulinoterapia": 1,
+     "Administração de medicamentos": 1,
+     "SUS": 1,
+     "Hanseníase": 1,
+     "Lesão por pressão": 1
+    }
+   }
+  ],
+  "id": "prefeitura-de-quixeramobim-2019-enfermeiro-funcao-temporaria"
+ },
+ {
+  "orgao": "Prefeitura de Sobral",
+  "concurso": "Concurso Sobral 2019",
+  "cargo": "Analista de Gestão - Serviço Social (código 04)",
+  "ano": 2019,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/sobral2019c04servsocialg1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/sobral2019gabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-sobral-2019/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto (gênero, tipologia)": 2,
+     "Coesão textual": 1,
+     "Modo e tempo verbal": 1,
+     "Semântica": 1,
+     "Colocação pronominal e concordância": 2,
+     "Uso do hífen": 1,
+     "Morfologia (numerais, formação de palavras)": 2
+    }
+   },
+   {
+    "materia": "Conhecimentos Gerais",
+    "assuntos": {
+     "Educação (IDEB, Sobral/Ceará)": 1,
+     "Gestão pública e serviços públicos": 2,
+     "Saúde pública (vacinação)": 1,
+     "Cultura e patrimônio de Sobral": 2,
+     "Geografia e meio ambiente": 2,
+     "Atualidades (OCDE)": 1,
+     "Ética no serviço público (art. 37 CF)": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Serviço Social",
+    "assuntos": {
+     "ECA": 4,
+     "Estatuto do Idoso": 3,
+     "Estatuto da Pessoa com Deficiência": 2,
+     "Estatuto da Juventude": 2,
+     "Lei Maria da Penha": 2,
+     "LOAS, SUAS e BPC": 4,
+     "Ética profissional e Lei 8.662/1993": 5,
+     "Saneamento básico": 3,
+     "SUS": 2,
+     "Mediação de conflitos": 2,
+     "Metodologia de pesquisa": 4,
+     "Fundamentos das políticas sociais": 3,
+     "Movimentos sociais": 2,
+     "Inclusão e combate à discriminação": 1,
+     "Planejamento (plano, programa, projeto)": 1
+    }
+   }
+  ],
+  "id": "prefeitura-de-sobral-2019-analista-de-gestao-servico-social-"
+ },
+ {
+  "orgao": "Prefeitura de Sobral",
+  "concurso": "Concurso Sobral 2019",
+  "cargo": "Analista de Gestão - Contabilidade (código 01)",
+  "ano": 2019,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/sobral2019c01contabilidadeg1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/sobral2019gabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-sobral-2019/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 3,
+     "Coesão textual": 1,
+     "Semântica": 1,
+     "Morfossintaxe (colocação, concordância, classes, formação)": 4,
+     "Uso do hífen": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Gerais",
+    "assuntos": {
+     "Sobral e Ceará (educação, cultura, patrimônio, energia)": 4,
+     "Gestão pública e governança": 3,
+     "Saúde pública": 1,
+     "Meio ambiente": 1,
+     "Atualidades e organismos internacionais": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Contabilidade",
+    "assuntos": {
+     "Contabilidade geral": 5,
+     "Lançamentos contábeis": 4,
+     "Contabilidade societária (Lei 6.404 e CPC)": 7,
+     "Orçamento público": 4,
+     "Receitas e despesas públicas": 4,
+     "Demonstrações contábeis públicas (PCASP, RGF)": 9,
+     "Finanças públicas e direito tributário (CF e CTN)": 7
+    }
+   }
+  ],
+  "id": "prefeitura-de-sobral-2019-analista-de-gestao-contabilidade-c"
+ },
+ {
+  "orgao": "Câmara Municipal de Itarema",
+  "concurso": "Concurso Câmara Municipal de Itarema",
+  "cargo": "Cargos de Nível Médio (prova única)",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "medio",
+  "questoes": 30,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/cmimediog1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/cmigabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-camara-municipal-de-itarema/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Gêneros textuais e interpretação": 2,
+     "Relações de sentido e conectivos": 2,
+     "Classes e estrutura de palavras": 3,
+     "Acentuação gráfica": 1,
+     "Sintaxe (função sintática, período composto)": 2
+    }
+   },
+   {
+    "materia": "Matemática",
+    "assuntos": {
+     "Operações e expressões numéricas": 1,
+     "MDC/MMC e divisão": 2,
+     "Equação do 2º grau": 1,
+     "Geometria plana e espacial": 2,
+     "Juros simples e porcentagem": 2,
+     "Frações": 1,
+     "Sequências e contagem": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Gerais",
+    "assuntos": {
+     "Geografia do Ceará e transportes": 2,
+     "Economia do Ceará": 1,
+     "Direitos Humanos": 1,
+     "Constituição e educação": 1,
+     "Saúde (Aids)": 1,
+     "Cultura": 1,
+     "Segurança pública": 1,
+     "Meio ambiente": 1,
+     "Blocos econômicos": 1
+    }
+   }
+  ],
+  "id": "camara-municipal-de-itarema-2018-cargos-de-nivel-medio-prova"
+ },
+ {
+  "orgao": "FUNCEME",
+  "concurso": "Concurso FUNCEME 2018",
+  "cargo": "Pesquisador - Meteorologia Operacional",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 40,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/01funcemegab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/funcemegabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-funceme-2018/",
+  "raiox": [
+   {
+    "materia": "Conhecimentos Específicos",
+    "assuntos": {
+     "Dinâmica atmosférica": 9,
+     "Sistemas sinóticos e tropicais (ZCIT, ZCAS, ciclones, vórtices)": 7,
+     "Variabilidade climática, previsibilidade e clima regional (ENOS, Dipolo do Atlântico)": 7,
+     "Termodinâmica e estabilidade atmosférica": 4,
+     "Sistemas de mesoescala e precipitação": 4,
+     "Radiação e balanço de energia": 3,
+     "Estatística aplicada à climatologia": 2,
+     "Estrutura e composição da atmosfera": 2,
+     "Massas de ar": 1,
+     "Circulação local": 1
+    }
+   }
+  ],
+  "id": "funceme-2018-pesquisador-meteorologia-operacional"
+ },
+ {
+  "orgao": "FUNCEME",
+  "concurso": "Concurso FUNCEME 2018",
+  "cargo": "Pesquisador - Monitoramento: Satélites",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 40,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/05funcemegab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/funcemegabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-funceme-2018/",
+  "raiox": [
+   {
+    "materia": "Conhecimentos Específicos",
+    "assuntos": {
+     "Física da radiação e leis fundamentais": 6,
+     "Espectro eletromagnético e composição atmosférica": 2,
+     "Órbitas, plataformas e sensores": 6,
+     "Sondagem atmosférica e perfis verticais": 4,
+     "Nuvens e sistemas convectivos": 8,
+     "Canais IR/visível e produtos de imagem": 4,
+     "Ventos derivados de satélite": 3,
+     "Sensoriamento por micro-ondas e precipitação": 6,
+     "Índices de vegetação (NDVI)": 1
+    }
+   }
+  ],
+  "id": "funceme-2018-pesquisador-monitoramento-satelites"
+ },
+ {
+  "orgao": "FUNCEME",
+  "concurso": "Concurso FUNCEME 2018",
+  "cargo": "Pesquisador - Recursos Hídricos (Hidrologia Operacional e Experimental)",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 40,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/10funcemegab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/funcemegabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-funceme-2018/",
+  "raiox": [
+   {
+    "materia": "Conhecimentos Específicos",
+    "assuntos": {
+     "Instrumentação hidrometeorológica": 4,
+     "Medição de vazões": 3,
+     "Meteorologia e climatologia": 4,
+     "Consistência e preenchimento de dados": 2,
+     "Balanço hídrico e evapotranspiração": 4,
+     "Hidrologia de bacias e hidrogramas": 3,
+     "Estatística hidrológica e períodos de retorno": 2,
+     "Chuvas intensas e dimensionamento hidrológico": 2,
+     "Modelagem chuva-deflúvio": 3,
+     "Infiltração": 1,
+     "Hidrogeologia": 1,
+     "Reservatórios e propagação de cheias": 4,
+     "Hidráulica de propagação de cheias": 1,
+     "Sedimentos e geomorfologia fluvial": 2,
+     "Qualidade da água e lagos": 4
+    }
+   }
+  ],
+  "id": "funceme-2018-pesquisador-recursos-hidricos-hidrologia-operac"
+ },
+ {
+  "orgao": "Prefeitura de Sobral",
+  "concurso": "Concurso Sobral 2018",
+  "cargo": "Enfermeiro",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/sobralenfermeirog1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/sobralgabofpresab.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-sobral-2018/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto e gênero": 2,
+     "Coesão e coerência (conectivos, referência)": 3,
+     "Semântica": 2,
+     "Morfologia (grau, formação de palavras)": 2,
+     "Emprego do pronome se": 1
+    }
+   },
+   {
+    "materia": "História de Sobral",
+    "assuntos": {
+     "Geografia municipal": 1,
+     "História institucional/educacional": 1,
+     "História da ciência local": 1,
+     "História política": 1,
+     "História religiosa": 1
+    }
+   },
+   {
+    "materia": "SUS",
+    "assuntos": {
+     "Atenção Básica e Estratégia Saúde da Família": 2,
+     "Legislação e princípios do SUS": 2,
+     "Organização e gestão do SUS": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Enfermagem",
+    "assuntos": {
+     "Legislação e ética profissional": 3,
+     "Sistematização da assistência de enfermagem": 2,
+     "Política de Atenção Básica": 2,
+     "Saúde da criança": 5,
+     "Saúde da mulher, pré-natal e parto": 6,
+     "Imunização": 3,
+     "Doenças crônicas (HAS, DM)": 4,
+     "Doenças transmissíveis e vigilância epidemiológica": 5,
+     "Urgência e emergência": 1,
+     "Saúde do idoso": 1,
+     "Procedimentos de enfermagem": 8
+    }
+   }
+  ],
+  "id": "prefeitura-de-sobral-2018-enfermeiro"
+ },
+ {
+  "orgao": "Prefeitura de Sobral",
+  "concurso": "Concurso Sobral 2018",
+  "cargo": "Analista de Políticas Públicas Sociais - Assistência Social",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/sobralassistenciasocialg1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/sobralgabofpredom.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-sobral-2018/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 3,
+     "Pronomes": 1,
+     "Acentuação gráfica": 1,
+     "Preposição": 1,
+     "Verbos: flexão e concordância": 2,
+     "Formação de palavras": 1,
+     "Conjunção integrante": 1
+    }
+   },
+   {
+    "materia": "História de Sobral",
+    "assuntos": {
+     "Memória e patrimônio cultural": 2,
+     "Igreja Católica e personalidades locais": 2,
+     "Saúde pública e governos": 1
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Internet e navegação": 2,
+     "Segurança e malware": 1,
+     "Hardware": 1,
+     "Planilhas eletrônicas": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Serviço Social",
+    "assuntos": {
+     "Fundamentos das políticas sociais e do Serviço Social": 9,
+     "Política de assistência social e SUAS": 9,
+     "Ética profissional": 5,
+     "Seguridade e proteção social": 4,
+     "Pesquisa social": 3,
+     "Legislação de grupos específicos (ECA, SINASE, Maria da Penha, Idoso, PcD, Juventude)": 7,
+     "Movimentos sociais e participação": 1,
+     "Questão urbana": 1,
+     "Educação e gestão democrática": 1
+    }
+   }
+  ],
+  "id": "prefeitura-de-sobral-2018-analista-de-politicas-publicas-soc"
+ },
+ {
+  "orgao": "SECULT-CE",
+  "concurso": "Concurso Secult 2018",
+  "cargo": "Analista de Cultura",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/secultcod1g1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/secultgabofpre..pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-secult-2018/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 2,
+     "Tipologia textual": 1,
+     "Argumentação e modalização": 1,
+     "Concordância verbal": 1,
+     "Pronome relativo (função sintática)": 1,
+     "Plural de substantivos": 1,
+     "Relações semânticas entre orações": 1,
+     "Significação de palavras": 1,
+     "Formação de palavras (sufixos)": 1
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Servidores públicos (regime jurídico, estabilidade, aposentadoria)": 3,
+     "Licitações e parcerias": 2,
+     "Gestão de projetos e programas": 1,
+     "Improbidade administrativa": 1,
+     "Estrutura administrativa do Executivo": 1,
+     "Poder de polícia": 1,
+     "Responsabilidade civil do Estado": 1
+    }
+   },
+   {
+    "materia": "Políticas Culturais",
+    "assuntos": {
+     "PRONAC e Lei Rouanet": 2,
+     "Gestão e planejamento cultural": 1,
+     "Direitos culturais na Constituição": 1,
+     "Cultura e desenvolvimento": 1,
+     "Editais e prestação de contas": 1,
+     "Dimensões da cultura": 1,
+     "História do Ministério da Cultura": 1,
+     "Sistema Nacional de Cultura": 1,
+     "Plano Estadual de Cultura do Ceará": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos",
+    "assuntos": {
+     "Gestões da Secult-CE e história estadual": 3,
+     "Competências da Secult-CE e política cultural do Ceará": 2,
+     "História e formação do Nordeste e do Ceará": 2,
+     "Plano Nacional de Cultura": 2,
+     "Conferências e institucionalização do SNC": 2,
+     "Mercado cultural e patrocínio": 2,
+     "Avaliação e prestação de contas": 2,
+     "História das políticas culturais no Brasil": 1,
+     "Gestão do Ministério da Cultura (Gilberto Gil)": 1,
+     "Economia criativa": 1,
+     "Plano Nacional do Livro e Leitura": 1,
+     "Plano Estadual de Cultura do Ceará": 1,
+     "Programa Cultura Viva": 1,
+     "Direitos culturais": 1,
+     "Fomento às artes": 1,
+     "Sistema Estadual de Cultura": 1,
+     "Elaboração de projetos culturais": 1,
+     "História política do Brasil": 1,
+     "Acessibilidade e inclusão cultural": 1,
+     "Porto Iracema das Artes": 1,
+     "Transversalidade da cultura": 1,
+     "Participação social e conselhos": 1
+    }
+   }
+  ],
+  "id": "secult-ce-2018-analista-de-cultura"
+ },
+ {
+  "orgao": "SECULT-CE",
+  "concurso": "Concurso Secult 2018",
+  "cargo": "Sociólogo",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/secultcod19g1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/secultgabofpre..pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-secult-2018/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 2,
+     "Tipologia textual": 1,
+     "Argumentação e modalização": 1,
+     "Concordância verbal": 1,
+     "Pronome relativo (função sintática)": 1,
+     "Plural de substantivos": 1,
+     "Relações semânticas entre orações": 1,
+     "Significação de palavras": 1,
+     "Formação de palavras (sufixos)": 1
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Parcerias e gestão de projetos": 2,
+     "Licitações": 1,
+     "Improbidade administrativa": 1,
+     "Regime jurídico dos servidores": 2,
+     "Aposentadoria": 1,
+     "Administração direta e indireta": 1,
+     "Poder de polícia": 1,
+     "Responsabilidade civil do Estado": 1
+    }
+   },
+   {
+    "materia": "Políticas Culturais",
+    "assuntos": {
+     "Leis de incentivo à cultura (PRONAC)": 2,
+     "Gestão e planejamento cultural": 2,
+     "Direitos culturais e Constituição": 1,
+     "Cultura e desenvolvimento": 1,
+     "Dimensões da cultura": 1,
+     "História das políticas culturais no Brasil": 1,
+     "Sistema Nacional de Cultura": 1,
+     "Plano Estadual de Cultura do Ceará": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos",
+    "assuntos": {
+     "Teoria sociológica": 1,
+     "Pensamento social brasileiro": 2,
+     "Antropologia da cultura": 1,
+     "Identidade cultural cearense": 1,
+     "Sociologia da arte": 1,
+     "Formação social e política do Brasil": 2,
+     "Formação social e política do Ceará": 2,
+     "Juventude e arte urbana": 1,
+     "Espaço urbano e patrimônio": 1,
+     "Cultura e desenvolvimento": 2,
+     "Capital cultural (Bourdieu)": 1,
+     "Planejamento e gestão cultural": 2,
+     "Direitos culturais": 1,
+     "Transversalidade da cultura": 1,
+     "História das políticas culturais no Brasil": 1,
+     "Programa Cultura Viva": 1,
+     "Movimentos culturais emergentes": 1,
+     "Políticas culturais no Ceará": 1,
+     "Plano Nacional de Cultura (incl. metas)": 4,
+     "Avaliação de políticas culturais": 1,
+     "Plano Estadual de Cultura do Ceará": 2
+    }
+   }
+  ],
+  "id": "secult-ce-2018-sociologo"
+ },
+ {
+  "orgao": "SEDUC-CE",
+  "concurso": "Concurso para Professor da SEDUC 2018",
+  "cargo": "Professor Nível A - Língua Portuguesa (código 11)",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 80,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seduccod11gab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seducgabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-para-professor-da-seduc-2018/",
+  "raiox": [
+   {
+    "materia": "Conhecimentos Pedagógicos",
+    "assuntos": {
+     "Função social da escola": 1,
+     "Inteligências múltiplas (Gardner)": 1,
+     "Currículo: teorias e componentes": 2,
+     "Protagonismo juvenil e cidadania": 1,
+     "Projeto Político-Pedagógico (PPP)": 1,
+     "Avaliação institucional": 1,
+     "Ensino médio integrado": 1
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Provimento de cargos efetivos": 1,
+     "Carreira e grupo ocupacional (Grupo MAG)": 1,
+     "Promoção/progressão funcional": 1,
+     "Remuneração do professor (Grupo MAG)": 1,
+     "Legislação educacional (LDB)": 2
+    }
+   },
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 1,
+     "Tipologia textual": 1,
+     "Semântica (sentido figurado)": 1,
+     "Funções sintáticas": 3,
+     "Acentuação gráfica": 1,
+     "Coesão e referenciação pronominal": 1
+    }
+   },
+   {
+    "materia": "Leitura e Interpretação de Dados e Indicadores Educacionais",
+    "assuntos": {
+     "SPAECE": 2,
+     "ENEM": 1,
+     "IDEB": 2,
+     "PISA": 1,
+     "Taxas de escolarização": 1,
+     "Distorção idade-série": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Língua Portuguesa",
+    "assuntos": {
+     "Coesão e coerência": 1,
+     "Leitura, texto e hipertexto": 2,
+     "TICs no ensino": 1,
+     "Variação linguística": 1,
+     "Gêneros e tipos textuais": 3,
+     "Referenciação e reiteração": 2,
+     "Ensino e pluralidade cultural": 1,
+     "Organização de parágrafos": 6,
+     "Competências e habilidades (PCN Ensino Médio)": 2,
+     "Linguagem literária x não literária": 1,
+     "Ordem dos termos, colocação pronominal e pronome se": 3,
+     "Literatura: periodização": 1,
+     "Barroco": 3,
+     "Arcadismo": 3,
+     "Romantismo": 4,
+     "Realismo e Naturalismo": 3,
+     "Parnasianismo e Simbolismo": 3,
+     "Pré-Modernismo": 2,
+     "Modernismo": 5,
+     "Pós-modernismo": 1,
+     "Questões étnico-raciais e o índio na literatura": 2
+    }
+   }
+  ],
+  "id": "seduc-ce-2018-professor-nivel-a-lingua-portuguesa-codigo-11"
+ },
+ {
+  "orgao": "SEDUC-CE",
+  "concurso": "Concurso para Professor da SEDUC 2018",
+  "cargo": "Professor Nível A - Matemática (código 12)",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 80,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seduccod12gab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seducgabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-para-professor-da-seduc-2018/",
+  "raiox": [
+   {
+    "materia": "Conhecimentos Pedagógicos",
+    "assuntos": {
+     "Função social da escola": 1,
+     "Inteligências múltiplas (Gardner)": 1,
+     "Currículo: teorias e componentes": 2,
+     "Protagonismo juvenil e cidadania": 1,
+     "Projeto Político-Pedagógico (PPP)": 1,
+     "Avaliação institucional": 1,
+     "Ensino médio integrado": 1
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Provimento de cargos efetivos": 1,
+     "Carreira e grupo ocupacional (Grupo MAG)": 1,
+     "Promoção/progressão funcional": 1,
+     "Remuneração do professor (Grupo MAG)": 1,
+     "Legislação educacional (LDB)": 2
+    }
+   },
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 1,
+     "Tipologia textual": 1,
+     "Semântica (sentido figurado)": 1,
+     "Funções sintáticas": 3,
+     "Acentuação gráfica": 1,
+     "Coesão e referenciação pronominal": 1
+    }
+   },
+   {
+    "materia": "Leitura e Interpretação de Dados e Indicadores Educacionais",
+    "assuntos": {
+     "SPAECE": 2,
+     "ENEM": 1,
+     "IDEB": 2,
+     "PISA": 1,
+     "Taxas de escolarização": 1,
+     "Distorção idade-série": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Matemática",
+    "assuntos": {
+     "Números reais, sequências, progressões e logaritmos": 7,
+     "Funções e trigonometria": 6,
+     "Cálculo (derivadas e integrais)": 2,
+     "Números complexos": 1,
+     "Binômio de Newton e somatórios": 2,
+     "Análise combinatória e probabilidade": 3,
+     "Estatística": 3,
+     "Geometria plana e espacial": 9,
+     "Geometria analítica": 8,
+     "Matrizes, determinantes e sistemas lineares": 4,
+     "Didática da matemática (BNCC, resolução de problemas)": 5
+    }
+   }
+  ],
+  "id": "seduc-ce-2018-professor-nivel-a-matematica-codigo-12"
+ },
+ {
+  "orgao": "SEDUC-CE",
+  "concurso": "Concurso para Professor da SEDUC 2018",
+  "cargo": "Professor Nível A - Educação Física (código 03)",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 80,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seduccod03gab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seducgabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-para-professor-da-seduc-2018/",
+  "raiox": [
+   {
+    "materia": "Conhecimentos Pedagógicos",
+    "assuntos": {
+     "Função social da escola": 1,
+     "Inteligências múltiplas (Gardner)": 1,
+     "Currículo: teorias e componentes": 2,
+     "Protagonismo juvenil e cidadania": 1,
+     "Projeto Político-Pedagógico (PPP)": 1,
+     "Avaliação institucional": 1,
+     "Ensino médio integrado": 1
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Provimento de cargos efetivos": 1,
+     "Carreira e grupo ocupacional (Grupo MAG)": 1,
+     "Promoção/progressão funcional": 1,
+     "Remuneração do professor (Grupo MAG)": 1,
+     "Legislação educacional (LDB)": 2
+    }
+   },
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 1,
+     "Tipologia textual": 1,
+     "Semântica (sentido figurado)": 1,
+     "Funções sintáticas": 3,
+     "Acentuação gráfica": 1,
+     "Coesão e referenciação pronominal": 1
+    }
+   },
+   {
+    "materia": "Leitura e Interpretação de Dados e Indicadores Educacionais",
+    "assuntos": {
+     "SPAECE": 2,
+     "ENEM": 1,
+     "IDEB": 2,
+     "PISA": 1,
+     "Taxas de escolarização": 1,
+     "Distorção idade-série": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Educação Física",
+    "assuntos": {
+     "História e tendências pedagógicas da EF": 7,
+     "Documentos orientadores (PCN, Coletivo de Autores)": 4,
+     "Psicomotricidade": 2,
+     "Aptidão física e treinamento": 5,
+     "Crescimento e desenvolvimento": 2,
+     "Desenvolvimento motor (Gallahue)": 2,
+     "Aprendizagem motora": 4,
+     "Esportes": 9,
+     "Ginástica": 2,
+     "Lutas e capoeira": 2,
+     "Dança": 1,
+     "Jogos e brincadeiras": 3,
+     "Avaliação em EF": 3,
+     "Educação olímpica": 1,
+     "Educação inclusiva": 1,
+     "Temas contemporâneos (anabolizantes, mídia)": 2
+    }
+   }
+  ],
+  "id": "seduc-ce-2018-professor-nivel-a-educacao-fisica-codigo-03"
+ },
+ {
+  "orgao": "SEDUC-CE",
+  "concurso": "Concurso para Professor da SEDUC 2018",
+  "cargo": "Professor Nível A - Língua Inglesa (código 10)",
+  "ano": 2018,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 80,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seduccod10gab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/seducgabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-para-professor-da-seduc-2018/",
+  "raiox": [
+   {
+    "materia": "Conhecimentos Pedagógicos",
+    "assuntos": {
+     "Função social da escola": 1,
+     "Inteligências múltiplas (Gardner)": 1,
+     "Currículo: teorias e componentes": 2,
+     "Protagonismo juvenil e cidadania": 1,
+     "Projeto Político-Pedagógico (PPP)": 1,
+     "Avaliação institucional": 1,
+     "Ensino médio integrado": 1
+    }
+   },
+   {
+    "materia": "Administração Pública",
+    "assuntos": {
+     "Provimento de cargos efetivos": 1,
+     "Carreira e grupo ocupacional (Grupo MAG)": 1,
+     "Promoção/progressão funcional": 1,
+     "Remuneração do professor (Grupo MAG)": 1,
+     "Legislação educacional (LDB)": 2
+    }
+   },
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 1,
+     "Tipologia textual": 1,
+     "Semântica (sentido figurado)": 1,
+     "Funções sintáticas": 3,
+     "Acentuação gráfica": 1,
+     "Coesão e referenciação pronominal": 1
+    }
+   },
+   {
+    "materia": "Leitura e Interpretação de Dados e Indicadores Educacionais",
+    "assuntos": {
+     "SPAECE": 2,
+     "ENEM": 1,
+     "IDEB": 2,
+     "PISA": 1,
+     "Taxas de escolarização": 1,
+     "Distorção idade-série": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos - Língua Inglesa",
+    "assuntos": {
+     "Gramática e vocabulário (cloze, conectivos, modais, tempos verbais, formação de palavras)": 26,
+     "Compreensão e coerência textual": 24
+    }
+   }
+  ],
+  "id": "seduc-ce-2018-professor-nivel-a-lingua-inglesa-codigo-10"
+ },
+ {
+  "orgao": "DETRAN-CE",
+  "concurso": "Concurso DETRAN 2017",
+  "cargo": "Agente de Trânsito e Transportes",
+  "ano": 2017,
+  "banca": "UECE-CEV",
+  "nivel": "medio",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/agentetransitotransportesg1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/agentetransitotransportesgabofpre.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-detran-2017/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 4,
+     "Vocabulário/parônimos": 1,
+     "Coesão e conectivos": 3,
+     "Pronomes relativos": 1,
+     "Pontuação": 1
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Hardware": 1,
+     "Editores de texto": 1,
+     "Planilhas eletrônicas": 1,
+     "Redes": 3,
+     "Tipos de arquivo": 1,
+     "Segurança da informação": 2,
+     "Pesquisa na internet": 1
+    }
+   },
+   {
+    "materia": "Ética no Serviço Público",
+    "assuntos": {
+     "Princípios de conduta ética": 3,
+     "Direitos do agente público": 2
+    }
+   },
+   {
+    "materia": "Legislação do Ceará",
+    "assuntos": {
+     "Estatuto do servidor: penalidades disciplinares": 1,
+     "Estatuto do servidor: deveres e ordens hierárquicas": 1,
+     "Estatuto do servidor: licenças": 1,
+     "Estatuto do servidor: responsabilidade disciplinar": 1,
+     "Estatuto do servidor: processo administrativo": 1
+    }
+   },
+   {
+    "materia": "Legislação de Trânsito",
+    "assuntos": {
+     "Normas gerais de circulação": 4,
+     "Infrações e penalidades": 8,
+     "Recursos e JARI": 2,
+     "Habilitação": 3,
+     "Sinalização e velocidade": 2,
+     "Resoluções do CONTRAN": 6,
+     "Remoção, custódia e leilão": 2,
+     "Fiscalização eletrônica e notificação": 2,
+     "Transporte intermunicipal": 1
+    }
+   }
+  ],
+  "id": "detran-ce-2017-agente-de-transito-e-transportes"
+ },
+ {
+  "orgao": "METROFOR",
+  "concurso": "Seleção METROFOR 2016",
+  "cargo": "Assistente Condutor / Controlador de Movimento / Operacional / Auxiliar Operacional / Técnico em Segurança do Trabalho (prova comum)",
+  "ano": 2016,
+  "banca": "UECE-CEV",
+  "nivel": "medio",
+  "questoes": 50,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/metroforgab1.pdf",
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://www.cev.uece.br/download/selecao-metrofor-2016/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação, gêneros e tipologia textual": 3,
+     "Sentido e figuras de linguagem": 2,
+     "Variação linguística": 1,
+     "Semântica (substituição lexical)": 1,
+     "Coesão (conjunções)": 2,
+     "Pronomes (colocação e tratamento)": 2,
+     "Termos da oração": 1,
+     "Regência verbal": 1,
+     "Crase": 1,
+     "Classes de palavras": 1,
+     "Pontuação": 1,
+     "Verbos (imperativo)": 2,
+     "Formação de palavras": 1,
+     "Acentuação gráfica": 1
+    }
+   },
+   {
+    "materia": "Matemática",
+    "assuntos": {
+     "Geometria plana": 6,
+     "Aritmética básica (operações, porcentagem, raízes)": 3,
+     "Conjuntos numéricos": 1,
+     "Divisibilidade e números primos": 1,
+     "Expressões algébricas": 1,
+     "Trigonometria": 1,
+     "Equação do 2º grau": 1,
+     "Sistemas lineares": 1,
+     "Regra de três": 1,
+     "Análise combinatória": 1,
+     "Sequências numéricas": 1,
+     "Raciocínio lógico": 1,
+     "Geometria espacial": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Gerais",
+    "assuntos": {
+     "Atualidades: política nacional": 3,
+     "Atualidades: política internacional": 3,
+     "Políticas sociais": 1,
+     "Direitos humanos": 1,
+     "Meio ambiente e mobilidade urbana": 1,
+     "Economia e globalização": 1
+    }
+   }
+  ],
+  "id": "metrofor-2016-assistente-condutor-controlador-de-movimento-o"
+ },
+ {
+  "orgao": "DER-CE",
+  "concurso": "Concurso DER 2014",
+  "cargo": "Procurador Autárquico",
+  "ano": 2014,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/derprocuradorgab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2021/09/gabofpreder.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-der-2014/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 3,
+     "Sintaxe (verbo haver, termos da oração)": 2,
+     "Morfologia (formação e classes de palavras, verbos)": 3,
+     "Coesão": 1,
+     "Linguagem figurada": 1,
+     "Argumentação": 1,
+     "Semântica (vocabulário)": 1
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Planilhas (Excel)": 1,
+     "Internet e correio eletrônico": 1,
+     "Windows (Painel de Controle)": 1,
+     "Gerenciamento de projetos (MS Project)": 1
+    }
+   },
+   {
+    "materia": "Raciocínio Lógico",
+    "assuntos": {
+     "Proporção": 1,
+     "Sequências lógicas": 2,
+     "Conjuntos": 1
+    }
+   },
+   {
+    "materia": "Direito Constitucional",
+    "assuntos": {
+     "Poder constituinte e classificação das constituições": 2,
+     "Controle de constitucionalidade": 2,
+     "Eficácia das normas constitucionais": 1,
+     "Remédios constitucionais": 1,
+     "Funções essenciais à Justiça": 1,
+     "Reforma constitucional": 1,
+     "Competência do STF": 1,
+     "Orçamento público": 1
+    }
+   },
+   {
+    "materia": "Direito Administrativo",
+    "assuntos": {
+     "Poderes administrativos": 2,
+     "Improbidade administrativa": 2,
+     "Concessão de serviço público": 1,
+     "Controle da Administração": 1,
+     "Organização administrativa": 1,
+     "Atos administrativos": 1,
+     "Responsabilidade civil do Estado": 1,
+     "Contratos administrativos": 1
+    }
+   },
+   {
+    "materia": "Direito Processual Civil",
+    "assuntos": {
+     "Intervenção de terceiros": 1,
+     "Princípios processuais": 1,
+     "Citação": 1,
+     "Suspeição do juiz": 1,
+     "Pronunciamentos judiciais": 1,
+     "Nulidades": 1,
+     "Prazos processuais": 1,
+     "Extinção do processo": 1,
+     "Precatórios": 1,
+     "Recursos": 1
+    }
+   },
+   {
+    "materia": "Direito Civil",
+    "assuntos": {
+     "Prescrição e decadência": 2,
+     "Incapacidade": 1,
+     "Direitos da personalidade": 1,
+     "Bens": 1,
+     "Negócio jurídico (condição)": 1,
+     "Obrigações solidárias": 1,
+     "Formação dos contratos": 1,
+     "Contratos em espécie": 1,
+     "Direitos reais": 1
+    }
+   }
+  ],
+  "id": "der-ce-2014-procurador-autarquico"
+ },
+ {
+  "orgao": "DER-CE",
+  "concurso": "Concurso DER 2014",
+  "cargo": "Analista de Infraestrutura de Obra Rodoviária - Geologia",
+  "ano": 2014,
+  "banca": "UECE-CEV",
+  "nivel": "superior",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2022/02/dergeologiagab1.pdf",
+  "gabarito_url": "https://www.cev.uece.br/wp-content/uploads/2021/09/gabofpreder.pdf",
+  "gabarito_tipo": "preliminar",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-der-2014/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 4,
+     "Argumentação e recursos expressivos": 2,
+     "Sintaxe (verbo haver, complementos)": 2,
+     "Sentido de palavras": 1,
+     "Classes de palavras": 1,
+     "Formação de palavras": 1,
+     "Conjugação verbal (imperativo)": 1
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Planilhas (Excel)": 1,
+     "Internet e correio eletrônico": 1,
+     "Windows (Painel de Controle)": 1,
+     "Gerenciamento de projetos (MS Project)": 1
+    }
+   },
+   {
+    "materia": "Raciocínio Lógico",
+    "assuntos": {
+     "Proporção": 1,
+     "Sequências lógicas": 2,
+     "Conjuntos": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos",
+    "assuntos": {
+     "Mineralogia (propriedades, classificação, minerais industriais)": 9,
+     "Petrologia e ciclo das rochas": 2,
+     "Metamorfismo": 1,
+     "Hidrogeologia": 3,
+     "Qualidade da água e CONAMA 357/2005": 2,
+     "Poluição hídrica": 1,
+     "Sensoriamento remoto, SIG e geoprocessamento": 4,
+     "Métodos geofísicos": 4,
+     "Sismologia e estrutura interna da Terra": 3,
+     "Sedimentologia e bacias sedimentares": 2,
+     "Paleontologia": 5,
+     "Geologia do Ceará e riscos geológicos": 2,
+     "Tectônica de placas": 2
+    }
+   }
+  ],
+  "id": "der-ce-2014-analista-de-infraestrutura-de-obra-rodoviaria-ge"
+ },
+ {
+  "orgao": "Prefeitura de Fortaleza (SESEC/SEPOG)",
+  "concurso": "Guarda Municipal 2013 (Guarda Municipal, Agente de Defesa Civil e Agente de Segurança Institucional de Fortaleza)",
+  "ano": 2013,
+  "banca": "UECE-CEV",
+  "nivel": "medio",
+  "questoes": 50,
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://www.cev.uece.br/home/home/concursos-servicos/downloads/",
+  "cargo": "Guarda Municipal",
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads//2021/09/provagmf2.pdf",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 4,
+     "Semântica e conectivos": 3,
+     "Sintaxe e pontuação": 2,
+     "Verbos e voz passiva": 2,
+     "Acentuação e ortografia": 2,
+     "Crase": 1,
+     "Figuras de linguagem": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos sobre Fortaleza",
+    "assuntos": {
+     "Clima e chuvas": 1,
+     "Limites territoriais": 1,
+     "Economia e emprego": 1,
+     "Demografia": 1,
+     "Divisão administrativa": 1
+    }
+   },
+   {
+    "materia": "Atualidades",
+    "assuntos": {
+     "Política e história nacional": 2,
+     "Desastres naturais": 1,
+     "Direitos e ativismo": 1,
+     "Copa do Mundo 2014": 1
+    }
+   },
+   {
+    "materia": "Direito Constitucional",
+    "assuntos": {
+     "Teoria do Estado": 1,
+     "Princípios constitucionais": 2,
+     "Segurança pública e liberdades": 2
+    }
+   },
+   {
+    "materia": "Direito Administrativo",
+    "assuntos": {
+     "Atos administrativos": 3
+    }
+   },
+   {
+    "materia": "Direito Penal",
+    "assuntos": {
+     "Crimes contra o patrimônio": 1,
+     "Crimes contra a pessoa": 2,
+     "Crimes contra a administração pública": 1
+    }
+   },
+   {
+    "materia": "Legislação de Fortaleza",
+    "assuntos": {
+     "Lei da Guarda Municipal": 2,
+     "Estatuto dos servidores": 1,
+     "Penalidades e regime disciplinar": 3,
+     "Processo disciplinar": 1
+    }
+   },
+   {
+    "materia": "Legislação Específica",
+    "assuntos": {
+     "ECA": 3,
+     "Abuso de autoridade": 2,
+     "Lei de Drogas": 1
+    }
+   }
+  ],
+  "id": "prefeitura-de-fortaleza-sesec-sepog-2013-guarda-municipal"
+ },
+ {
+  "orgao": "Prefeitura de Fortaleza (SESEC/SEPOG)",
+  "concurso": "Guarda Municipal 2013 (Guarda Municipal, Agente de Defesa Civil e Agente de Segurança Institucional de Fortaleza)",
+  "ano": 2013,
+  "banca": "UECE-CEV",
+  "nivel": "medio",
+  "questoes": 50,
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://www.cev.uece.br/home/home/concursos-servicos/downloads/",
+  "cargo": "Agente de Defesa Civil",
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads//2021/09/provaadc2.pdf",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 4,
+     "Conectivos e coesão": 2,
+     "Vocabulário/sinônimos": 1,
+     "Função sintática": 1,
+     "Acentuação": 1,
+     "Pontuação": 1,
+     "Verbos: tempos e voz": 2,
+     "Crase": 1,
+     "Figuras de linguagem": 1,
+     "Ortografia": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos sobre Fortaleza",
+    "assuntos": {
+     "Clima e chuvas": 1,
+     "Limites territoriais": 1,
+     "Economia e emprego": 1,
+     "Demografia": 1,
+     "Divisão administrativa": 1
+    }
+   },
+   {
+    "materia": "Atualidades",
+    "assuntos": {
+     "Desastres naturais": 1,
+     "Política nacional": 1,
+     "Política internacional/ativismo": 1,
+     "História política": 1,
+     "Copa do Mundo 2014": 1
+    }
+   },
+   {
+    "materia": "Direito Constitucional",
+    "assuntos": {
+     "Teoria do Estado": 1,
+     "Direitos e garantias fundamentais": 2,
+     "Princípios fundamentais": 1,
+     "Segurança pública": 1
+    }
+   },
+   {
+    "materia": "Direito Administrativo",
+    "assuntos": {
+     "Atos administrativos": 3
+    }
+   },
+   {
+    "materia": "Legislação de Fortaleza",
+    "assuntos": {
+     "Competências da Guarda Municipal": 1,
+     "Regulamento disciplinar da GM": 1,
+     "Afastamentos de servidores": 1,
+     "Penalidades disciplinares": 2,
+     "Prescrição": 1,
+     "Processo disciplinar": 1
+    }
+   },
+   {
+    "materia": "Legislação Específica (Defesa Civil)",
+    "assuntos": {
+     "PNPDEC: princípios e objetivos": 3,
+     "PNPDEC: competências dos entes": 2,
+     "SINPDEC e CONPDEC": 1,
+     "Conceitos de defesa civil": 1,
+     "CONDEC": 1,
+     "Classificação de desastres": 1,
+     "Reconhecimento de emergência": 1
+    }
+   }
+  ],
+  "id": "prefeitura-de-fortaleza-sesec-sepog-2013-agente-de-defesa-ci"
+ },
+ {
+  "orgao": "Prefeitura de Fortaleza (SESEC/SEPOG)",
+  "concurso": "Guarda Municipal 2013 (Guarda Municipal, Agente de Defesa Civil e Agente de Segurança Institucional de Fortaleza)",
+  "ano": 2013,
+  "banca": "UECE-CEV",
+  "nivel": "medio",
+  "questoes": 50,
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://www.cev.uece.br/home/home/concursos-servicos/downloads/",
+  "cargo": "Agente de Segurança Institucional",
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads//2021/09/provaasi2.pdf",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 4,
+     "Conectivos e coesão": 2,
+     "Vocabulário/sinônimos": 1,
+     "Função sintática": 1,
+     "Acentuação": 1,
+     "Pontuação": 1,
+     "Verbos: tempos e voz": 2,
+     "Crase": 1,
+     "Figuras de linguagem": 1,
+     "Ortografia": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos sobre Fortaleza",
+    "assuntos": {
+     "Clima e chuvas": 1,
+     "Limites territoriais": 1,
+     "Economia e emprego": 1,
+     "Demografia": 1,
+     "Divisão administrativa": 1
+    }
+   },
+   {
+    "materia": "Atualidades",
+    "assuntos": {
+     "Desastres naturais": 1,
+     "Política nacional": 1,
+     "Política internacional/ativismo": 1,
+     "História política": 1,
+     "Copa do Mundo 2014": 1
+    }
+   },
+   {
+    "materia": "Direito Constitucional",
+    "assuntos": {
+     "Teoria do Estado": 1,
+     "Princípios fundamentais": 1,
+     "Segurança pública": 1,
+     "Direitos e garantias fundamentais": 2
+    }
+   },
+   {
+    "materia": "Direito Administrativo",
+    "assuntos": {
+     "Atos administrativos": 3
+    }
+   },
+   {
+    "materia": "Direito Penal",
+    "assuntos": {
+     "Crimes contra a administração pública": 1,
+     "Crimes contra a segurança dos meios de comunicação e transporte": 1,
+     "Crimes de perigo comum": 1,
+     "Falsidade documental": 1
+    }
+   },
+   {
+    "materia": "Legislação de Fortaleza",
+    "assuntos": {
+     "Afastamentos de servidores": 1,
+     "Regime disciplinar": 1,
+     "Prescrição": 1,
+     "Processo disciplinar": 1,
+     "Penalidades disciplinares": 1,
+     "Competências da Guarda Municipal": 1,
+     "Regulamento disciplinar da GM": 1
+    }
+   },
+   {
+    "materia": "Legislação Específica (Inteligência)",
+    "assuntos": {
+     "SISBIN e ABIN": 4,
+     "Conselho Consultivo do SISBIN": 1,
+     "Política de Defesa Nacional": 1
+    }
+   }
+  ],
+  "id": "prefeitura-de-fortaleza-sesec-sepog-2013-agente-de-seguranca"
+ },
+ {
+  "orgao": "SEJUS-CE",
+  "concurso": "Concurso Agente Penitenciário 2011",
+  "cargo": "Agente Penitenciário",
+  "ano": 2011,
+  "banca": "UECE-CEV",
+  "nivel": "medio",
+  "questoes": 60,
+  "prova_url": "https://www.cev.uece.br/wp-content/uploads/2021/09/agpentitenciariog4.pdf",
+  "gabarito_url": "",
+  "gabarito_tipo": "nenhum",
+  "pagina_oficial": "https://www.cev.uece.br/download/concurso-agente-penitenciario-2011/",
+  "raiox": [
+   {
+    "materia": "Língua Portuguesa",
+    "assuntos": {
+     "Interpretação de texto": 3,
+     "Flexão de substantivos (diminutivo plural)": 1,
+     "Acentuação gráfica": 1,
+     "Transitividade verbal": 1,
+     "Concordância, regência e colocação": 1,
+     "Formação de palavras": 1,
+     "Sujeito": 1,
+     "Pontuação": 1
+    }
+   },
+   {
+    "materia": "Informática",
+    "assuntos": {
+     "Redes sem fio": 1,
+     "Backup e armazenamento": 1,
+     "Internet e e-mail": 2,
+     "Segurança e antivírus": 1,
+     "Sistemas operacionais": 2,
+     "Periféricos": 1,
+     "Planilhas": 1,
+     "Editores de texto": 1
+    }
+   },
+   {
+    "materia": "Direito Constitucional",
+    "assuntos": {
+     "Segurança pública na CF": 2,
+     "Administração pública na CF": 3,
+     "Estado de defesa e de sítio": 1
+    }
+   },
+   {
+    "materia": "Direito Penal",
+    "assuntos": {
+     "Penas e regimes": 1,
+     "Crimes contra a administração pública": 1,
+     "Excludentes de ilicitude": 1,
+     "Detração penal": 1
+    }
+   },
+   {
+    "materia": "Direitos Humanos",
+    "assuntos": {
+     "Direitos e garantias fundamentais": 2,
+     "Princípios fundamentais da CF": 1,
+     "Carta da ONU": 2,
+     "Sistema internacional de direitos humanos": 1,
+     "Declaração Universal de 1948": 3,
+     "Direitos sociais dos trabalhadores": 1
+    }
+   },
+   {
+    "materia": "Conhecimentos Específicos",
+    "assuntos": {
+     "Regimento dos estabelecimentos prisionais (Portaria 240/2010)": 5,
+     "Adicional noturno (Lei 14.582/2009)": 1,
+     "Estatuto dos servidores do CE (Lei 9.826/1974)": 4
+    }
+   },
+   {
+    "materia": "Legislação Especial",
+    "assuntos": {
+     "Lei de tortura": 1,
+     "Estatuto do Desarmamento": 1,
+     "Crimes hediondos e progressão de regime": 3,
+     "Lei de Execução Penal": 3,
+     "Lei de Drogas": 2
+    }
+   }
+  ],
+  "id": "sejus-ce-2011-agente-penitenciario"
+ }
+]

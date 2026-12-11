@@ -132,6 +132,15 @@ select{border:1px solid var(--line);background:var(--surface);border-radius:10px
 .q-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:.78rem}
 .tag{background:var(--surface-2);border-radius:6px;padding:3px 8px;font-weight:600;color:var(--muted)}
 .tag.banca{background:var(--warn-bg);color:var(--fg)}
+.tag.cobrado{background:var(--brand);color:var(--brand-ink)}
+.prova{display:grid;gap:8px}
+.prova h3{font-size:1.05rem}
+.prova .links{display:flex;gap:8px;flex-wrap:wrap}
+.prova .links a{text-decoration:none}
+.rx{display:grid;gap:8px;margin-top:6px}
+.rx-row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.9rem}
+.rx-row .bar{grid-column:1 / -1}
+#provas-busca{width:100%}
 .q-text{font-size:1.08rem;font-weight:500;margin:14px 0 16px;max-width:65ch}
 .alts{display:grid;gap:10px}
 .alt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer}
@@ -216,6 +225,12 @@ details+details{margin-top:8px}
         <div class="chips" id="home-bancas" style="flex-wrap:wrap"></div>
       </div>
       <div class="card" style="display:grid;gap:10px">
+        <span class="eyebrow">Provas anteriores do Ceará</span>
+        <h2 style="font-size:1.25rem">Provas oficiais + Raio-X da banca</h2>
+        <p class="muted" style="margin:0">Abra a prova e o gabarito definitivo no site oficial da banca e veja o que mais cai em cada concurso.</p>
+        <button class="btn sec" style="justify-self:start" data-go="provas">Ver provas anteriores</button>
+      </div>
+      <div class="card" style="display:grid;gap:10px">
         <span class="eyebrow">Prova de verdade</span>
         <h2 style="font-size:1.25rem">Faça um simulado no formato da banca</h2>
         <p class="muted" style="margin:0">Sem correção durante a prova, com tempo total e nota por matéria no final.</p>
@@ -249,6 +264,11 @@ details+details{margin-top:8px}
   <!-- DESEMPENHO -->
   <section id="view-desempenho" data-view hidden>
     <div id="desemp-box" style="display:grid;gap:14px"></div>
+  </section>
+
+  <!-- PROVAS ANTERIORES -->
+  <section id="view-provas" data-view hidden>
+    <div id="provas-box" style="display:grid;gap:14px"></div>
   </section>
 
   <!-- CONTA -->
@@ -424,7 +444,7 @@ function renderConta(mode='entrar'){
 }
 
 let QUESTIONS = [];
-const MATERIAS_ORDEM = ['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Conhecimentos do Ceará','Legislação do Ceará','Legislação de Fortaleza','Administração Pública','Noções de Arquivologia','Direito Constitucional','Direito Administrativo','Ética no Serviço Público','Direito Penal','Direito Processual Penal','Direitos Humanos','SUS','Saúde: ACS e ACE','Conhecimentos Pedagógicos'];
+const MATERIAS_ORDEM = ['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Conhecimentos do Ceará','Legislação do Ceará','Legislação de Fortaleza','Administração Pública','Noções de Arquivologia','Direito Constitucional','Direito Administrativo','Ética no Serviço Público','Direito Penal','Direito Processual Penal','Direitos Humanos','Legislação de Trânsito','SUS','Assistência Social (SUAS)','Saúde: ACS e ACE','Conhecimentos Pedagógicos'];
 let MATERIAS = [...MATERIAS_ORDEM];
 function setMaterias(){
   const found = [...new Set(QUESTIONS.map(q=>q.materia))];
@@ -436,11 +456,13 @@ const LETTERS = ['A','B','C','D','E'];
 const TRILHAS = [
   { id:'pm', nome:'PM-CE e Guarda Municipal', materias:['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Direito Constitucional','Direito Administrativo','Direito Penal','Direito Processual Penal','Direitos Humanos','Conhecimentos do Ceará','Legislação do Ceará'] },
   { id:'pc', nome:'Polícia Civil e Polícia Penal do CE', materias:['Língua Portuguesa','Raciocínio Lógico','Informática','Direito Constitucional','Direito Administrativo','Direito Penal','Direito Processual Penal','Direitos Humanos','Ética no Serviço Público','Legislação do Ceará'] },
+  { id:'trn', nome:'Trânsito (DETRAN-CE, AMC e agentes)', materias:['Língua Portuguesa','Legislação de Trânsito','Direito Administrativo','Direito Constitucional','Direitos Humanos','Informática','Legislação do Ceará','Legislação de Fortaleza'] },
   { id:'prof', nome:'Professor (SEDUC-CE e prefeituras)', materias:['Língua Portuguesa','Conhecimentos Pedagógicos','Informática','Conhecimentos do Ceará','Legislação do Ceará'] },
   { id:'for', nome:'Prefeitura de Fortaleza – administrativo', materias:['Língua Portuguesa','Matemática','Raciocínio Lógico','Informática','Legislação de Fortaleza','Administração Pública','Noções de Arquivologia','Ética no Serviço Público'] },
   { id:'est', nome:'Governo do Estado – administrativo', materias:['Língua Portuguesa','Raciocínio Lógico','Informática','Legislação do Ceará','Direito Constitucional','Direito Administrativo','Administração Pública','Noções de Arquivologia','Ética no Serviço Público','Conhecimentos do Ceará'] },
   { id:'int', nome:'Prefeituras do interior – nível médio', materias:['Língua Portuguesa','Matemática','Informática','Conhecimentos do Ceará','Administração Pública','Ética no Serviço Público'] },
   { id:'acs', nome:'Agente Comunitário de Saúde e de Endemias', materias:['Língua Portuguesa','Matemática','SUS','Saúde: ACS e ACE','Conhecimentos do Ceará'] },
+  { id:'suas', nome:'Assistência Social (SUAS, SEAS, CRAS/CREAS)', materias:['Língua Portuguesa','Assistência Social (SUAS)','Direitos Humanos','Direito Constitucional','Direito Administrativo','Ética no Serviço Público'] },
   { id:'sus', nome:'Saúde – técnico e nível superior', materias:['Língua Portuguesa','SUS','Informática','Ética no Serviço Público','Conhecimentos do Ceará'] },
 ];
 const trilhaAtual = () => TRILHAS.find(t => t.id === store.trilha) || null;
@@ -518,6 +540,7 @@ function go(view, opts={}){
   if (view === 'erros') renderErros();
   if (view === 'desempenho') renderDesempenho();
   if (view === 'conta') renderConta();
+  if (view === 'provas') renderProvas();
   window.scrollTo({ top:0 });
 }
 document.addEventListener('click', e => {
@@ -634,15 +657,16 @@ function editProva(){
 
 /* ================= Treino ================= */
 let treino = { materia:null, banca:'', fila:[], idx:0, answered:false, mode:'normal', trilha:false };
+let treinoLista = [];
 
 function bancas(){ return [...new Set(QUESTIONS.map(q=>q.banca_estilo))].sort(); }
 
 function startTreino(opts={}){
-  treino.mode = opts.caderno ? 'caderno' : opts.revisao ? 'revisao' : 'normal';
+  treino.mode = opts.caderno ? 'caderno' : opts.revisao ? 'revisao' : opts.lista ? 'lista' : 'normal';
   if (opts.materia !== undefined) { treino.materia = opts.materia; treino.trilha = false; }
   if (opts.trilha) { treino.trilha = !!trilhaAtual(); treino.materia = null; }
   if (treino.mode !== 'normal') { treino.materia = null; treino.banca = ''; treino.trilha = false; }
-  $('#treino-title').textContent = { caderno:'Revisando erros', revisao:'Revisão do dia', normal:'Treinar' }[treino.mode];
+  $('#treino-title').textContent = { caderno:'Revisando erros', revisao:'Revisão do dia', normal:'Treinar', lista:opts.titulo||'Treinar' }[treino.mode];
   $('#filter-materia').hidden = $('#filter-banca').hidden = treino.mode !== 'normal';
 
   const sel = $('#filter-banca');
@@ -662,6 +686,7 @@ function buildFila(){
   let list;
   if (treino.mode === 'caderno') list = QUESTIONS.filter(q => q.id in store.caderno);
   else if (treino.mode === 'revisao') list = revHoje();
+  else if (treino.mode === 'lista') list = treinoLista;
   else list = QUESTIONS.filter(q => (treino.trilha ? naTrilha(q) : (!treino.materia || q.materia===treino.materia)) && (!treino.banca || q.banca_estilo===treino.banca));
   // inéditas primeiro, depois as que a pessoa mais erra
   const unseen = shuffle(list.filter(q=>!store.stats[q.id]));
@@ -714,7 +739,8 @@ function metaLine(q){
   return h('div',{class:'q-meta'},
     h('span',{class:'tag banca'},'Estilo '+q.banca_estilo),
     h('span',{class:'tag'}, q.materia+' › '+q.assunto),
-    h('span',{class:'tag'}, difLabel[q.dificuldade] || q.dificuldade)
+    h('span',{class:'tag'}, difLabel[q.dificuldade] || q.dificuldade),
+    q.cobrado_em ? h('span',{class:'tag cobrado',title:'Questão inédita sobre um assunto cobrado nesta prova oficial'}, 'Assunto cobrado em: '+q.cobrado_em) : null
   );
 }
 function answer(q,i,alts,card,order){
@@ -925,6 +951,81 @@ function renderDesempenho(){
     h('table',{}, h('tbody',{}, ...fracos.map(([k,v])=>h('tr',{}, h('td',{},k), h('td',{class:'num'},pct(v.a,v.t)+'%')))))));
   if (auth.user) box.append(syncBadge());
   else box.append(h('p',{class:'note'},'Seu progresso fica salvo neste aparelho. ', h('button',{class:'btn ghost',style:'padding:0;color:var(--brand)','data-go':'conta'},'Crie uma conta grátis'),' para não perder nada ao trocar de celular.'));
+}
+
+/* ================= Provas anteriores + Raio-X ================= */
+let PROVAS = null, provasFiltro = { banca:'', busca:'' };
+function loadProvas(){
+  if (PROVAS) return Promise.resolve(PROVAS);
+  return fetch('/provas.json').then(r=>r.json()).then(l=>{ PROVAS = Array.isArray(l) ? l : []; return PROVAS; }).catch(()=>{ PROVAS = []; return PROVAS; });
+}
+const nivelLabel = { fundamental:'Fundamental', medio:'Médio', superior:'Superior' };
+function somaRaiox(list){
+  const mat = {}, ass = {};
+  for (const p of list) for (const r of (p.raiox||[])) for (const [a,n] of Object.entries(r.assuntos||{})) {
+    mat[r.materia] = (mat[r.materia]||0) + n;
+    const k = r.materia+' › '+a; ass[k] = (ass[k]||0) + n;
+  }
+  return { mat, ass };
+}
+function rxBars(obj, max=8){
+  const ent = Object.entries(obj).sort((a,b)=>b[1]-a[1]).slice(0,max);
+  const tot = Object.values(obj).reduce((x,y)=>x+y,0) || 1;
+  return h('div',{class:'rx'}, ...ent.map(([k,n])=>h('div',{class:'rx-row'},
+    h('span',{},k), h('span',{class:'note'}, `${n} ${n===1?'questão':'questões'} · ${pct(n,tot)}%`),
+    h('div',{class:'bar'}, h('i',{style:`width:${pct(n,ent[0][1])}%`})))));
+}
+function treinarProva(p){
+  const ligadas = QUESTIONS.filter(q => q.prova_ref === p.id);
+  const mats = [...new Set((p.raiox||[]).map(r=>r.materia))].filter(m=>MATERIAS.includes(m));
+  treino.mode = 'normal'; treino.banca = ''; treino.trilha = false;
+  if (ligadas.length) { treinoLista = ligadas; go('treino',{lista:true, titulo:'No molde: '+p.orgao+' '+p.ano}); }
+  else if (mats.length) { treinoLista = QUESTIONS.filter(q=>mats.includes(q.materia)); go('treino',{lista:true, titulo:'Matérias de '+p.orgao+' '+p.ano}); }
+  else toast('Ainda não temos questões das matérias desta prova.');
+}
+function renderProvas(){
+  const box = $('#provas-box'); box.replaceChildren(h('p',{class:'note'},'Carregando provas…'));
+  loadProvas().then(list=>{
+    box.replaceChildren();
+    const bancasP = [...new Set(list.map(p=>p.banca))].sort();
+    const busca = h('input',{id:'provas-busca',type:'search',placeholder:'Buscar órgão, cargo ou ano (ex.: DETRAN, Guarda, 2018)',value:provasFiltro.busca,
+      oninput:e=>{ provasFiltro.busca=e.target.value; desenhar(); }});
+    box.append(h('div',{class:'card',style:'display:grid;gap:10px'},
+      h('span',{class:'eyebrow'},'Provas anteriores do Ceará'),
+      h('h1',{style:'font-size:1.5rem'}, `${list.length} provas oficiais`),
+      h('p',{class:'muted',style:'margin:0'},'Os links abrem a prova e o gabarito no site oficial da banca. O Raio-X mostra o que mais caiu, e o botão de treino leva para as nossas questões sobre esses assuntos.'),
+      busca,
+      h('div',{class:'chips'}, ...['',...bancasP].map(b=>h('button',{class:'chip','aria-pressed':String(provasFiltro.banca===b),
+        onclick:()=>{ provasFiltro.banca=b; renderProvas(); }}, b||'Todas as bancas')))));
+    const raio = h('div',{}); const lista = h('div',{style:'display:grid;gap:12px'});
+    box.append(raio, lista);
+    function desenhar(){
+      const t = provasFiltro.busca.trim().toLowerCase();
+      const f = list.filter(p => (!provasFiltro.banca || p.banca===provasFiltro.banca) &&
+        (!t || [p.orgao,p.cargo,p.concurso,String(p.ano),p.banca].join(' ').toLowerCase().includes(t)));
+      raio.replaceChildren();
+      if (f.length) {
+        const sx = somaRaiox(f);
+        raio.append(h('div',{class:'card',style:'display:grid;gap:6px'},
+          h('span',{class:'eyebrow'},'Raio-X ' + (provasFiltro.banca ? 'da '+provasFiltro.banca : 'destas provas')),
+          h('h2',{style:'font-size:1.1rem'},'O que mais cai'),
+          rxBars(sx.mat, 6),
+          h('details',{}, h('summary',{class:'note'},'Assuntos campeões'), rxBars(sx.ass, 12))));
+      }
+      lista.replaceChildren(...(f.length ? f : [h('p',{class:'note'},'Nenhuma prova com esse filtro.')]).map(p => p.nodeType ? p :
+        h('article',{class:'card prova'},
+          h('div',{class:'q-meta'}, h('span',{class:'tag banca'},p.banca), h('span',{class:'tag'},String(p.ano)), p.nivel ? h('span',{class:'tag'},nivelLabel[p.nivel]||p.nivel) : null, p.questoes ? h('span',{class:'tag'},p.questoes+' questões') : null),
+          h('h3',{}, `${p.orgao} – ${p.cargo}`),
+          h('div',{class:'links'},
+            h('a',{class:'btn',href:p.prova_url,target:'_blank',rel:'noopener'},'Abrir prova'),
+            p.gabarito_url ? h('a',{class:'btn sec',href:p.gabarito_url,target:'_blank',rel:'noopener'}, p.gabarito_tipo==='definitivo' ? 'Gabarito definitivo' : 'Gabarito (preliminar)') : null,
+            h('button',{class:'btn sec',onclick:()=>treinarProva(p)},'Treinar no molde')),
+          (p.raiox||[]).length ? h('details',{}, h('summary',{class:'note'},'Raio-X desta prova'), rxBars(somaRaiox([p]).mat, 12), rxBars(somaRaiox([p]).ass, 10)) : null,
+          h('span',{class:'note'}, 'Fonte oficial: ', h('a',{href:p.pagina_oficial,target:'_blank',rel:'noopener'}, new URL(p.pagina_oficial).hostname))
+        )));
+    }
+    desenhar();
+  });
 }
 
 /* ================= Reportar erro ================= */

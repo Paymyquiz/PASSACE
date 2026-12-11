@@ -2,7 +2,7 @@
 
 Plataforma de estudos para concursos públicos do Ceará (Fortaleza e interior).
 
-**Versão 0.7** – 898 questões revisadas, 12 bancas, 18 matérias, trilhas por concurso, revisão do dia (repetição espaçada) e meta diária com sequência, login opcional com progresso na nuvem, funciona sem internet (PWA).
+**Versão 0.8** – 1.068 questões revisadas, 12 bancas, 20 matérias, catálogo de 34 provas oficiais do Ceará com Raio-X, trilhas por concurso, revisão do dia (repetição espaçada) e meta diária com sequência, login opcional com progresso na nuvem, funciona sem internet (PWA).
 
 ## O que já funciona
 - Questões comentadas no estilo das bancas cearenses (Consulpam, IMPARH, UECE-CEV, IDECAN)

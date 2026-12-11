@@ -1,0 +1,33 @@
+{
+ "revisadas": 45,
+ "aprovadas_sem_mudanca": 42,
+ "corrigir": [
+  {
+   "id": "ped-507",
+   "motivo": "A afirmação IV e o comentário apoiavam-se em 'o Enem não entra no cálculo do Ideb'; com a integração do Enem ao Saeb no ensino médio (Decreto 12.915/2026 e Portaria MEC 422/2026), essa base deixou de ser segura. Troquei a afirmação IV por outra inequivocamente falsa; gabarito mantido (I, II e III). Fatos I–III conferidos no portal do Inep (2026).",
+   "campos": {
+    "enunciado": "Sobre o Índice de Desenvolvimento da Educação Básica (Ideb), analise as afirmações.\nI. O Ideb é expresso em uma escala de 0 a 10.\nII. O desempenho que entra no cálculo refere-se às médias do Saeb em Língua Portuguesa e Matemática.\nIII. A taxa de aprovação considerada no cálculo é obtida a partir do Censo Escolar.\nIV. O Ideb é calculado a partir das notas que os professores atribuem aos alunos nas avaliações internas de cada escola.\nEstá correto o que se afirma em",
+    "comentario": "Segundo o Inep, o Ideb, expresso em escala de 0 a 10, combina as médias de desempenho no Saeb em Língua Portuguesa e Matemática com as taxas de aprovação apuradas pelo Censo Escolar. As notas das avaliações internas das escolas não entram no cálculo, pois o índice usa avaliação externa padronizada."
+   }
+  },
+  {
+   "id": "ped-508",
+   "motivo": "A alternativa que descreve o Spaece afirmava que ele é aplicado 'anualmente' e o comentário endossava isso; a periodicidade não foi confirmada em fonte oficial da Seduc-CE. Reescrita sem a periodicidade; gabarito mantido.",
+   "campos": {
+    "alternativas": [
+     "Avaliação estadual do Ceará, elaborada e aplicada pela Secretaria da Educação às escolas públicas cearenses.",
+     "Exame individual realizado ao final do ensino médio, usado para o acesso à educação superior.",
+     "Avaliação internacional coordenada pela OCDE, aplicada a estudantes de 15 anos de diversos países.",
+     "Conjunto de avaliações externas em larga escala, realizado pelo Inep, composto por testes e questionários."
+    ],
+    "comentario": "Segundo o Inep, o Saeb é um conjunto de avaliações externas em larga escala, com testes cognitivos e questionários, que permite diagnosticar a qualidade da educação básica. As demais opções descrevem, respectivamente, o Spaece, o Enem e o Pisa."
+   }
+  }
+ ],
+ "remover": [
+  {
+   "id": "ped-510",
+   "motivo": "Fatos sujeitos a mudança e não confirmados de forma segura em fonte oficial: a periodicidade bienal do Saeb está em transição (Enem integrado ao Saeb no ensino médio a partir de 2026; avaliação anual de alfabetização), e as afirmações sobre o Spaece (censitário, anual) e o Spaece-Alfa (só 2º ano, foco em alfabetização; o 2º ano passou a ter também matemática) não foram confirmadas no site da Seduc-CE. Pela orientação 'na dúvida, remova'."
+  }
+ ]
+}

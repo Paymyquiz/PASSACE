@@ -1,0 +1,42 @@
+{
+ "revisadas": 40,
+ "aprovadas_sem_mudanca": 35,
+ "corrigir": [
+  {
+   "id": "est-509",
+   "motivo": "Evitar proximidade com a prova real de referência (METROFOR 2016 cobrou exatamente polígono de soma 1 080°/octógono). Dados trocados para 35 diagonais (decágono); contas refeitas em Python.",
+   "campos": {
+    "enunciado": "Um polígono convexo possui exatamente 35 diagonais. A soma das medidas de seus ângulos internos é igual a:",
+    "alternativas": [
+     "1 440°.",
+     "1 260°.",
+     "1 620°.",
+     "1 800°."
+    ],
+    "correta": 0,
+    "comentario": "Pela fórmula d = n(n − 3)/2, temos n(n − 3) = 70, logo n = 10 (decágono). A soma dos ângulos internos é (n − 2) × 180° = 8 × 180° = 1 440°."
+   }
+  },
+  {
+   "id": "est-540",
+   "motivo": "Comentário impreciso: a Lei 9.826/1974 usa 'reconduzido' no art. 54 (efeito da reintegração); o correto é dizer que a recondução não figura no rol do art. 9º. Rol conferido no texto oficial (nove incisos, sem alteração).",
+   "campos": {
+    "comentario": "O art. 9º da Lei nº 9.826/1974 lista nomeação, promoção, acesso, transferência, reintegração, aproveitamento, reversão, transposição e transformação. A recondução não figura nesse rol; como forma de provimento, ela aparece no estatuto dos servidores federais (art. 8º, IX, da Lei nº 8.112/1990)."
+   }
+  }
+ ],
+ "remover": [
+  {
+   "id": "est-505",
+   "motivo": "Duplicata da questão existente pt-124 ('A palavra formada por derivação parassintética é:'), com a mesma resposta (entristecer) e os mesmos distratores (infelizmente, girassol). Viola a regra 10."
+  },
+  {
+   "id": "est-507",
+   "motivo": "Duplicata da questão existente pt-210 (concordância de haver/fazer, mesmo enunciado e mesmo distrator 'Haviam muitas...'). Viola a regra 10."
+  },
+  {
+   "id": "est-538",
+   "motivo": "Duplicata da questão existente ce-003 (Acarape libertou os escravizados em 1º/1/1883 e passou a se chamar Redenção; mesmo gabarito e distratores Aracati/Baturité). As datas estão certas, mas a questão repete conteúdo já existente (regra 10)."
+  }
+ ]
+}
